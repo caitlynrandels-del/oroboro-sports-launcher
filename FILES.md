@@ -86,3 +86,17 @@ October 28 Avalanche–Devils simulation charts (speculative).
 - [sources/SOURCES_other.json](sources/SOURCES_other.json)
 
 Raw public downloads (~95 MB) are not in this repository. Re-fetch them with the scripts in `fetch/`.
+
+
+## Oroboro Launcher widget v2 (2 Dec 2026)
+
+Tap any image to open it full size. Speculative modeling only.
+
+| | | |
+|---|---|---|
+| [![Home](preview/widget_home.png)](preview/widget_home.png)<br>Home: autorun, next run, systems grid | [![Relay run](preview/widget_relay_run.png)](preview/widget_relay_run.png)<br>Relay pipeline (her code) run | [![Logic chain](preview/widget_logic_chain_case.png)](preview/widget_logic_chain_case.png)<br>Logic chain, structure only |
+| [![Learned](preview/widget_learned.png)](preview/widget_learned.png)<br>What I learned | [![Data](preview/widget_data_preview.png)](preview/widget_data_preview.png)<br>Study data live preview | [![Search](preview/widget_search.png)](preview/widget_search.png)<br>Search |
+| [![App](preview/widget_app_aegismesh.png)](preview/widget_app_aegismesh.png)<br>AegisMesh app in the frame | [![Pyodide](preview/widget_pyodide_redstone.png)](preview/widget_pyodide_redstone.png)<br>Redstone circuit via Pyodide | [![Results](preview/widget_results_drawer.png)](preview/widget_results_drawer.png)<br>Results drawer |
+
+- Widget: [launcher/index.html](launcher/index.html) · [launcher/README.md](launcher/README.md)
+- Audit: [launcher_registry/PROVENANCE.md](launcher_registry/PROVENANCE.md) · [registry.json](launcher_registry/registry.json) · [data_index.json](launcher_registry/data_index.json)

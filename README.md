@@ -6,7 +6,9 @@ An unofficial fan concept for exploring sports games through the [Oroboro](https
 
 Live GitHub Pages site (once deployed): <https://caitlynrandels-del.github.io/oroboro-sports-launcher/>
 
-**iPhone launcher (just the launcher, auto-runs on open):** [launcher/](launcher/) · live URL once Pages is on: <https://caitlynrandels-del.github.io/oroboro-sports-launcher/launcher/> · instant version: [Oroboro Launcher page](https://cursor.com/canvas/store-769d6fe5-af03-4d1f-9e5b-cad2b9a24cc0/e23aed26-bc39-4d1e-9d84-93cb7d00f771)
+**Oroboro Launcher widget (v2), one screen for all of her systems:** [launcher/](launcher/). Live once Pages is on: <https://caitlynrandels-del.github.io/oroboro-sports-launcher/launcher/>. Instant version (Page, opens in chat): [Oroboro Launcher widget](https://cursor.com/canvas/store-769d6fe5-af03-4d1f-9e5b-cad2b9a24cc0/1a5f0adb-1d06-4b31-8faa-3979f5c577e0). It has 34 systems from her repos (13 run live in the browser, 21 are labeled logic chains), 23 of her apps, a browser for 2,651 study files, and on-device learning. Provenance audit of all 42 repos: [launcher_registry/PROVENANCE.md](launcher_registry/PROVENANCE.md). Registry: [launcher_registry/registry.json](launcher_registry/registry.json).
+
+**Previous iPhone launcher (sports only, v1):** [launcher/](launcher/) · live URL once Pages is on: <https://caitlynrandels-del.github.io/oroboro-sports-launcher/launcher/> · instant version: [Oroboro Launcher page](https://cursor.com/canvas/store-769d6fe5-af03-4d1f-9e5b-cad2b9a24cc0/e23aed26-bc39-4d1e-9d84-93cb7d00f771)
 
 **Plain-text launcher code:** [launcher/code/](launcher/code/) — save [`oroboro-launcher-autorun.txt`](launcher/code/oroboro-launcher-autorun.txt) as `index.html` and open it; the extracted engine is [`engine.js`](launcher/code/engine.js).
 
@@ -39,7 +41,8 @@ To re-run the Python simulations you need a local clone of `oroboro-skeletal` (s
 | Path | Contents |
 | --- | --- |
 | `index.html` | GitHub Pages root: self-contained interactive experience |
-| `launcher/` | iPhone / home-screen launcher (auto-runs on open) |
+| `launcher/` | Oroboro Launcher widget v2 (`index.html`), home-screen ready, autoruns; `v1.html` is the sports-only launcher |
+| `launcher_registry/` | Provenance audit (`PROVENANCE.md`), systems registry (`registry.json`), study-data index, audit scripts and box-run outputs |
 | `launcher/code/` | Plain-text launcher code: full autorun file and extracted engine |
 | `src/` | Page source (`body.html`, CSS, JS, including the JS port of the engine) |
 | `sim/` | Engine, sport adapters, history/report, chart builder |
@@ -97,4 +100,4 @@ To enable it (one time), open the repository on GitHub: **Settings → Pages →
 
 ## License
 
-This repository is released under the [MIT License](LICENSE), Copyright (c) 2026 Caitlyn Randels. The named Oroboro framework repositories (`Oroboro-Unified-System`, `oroboro-os`, `oroboro-relay`) did not declare an OSI license at the time this repo was published, so MIT is used here. Public sports data remains under its original providers' terms.
+This repository is released under the [MIT License](LICENSE), Copyright (c) 2026 Caitlyn Randels. The launcher embeds five of her JavaScript files verbatim; those copies keep the terms of their source repos (see `launcher_registry/PROVENANCE.md`). The named Oroboro framework repositories (`Oroboro-Unified-System`, `oroboro-os`, `oroboro-relay`) did not declare an OSI license at the time this repo was published, so MIT is used here. Public sports data remains under its original providers' terms.
