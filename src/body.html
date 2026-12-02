@@ -1,0 +1,123 @@
+<div id="stage">
+<canvas id="gl"></canvas>
+<div id="flash"></div>
+<div id="brand"><div class="logo it">OROBORO <b>SPORTS</b> LAUNCHER</div><div class="tag it">NHL 27-STYLE · UNOFFICIAL FAN CONCEPT</div><div class="tag it" style="color:var(--red);border-color:var(--red)">SPECULATIVE MODELING ONLY</div>
+<nav id="nav"><button data-v="menu"><span>Menu</span></button><button data-v="game"><span>Replay 10/28 (v1)</span></button><button data-v="multi"><span>Multi-Game</span></button><button data-v="franchise"><span>Franchise</span></button><button data-v="lab"><span>What-If Lab</span></button><button data-v="free"><span>Free Skate</span></button><button data-v="audit"><span>Data Audit</span></button><button data-v="fw"><span>Framework</span></button></nav></div>
+
+<!-- MENU -->
+<div id="v-menu" class="view">
+ <div class="hero"><div class="it" style="color:var(--gold);font-size:20px">Oroboro Unified System · caitlynrandels-del</div>
+ <h1 class="it">Isolate.<br>Reduce. <em>Process.</em><br>Δ Reconcile.</h1>
+ <div class="sub">Speculative runs through Caitlyn's Oroboro framework. v1: the Avalanche–Devils record from her repos, as a wireframe arena. v2: public play-by-play for 121 Avalanche games plus NBA, NFL, MLB and soccer, and 100+ years of league history, all through the same Isolate → Reduce → Process → Δ Reconcile engine.</div></div>
+ <div class="tiles">
+  <div class="tile big" data-go="game"><div class="n it">01 · Play Now</div><div class="t it">Replay<br>10/28 · COL 5–2 NJD</div><div class="d">Watch the Oroboro chunk-mesh respond to seven goals, from Sec 140, Sec 342 or the broadcast cam.</div></div>
+  <div class="tile big" data-go="multi" data-sport="NHL" style="border-left-color:var(--cy)"><div class="n it">02 · Season Sim</div><div class="t it">Multi-Game<br>COL 2025–27</div><div class="d">121 Avalanche games, exact goal clocks and real ice coordinates from NHL play-by-play.</div></div>
+  <div class="tile" data-go="multi" data-sport="NBA"><div class="n it">03</div><div class="t it">Other<br>Sports</div><div class="d">Nuggets, Broncos, Rockies, World Cup 2022 through the same engine.</div></div>
+  <div class="tile" data-go="franchise"><div class="n it">04</div><div class="t it">Franchise<br>Mode</div><div class="d">League and team history: NHL since 1917, NBA, NFL, MLB, EPL.</div></div>
+  <div class="tile" data-go="lab"><div class="n it">05</div><div class="t it">What-If<br>Lab</div><div class="d">Switch goals off, change diffusion, compare state-reduction levels.</div></div>
+  <div class="tile" data-go="free"><div class="n it">06</div><div class="t it">Free<br>Skate</div><div class="d">Skate her example skeleton. Your shots feed the same live field.</div></div>
+  <div class="tile" data-go="audit"><div class="n it">07</div><div class="t it">Data<br>Audit</div><div class="d">What data exists — her repos, her Drive, public sources — and what doesn't.</div></div>
+  <div class="tile" data-go="fw"><div class="n it">08</div><div class="t it">Frame-<br>work</div><div class="d">Launcher, stages, parameters, exact residuals.</div></div>
+ </div>
+</div>
+
+<!-- GAME -->
+<div id="v-game" class="view">
+ <div id="score"><div class="sb-team col it"><span>COL</span><span class="sc" id="scCOL">0</span></div><div class="sb-clock"><div class="p it" id="scP">1ST</div><div class="c it" id="scC">20:00</div></div><div class="sb-team njd it"><span>NJD</span><span class="sc" id="scNJD">0</span></div></div>
+ <div id="left">
+  <div class="panel"><h3>Camera</h3><div style="display:flex;flex-wrap:wrap;gap:6px;padding:8px">
+   <button class="btn on" data-cam="broadcast"><span>Broadcast</span></button><button class="btn" data-cam="sec140"><span>Sec 140</span></button><button class="btn" data-cam="sec342"><span>Sec 342</span></button><button class="btn" data-cam="over"><span>Overhead</span></button><button class="btn" data-cam="net"><span>Net cam</span></button></div>
+   <div style="padding:0 8px 8px;display:flex;flex-direction:column;gap:4px">
+    <label class="chk"><input type="checkbox" id="tMesh" checked> Chunk mesh (Δ intensity)</label>
+    <label class="chk"><input type="checkbox" id="tSkel" checked> Wireframe skeletons (example)</label>
+    <label class="chk"><input type="checkbox" id="tCone" checked> Seat view cones</label>
+    <label class="chk"><input type="checkbox" id="tBall" checked> Epcot ball (toggle node)</label>
+    <label class="chk"><input type="checkbox" id="tBowl" checked> Arena bowl</label>
+    <label class="chk"><input type="checkbox" id="tAuto" checked> Auto goal cam</label></div></div>
+  <div class="panel"><h3>Seat nodes · recombined view</h3>
+   <div class="lbl"><span>SEC 140 · east end, lower</span><b id="m140">0.000</b></div><div class="bar"><div id="b140"></div></div>
+   <div class="lbl"><span>SEC 342 · upper, side</span><b id="m342">0.000</b></div><div class="bar gold"><div id="b342"></div></div>
+   <div class="lbl"><span>Damped pressure (Relay)</span><b id="mP">0.000</b></div><div class="bar red"><div id="bP"></div></div>
+   <div class="lbl"><span>Coherence limit</span><b id="mL">0.200</b></div><div class="bar"><div id="bL"></div></div></div>
+ </div>
+ <div id="right">
+  <div class="panel"><h3>Oroboro pipeline · live</h3>
+   <div class="stage" id="st1"><i></i><b>Isolate</b><span id="s1t">12 five-minute sectors</span></div>
+   <div class="stage" id="st2"><i></i><b>Reduce</b><span id="s2t">carry-in state R1</span></div>
+   <div class="stage" id="st3"><i></i><b>Process</b><span id="s3t">her diffusion stencil</span></div>
+   <div class="stage" id="st4"><i></i><b>Δ Reconcile</b><span id="s4t">residual vs whole</span></div></div>
+  <div class="panel"><h3>Goals · Oasis gate (click to jump)</h3><div id="feed"></div></div>
+ </div>
+ <div id="bottom">
+  <div id="ctrl"><button class="btn" id="bPlay"><span>▶ Play</span></button><button class="btn" id="bRst"><span>⟲ 0:00</span></button>
+   <select id="spd"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select>
+   <span id="gt" class="it" style="font-size:18px;color:var(--ice2)">Game min 0.0 / 60</span><span style="margin-left:auto;font-size:13px;color:#8fa4c6;max-width:560px;text-align:right">v1 replay: goal clocks are her chat-log ESTIMATES (Kadri 2:45 3rd is exact). Exact NHL clocks and coordinates are in <a href="#multi" style="color:var(--cy)">Multi-Game</a>. Skaters are procedural <b>example</b> skeletons, not tracking data.</span></div>
+  <div id="tl"><canvas id="tlc"></canvas></div>
+ </div>
+ <div id="goalBanner"><div class="g it">GOAL</div><div class="who it"><span id="gbN">KADRI</span><small id="gbS">Colorado · 2–1 · 3rd period · Oasis S=0.831 COMMIT</small></div></div>
+</div>
+
+<!-- FREE SKATE overlays on game view elements -->
+<div id="v-free" class="view">
+ <div class="panel" style="position:absolute;left:18px;top:56px;width:330px"><h3>Free Skate · example skeleton</h3>
+  <div style="padding:8px 12px;font-size:16px;line-height:1.2;color:#cfe">WASD / arrows: skate · SPACE: shoot · R: reset puck<br><span style="color:var(--dim)">Your goals drop a salience-0.70 impulse into the same live diffusion mesh. They are NOT part of the 10/28 record.</span></div>
+  <div class="lbl"><span>YOUR GOALS</span><b id="fsG">0</b></div><div class="lbl"><span>Mesh total</span><b id="fsT">0.000</b></div><div class="lbl"><span>Sec 140 cone</span><b id="fs140">0.000</b></div><div style="height:8px"></div></div>
+</div>
+
+
+<!-- MULTI-GAME (v2) -->
+<div id="v-multi" class="view"><div class="page" style="padding:14px 22px">
+ <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><h2 class="it" style="margin:0">Multi-Game <em>Sims</em></h2><div id="mTabs" style="display:flex;gap:6px"></div><select id="mFilter"></select></div>
+ <div id="mSrc" class="srcl"></div><div id="mAgg" class="kps"></div>
+ <div class="mgrid">
+  <div class="mcol"><div class="panel"><h3>Games · click to load</h3><div style="max-height:calc(100vh - 360px);overflow:auto"><table class="t mlist" id="mList"></table></div></div></div>
+  <div class="mcol2"><div id="mHead"></div>
+   <div style="position:relative"><canvas id="mCv" style="width:100%;height:min(46vh,430px);background:#030a1a;border:1px solid #1f3a6e;display:block;cursor:grab"></canvas>
+    <div style="position:absolute;right:8px;top:8px;display:flex;gap:6px"><button class="btn on" data-mcam="bc"><span>Broadcast</span></button><button class="btn" data-mcam="east"><span>East end</span></button><button class="btn" data-mcam="top"><span>Overhead</span></button></div></div>
+   <div style="display:flex;gap:8px;align-items:center;margin:6px 0"><button class="btn" id="mPlay"><span>▶ Play</span></button><button class="btn" id="mRst"><span>⟲ 0</span></button><select id="mSpd"><option value="1">1 min/s</option><option value="3" selected>3 min/s</option><option value="8">8 min/s</option></select><span style="font-size:12px;color:#8fa4c6">Drag to orbit · wheel to zoom · cyan = east cone (team A attack end), gold = west</span></div>
+   <canvas id="mTl" style="width:100%;height:110px;background:#050c1c;border:1px solid #1f3a6e;display:block;cursor:pointer"></canvas>
+   <div id="mRes"></div><div id="parity2" class="warn"></div></div>
+  <div class="mcol3"><div class="panel"><h3>Scoring events · Oasis gate</h3><div id="mFeed" class="feed2"></div></div></div>
+ </div></div></div>
+<!-- FRANCHISE (v2) -->
+<div id="v-franchise" class="view"><div class="page">
+ <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><h2 class="it" style="margin:0">Franchise <em>Mode</em></h2><div id="fTabs" style="display:flex;gap:6px"></div><select id="fTeam"></select></div>
+ <div id="fSrc" class="srcl"></div>
+ <div style="display:flex;gap:22px;flex-wrap:wrap">
+  <div style="flex:1;min-width:520px"><canvas id="fLg" style="width:100%;height:220px;background:#050c1c;border:1px solid #1f3a6e"></canvas><canvas id="fTm" style="width:100%;height:220px;margin-top:10px;background:#050c1c;border:1px solid #1f3a6e"></canvas>
+   <div style="max-height:420px;overflow:auto;margin-top:8px"><table class="t" id="fTbl"></table></div></div>
+  <div style="width:520px" id="fEq"></div></div>
+ <div id="fPl"><h3 class="it" style="color:var(--gold);margin-top:12px">All-time players · <span id="fPlN" style="color:#bcd0ee;font-size:14px"></span></h3><input id="fQ" placeholder="Filter by name…" style="font-size:15px;padding:4px 8px;background:#081631;color:#fff;border:1px solid #2a4a82">
+  <div style="display:flex;gap:22px;flex-wrap:wrap"><div style="max-height:520px;overflow:auto"><table class="t" id="fSk"></table></div><div style="max-height:520px;overflow:auto"><table class="t" id="fGo"></table></div></div></div>
+</div></div>
+
+<!-- LAB -->
+<div id="v-lab" class="view"><div class="page">
+ <h2 class="it">What-If <em>Lab</em></h2>
+ <p class="l">The same Oroboro run, re-computed live in your browser by a JavaScript port of the Python glue (<code>sim/run_sim.py</code>). At default settings the port reproduces the Python run — check below. Switching a goal off follows her redstone-review method: turn one input off, keep the rest, compare.</p>
+ <div style="display:flex;gap:28px;flex-wrap:wrap">
+  <div style="min-width:360px">
+   <div class="panel" style="margin-bottom:10px"><h3>Goals (inputs)</h3><div id="labGoals" style="padding:6px 10px"></div></div>
+   <div class="panel"><h3>Parameters</h3><div style="padding:8px 12px">
+    <div class="sl"><b>Commit threshold</b><input type="range" id="pC" min="0.40" max="0.90" step="0.005" value="0.65"><output id="oC"></output></div>
+    <div class="sl"><b>Buffer admits</b><input type="range" id="pA" min="0" max="1" step="0.05" value="0.5"><output id="oA"></output></div>
+    <div class="sl"><b>Diffusion D</b><input type="range" id="pD" min="0.02" max="0.30" step="0.01" value="0.15"><output id="oD"></output></div>
+    <div class="sl"><b>Sub-steps / minute</b><input type="range" id="pS" min="1" max="8" step="1" value="3"><output id="oS"></output></div>
+    <div class="sl"><b>Reduction level</b><select id="pR"><option>R0</option><option selected>R1</option><option>R2</option></select></div>
+    <div style="margin-top:8px;display:flex;gap:8px"><button class="btn" id="labReset"><span>Reset to Python run</span></button><button class="btn on" id="labGo"><span>Open in replay ▸</span></button></div>
+    <div style="font-size:13px;color:var(--dim);margin-top:6px">Her constants: Oasis weights .30/.25/.25/.20 · decay 0.02 · Relay damper α .35. Everything else here is my glue — see Framework.</div></div></div>
+  </div>
+  <div style="flex:1;min-width:520px;max-width:900px">
+   <canvas id="labChart" width="880" height="330" style="width:100%;background:#050c1c;border:1px solid #1f3a6e"></canvas>
+   <table class="t" id="labTbl"></table>
+   <div id="labChk" class="warn"></div>
+  </div>
+ </div></div></div>
+
+<!-- AUDIT -->
+<div id="v-audit" class="view"><div class="page" id="auditPage"></div></div>
+<!-- FRAMEWORK -->
+<div id="v-fw" class="view"><div class="page" id="fwPage"></div></div>
+
+<div class="disclaimer"><span><b>Unofficial concept.</b> Not affiliated with or endorsed by the NHL, EA SPORTS or any team; no logos, rosters or licensed assets are used.</span><span>Code, framework &amp; visual style: Caitlyn Randels' Oroboro repos · data: her repos + public sources (cited per view) · example items labeled · speculative modeling, no predictions or betting use.</span></div>
+</div>
