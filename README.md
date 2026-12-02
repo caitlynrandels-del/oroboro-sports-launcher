@@ -8,6 +8,8 @@ Live GitHub Pages site (once deployed): <https://caitlynrandels-del.github.io/or
 
 **iPhone launcher (just the launcher, auto-runs on open):** [launcher/](launcher/) · live URL once Pages is on: <https://caitlynrandels-del.github.io/oroboro-sports-launcher/launcher/> · instant version: [Oroboro Launcher page](https://cursor.com/canvas/store-769d6fe5-af03-4d1f-9e5b-cad2b9a24cc0/e23aed26-bc39-4d1e-9d84-93cb7d00f771)
 
+**Plain-text launcher code:** [launcher/code/](launcher/code/) — save [`oroboro-launcher-autorun.txt`](launcher/code/oroboro-launcher-autorun.txt) as `index.html` and open it; the extracted engine is [`engine.js`](launcher/code/engine.js).
+
 Companion widget: [Oroboro Sports Launcher Widget](https://cursor.com/canvas/store-769d6fe5-af03-4d1f-9e5b-cad2b9a24cc0/3622dce8-9691-4b6d-ba2e-909e7f7b53a2)
 
 Thumbnail gallery of every screenshot, chart, results file, and data file: [FILES.md](FILES.md).
@@ -37,6 +39,8 @@ To re-run the Python simulations you need a local clone of `oroboro-skeletal` (s
 | Path | Contents |
 | --- | --- |
 | `index.html` | GitHub Pages root: self-contained interactive experience |
+| `launcher/` | iPhone / home-screen launcher (auto-runs on open) |
+| `launcher/code/` | Plain-text launcher code: full autorun file and extracted engine |
 | `src/` | Page source (`body.html`, CSS, JS, including the JS port of the engine) |
 | `sim/` | Engine, sport adapters, history/report, chart builder |
 | `fetch/` | Scripts that re-download public data into `public_data/` (not committed) |
