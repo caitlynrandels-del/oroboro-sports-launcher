@@ -100,3 +100,17 @@ Tap any image to open it full size. Speculative modeling only.
 
 - Widget: [launcher/index.html](launcher/index.html) · [launcher/README.md](launcher/README.md)
 - Audit: [launcher_registry/PROVENANCE.md](launcher_registry/PROVENANCE.md) · [registry.json](launcher_registry/registry.json) · [data_index.json](launcher_registry/data_index.json)
+
+
+## oroboro-loop (Python package)
+
+**Speculative modeling only.** Pip-installable Loop (not on PyPI). Install from this repo:
+
+`pip install "git+https://github.com/caitlynrandels-del/oroboro-sports-launcher#subdirectory=packages/oroboro-loop"`
+
+- [packages/oroboro-loop/README.md](packages/oroboro-loop/README.md)
+- [packages/oroboro-loop/MATCH.md](packages/oroboro-loop/MATCH.md) — pseudocode → function map
+- [packages/oroboro-loop/examples/loop_snippet.py](packages/oroboro-loop/examples/loop_snippet.py)
+- [packages/oroboro-loop/pyproject.toml](packages/oroboro-loop/pyproject.toml)
+- [packages/oroboro-loop/src/oroboro_loop/](packages/oroboro-loop/src/oroboro_loop/)
+- [packages/oroboro-loop/tests/test_oroboro_loop.py](packages/oroboro-loop/tests/test_oroboro_loop.py)

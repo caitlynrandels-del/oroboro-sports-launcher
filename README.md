@@ -54,6 +54,8 @@ To re-run the Python simulations you need a local clone of `oroboro-skeletal` (s
 | `data/` | Repo-derived NHL extract and audit, plus the Nov 28 Avalanche–Sharks crossref workbook |
 | `sources/` | Recorded source URLs and row counts for public-data fetches |
 | `build.py` / `run.sh` | Rebuild the page and serve it locally |
+| `world/` | WORLD_MODEL app (physical input → Oroboro pipeline tick → rink / charts) |
+| `packages/oroboro-loop/` | Pip-installable Oroboro Loop (`oroboro-loop`). Not on PyPI; see that folder's README and MATCH.md |
 | `LICENSE` | MIT License, Copyright (c) 2026 Caitlyn Randels |
 
 `public_data/` (about 95 MB of raw downloads) is **not** included. See `.gitignore` and the fetch instructions below.
@@ -97,6 +99,22 @@ The checked-in `index.html` can also be opened directly in a browser; it does no
 The live site is served from the `main` branch root (`index.html`). A `.nojekyll` file is included so GitHub Pages will not run Jekyll on the tree.
 
 To enable it (one time), open the repository on GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` → Folder: `/ (root)` → Save.** After GitHub finishes the first build, the URL above should return HTTP 200.
+
+
+## oroboro-loop (Python package)
+
+**Speculative modeling only.** A pip-installable Loop that makes this one-liner run (bounded; it is not published to PyPI):
+
+```bash
+pip install "git+https://github.com/caitlynrandels-del/oroboro-sports-launcher#subdirectory=packages/oroboro-loop"
+```
+
+```bash
+export OROBORO_LOOP_MAX_STEPS=25
+python -c "from oroboro_loop import *; knowledge={}; exec('def Loop(input, knowledge):\n context=process_previous_knowledge(knowledge, heuristics=True, specifics=\"on_demand\", truncate=True)\n output=process(input, context)\n knowledge=update_knowledge(previous=knowledge, new=output, preserve_heuristics=True, retain_specifics=True)\n return output, knowledge'); exec('while True:\n input=observe()\n output, knowledge=Loop(input, knowledge)')"
+```
+
+`observe()` streams the ESPN finals and launcher predictions already in this repo. Heuristics (jars / node weights) persist in JSON across runs. The package also implements the Oroboro pipeline, Oasis / commit-buffer gates, and WORLD_MODEL counterparts; see [packages/oroboro-loop/MATCH.md](packages/oroboro-loop/MATCH.md) and [packages/oroboro-loop/README.md](packages/oroboro-loop/README.md). CLI: `oroboro-loop run --max-steps 50`.
 
 ## License
 
