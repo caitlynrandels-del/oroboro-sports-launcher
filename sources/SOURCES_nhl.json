@@ -1,0 +1,28 @@
+{
+ "team_seasons": {
+  "url": "https://api.nhle.com/stats/rest/en/team/summary?isAggregate=false&isGame=false&start=1700&limit=100&sort=%5B%7B%22property%22%3A%20%22seasonId%22%2C%20%22direction%22%3A%20%22ASC%22%7D%2C%20%7B%22property%22%3A%20%22teamId%22%2C%20%22direction%22%3A%20%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3E%3D19171918%20and%20seasonId%3C%3D20262027",
+  "rows": 1791
+ },
+ "skaters_career": {
+  "url": "https://api.nhle.com/stats/rest/en/skater/summary?isAggregate=true&isGame=false&start=7900&limit=100&sort=%5B%7B%22property%22%3A%20%22points%22%2C%20%22direction%22%3A%20%22DESC%22%7D%2C%20%7B%22property%22%3A%20%22playerId%22%2C%20%22direction%22%3A%20%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3E%3D19171918%20and%20seasonId%3C%3D20262027",
+  "rows": 7942
+ },
+ "goalies_career": {
+  "url": "https://api.nhle.com/stats/rest/en/goalie/summary?isAggregate=true&isGame=false&start=900&limit=100&sort=%5B%7B%22property%22%3A%20%22wins%22%2C%20%22direction%22%3A%20%22DESC%22%7D%2C%20%7B%22property%22%3A%20%22playerId%22%2C%20%22direction%22%3A%20%22ASC%22%7D%5D&cayenneExp=gameTypeId%3D2%20and%20seasonId%3E%3D19171918%20and%20seasonId%3C%3D20262027",
+  "rows": 903
+ },
+ "col_schedule_20252026": {
+  "url": "https://api-web.nhle.com/v1/club-schedule-season/COL/20252026",
+  "rows": 101,
+  "completed": 95
+ },
+ "col_schedule_20262027": {
+  "url": "https://api-web.nhle.com/v1/club-schedule-season/COL/20262027",
+  "rows": 88,
+  "completed": 26
+ },
+ "col_pbp": {
+  "url": "https://api-web.nhle.com/v1/gamecenter/{gameId}/play-by-play",
+  "games": 121
+ }
+}
