@@ -1,0 +1,188 @@
+{
+ "label": "DISGUISED REPLAY \u2014 replay accuracy is in-sample/leaked (model has seen the answer); NOT predictive skill. First-pass numbers are honest (sealed before reveal).",
+ "first_pass_chain_head": "0d25245b875dda9e9b060185b787e6677385052af0d36d6e3980b22f051bf25d",
+ "learners": {
+  "online_logistic_layer": "SGD lr=0.05 on standardized pre-game features",
+  "feature_fingerprint_jar": "key = features quantized to 0.5 sd; Bayesian blend prior weight 2.0",
+  "team_pair_jar": "identity-kept only; key=(home id, away id)",
+  "post_game_elo": "identity-kept only; GBM + stack re-run with post-game Elo features"
+ },
+ "results": {
+  "all": {
+   "p_static": {
+    "n": 2151,
+    "acc": 0.7564,
+    "brier": 0.152
+   },
+   "p_first": {
+    "n": 2151,
+    "acc": 0.7206,
+    "brier": 0.1857
+   },
+   "p_replay_disguised": {
+    "n": 2151,
+    "acc": 0.9451,
+    "brier": 0.0523,
+    "mean_shift_toward_actual": 0.1536,
+    "miss_to_hit": 508,
+    "hit_to_miss": 25
+   },
+   "p_replay_disguised_layer_only": {
+    "n": 2151,
+    "acc": 0.8382,
+    "brier": 0.1168,
+    "mean_shift_toward_actual": 0.0773,
+    "miss_to_hit": 349,
+    "hit_to_miss": 96
+   },
+   "p_replay_identity": {
+    "n": 2151,
+    "acc": 0.9986,
+    "brier": 0.0219,
+    "mean_shift_toward_actual": 0.2095,
+    "miss_to_hit": 598,
+    "hit_to_miss": 0
+   },
+   "p_replay_identity_only": {
+    "n": 2151,
+    "acc": 0.9582,
+    "brier": 0.0618,
+    "mean_shift_toward_actual": 0.1203,
+    "miss_to_hit": 517,
+    "hit_to_miss": 6
+   }
+  },
+  "nhl": {
+   "p_static": {
+    "n": 218,
+    "acc": 0.5229,
+    "brier": 0.2424
+   },
+   "p_first": {
+    "n": 218,
+    "acc": 0.5,
+    "brier": 0.2927
+   },
+   "p_replay_disguised": {
+    "n": 218,
+    "acc": 0.9862,
+    "brier": 0.0576,
+    "mean_shift_toward_actual": 0.2794,
+    "miss_to_hit": 106,
+    "hit_to_miss": 0
+   },
+   "p_replay_disguised_layer_only": {
+    "n": 218,
+    "acc": 0.8394,
+    "brier": 0.1296,
+    "mean_shift_toward_actual": 0.1756,
+    "miss_to_hit": 81,
+    "hit_to_miss": 7
+   },
+   "p_replay_identity": {
+    "n": 218,
+    "acc": 1.0,
+    "brier": 0.0266,
+    "mean_shift_toward_actual": 0.3478,
+    "miss_to_hit": 109,
+    "hit_to_miss": 0
+   },
+   "p_replay_identity_only": {
+    "n": 218,
+    "acc": 0.9908,
+    "brier": 0.1068,
+    "mean_shift_toward_actual": 0.1663,
+    "miss_to_hit": 107,
+    "hit_to_miss": 0
+   }
+  },
+  "nba": {
+   "p_static": {
+    "n": 223,
+    "acc": 0.6502,
+    "brier": 0.217
+   },
+   "p_first": {
+    "n": 223,
+    "acc": 0.6413,
+    "brier": 0.2501
+   },
+   "p_replay_disguised": {
+    "n": 223,
+    "acc": 0.9686,
+    "brier": 0.055,
+    "mean_shift_toward_actual": 0.2246,
+    "miss_to_hit": 74,
+    "hit_to_miss": 1
+   },
+   "p_replay_disguised_layer_only": {
+    "n": 223,
+    "acc": 0.8161,
+    "brier": 0.1237,
+    "mean_shift_toward_actual": 0.13,
+    "miss_to_hit": 49,
+    "hit_to_miss": 10
+   },
+   "p_replay_identity": {
+    "n": 223,
+    "acc": 0.9955,
+    "brier": 0.0272,
+    "mean_shift_toward_actual": 0.2847,
+    "miss_to_hit": 79,
+    "hit_to_miss": 0
+   },
+   "p_replay_identity_only": {
+    "n": 223,
+    "acc": 0.9283,
+    "brier": 0.0958,
+    "mean_shift_toward_actual": 0.1388,
+    "miss_to_hit": 65,
+    "hit_to_miss": 1
+   }
+  },
+  "ncaam": {
+   "p_static": {
+    "n": 1710,
+    "acc": 0.8,
+    "brier": 0.132
+   },
+   "p_first": {
+    "n": 1710,
+    "acc": 0.7591,
+    "brier": 0.1636
+   },
+   "p_replay_disguised": {
+    "n": 1710,
+    "acc": 0.9368,
+    "brier": 0.0512,
+    "mean_shift_toward_actual": 0.1283,
+    "miss_to_hit": 328,
+    "hit_to_miss": 24
+   },
+   "p_replay_disguised_layer_only": {
+    "n": 1710,
+    "acc": 0.8409,
+    "brier": 0.1142,
+    "mean_shift_toward_actual": 0.0579,
+    "miss_to_hit": 219,
+    "hit_to_miss": 79
+   },
+   "p_replay_identity": {
+    "n": 1710,
+    "acc": 0.9988,
+    "brier": 0.0206,
+    "mean_shift_toward_actual": 0.182,
+    "miss_to_hit": 410,
+    "hit_to_miss": 0
+   },
+   "p_replay_identity_only": {
+    "n": 1710,
+    "acc": 0.9579,
+    "brier": 0.0517,
+    "mean_shift_toward_actual": 0.112,
+    "miss_to_hit": 345,
+    "hit_to_miss": 5
+   }
+  }
+ }
+}

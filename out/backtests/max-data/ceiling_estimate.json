@@ -1,0 +1,27 @@
+{
+ "nhl": {
+  "observed_sd_winpct": 0.1007,
+  "teams": 31,
+  "games_per_team": 82,
+  "luck_share": 0.71,
+  "skill_share": 0.29,
+  "ceiling_accuracy": 0.645
+ },
+ "nba": {
+  "observed_sd_winpct": 0.1485,
+  "teams": 30,
+  "games_per_team": 82,
+  "luck_share": 0.54,
+  "skill_share": 0.46,
+  "ceiling_accuracy": 0.73
+ },
+ "ncaam": {
+  "observed_sd_winpct": 0.1742,
+  "teams": 353,
+  "games_per_team": 32,
+  "luck_share": 0.47,
+  "skill_share": 0.53,
+  "ceiling_accuracy": 0.765
+ },
+ "note": "Weissbock & Inkpen (2014, Canadian AI, 'Combining Textual Pre-game Reports and Statistical Data for Predicting Success in the NHL') method: find the luck share whose simulated season win% spread matches the observed spread; ceiling = skill + luck/2. Their NHL figure was ~62%. NCAAM figure is distorted by very unequal schedules (conference play, non-D1 opponents) and is a weak estimate. Estimate only."
+}
