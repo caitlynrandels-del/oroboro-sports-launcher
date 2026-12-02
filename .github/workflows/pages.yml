@@ -18,6 +18,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Decode images if base64 copies are still present
+        run: |
+          if [ -d assets-b64 ]; then python3 scripts/decode_images.py; fi
       - name: Select site files
         run: |
           mkdir -p _site
