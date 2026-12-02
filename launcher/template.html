@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Oroboro Launcher</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Oroboro">
+<meta name="description" content="Oroboro Sports Launcher. Speculative modeling only.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" type="image/png" href="icon-192.png">
+<style>
+:root{--c:#00e5ff;--c2:#00a9bd;--dim:#00606c;--line:#06323a;--bg:#000;--amber:#ffb454;--ok:#4dffb0;--bad:#ff6b6b;
+--sat:env(safe-area-inset-top,0px);--sab:env(safe-area-inset-bottom,0px);--sal:env(safe-area-inset-left,0px);--sar:env(safe-area-inset-right,0px)}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;background:var(--bg);color:#bff7ff;font:15px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif;-webkit-text-size-adjust:100%}
+body{min-height:100vh;padding:calc(var(--sat) + 10px) calc(var(--sar) + 14px) calc(var(--sab) + 28px) calc(var(--sal) + 14px);
+background:linear-gradient(var(--bg),var(--bg)) padding-box;position:relative;overflow-x:hidden}
+body::before{content:"";position:fixed;left:0;right:0;bottom:0;height:42vh;z-index:-1;pointer-events:none;
+background:linear-gradient(transparent,rgba(0,229,255,.07)),repeating-linear-gradient(90deg,rgba(0,229,255,.10) 0 1px,transparent 1px 38px),repeating-linear-gradient(0deg,rgba(0,229,255,.10) 0 1px,transparent 1px 34px);
+-webkit-mask-image:linear-gradient(transparent,#000);mask-image:linear-gradient(transparent,#000)}
+main{max-width:560px;margin:0 auto}
+header{display:flex;align-items:center;gap:12px;padding:6px 0 10px}
+header svg{width:46px;height:46px;flex:none;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+h1{margin:0;font-size:19px;letter-spacing:.14em;color:var(--c);font-weight:700}
+.sub{font-size:11px;letter-spacing:.12em;color:var(--amber);text-transform:uppercase;margin-top:2px}
+.pill{margin-left:auto;font:700 11px ui-monospace,Menlo,monospace;letter-spacing:.08em;border:1px solid var(--c2);color:var(--c);padding:5px 9px;border-radius:99px;white-space:nowrap}
+.pill.done{color:var(--ok);border-color:var(--ok)}
+.pill i{display:inline-block;width:7px;height:7px;border-radius:50%;background:currentColor;margin-right:6px;animation:blink 1s infinite}
+.pill.done i{animation:none}
+@keyframes blink{50%{opacity:.2}}
+.card{border:1px solid var(--line);background:rgba(0,20,24,.72);border-radius:14px;padding:12px;margin:10px 0;box-shadow:0 0 0 1px rgba(0,229,255,.04) inset}
+.lbl{font-size:11px;letter-spacing:.14em;color:var(--c2);text-transform:uppercase;margin:0 0 8px}
+#term{margin:0;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;color:#9ff4ff;white-space:pre-wrap;word-break:break-word;min-height:300px}
+#term .cmd{color:#fff}#term .st{color:var(--c);font-weight:700}#term .ok{color:var(--ok)}#term .bad{color:var(--bad)}#term .am{color:var(--amber)}#term .dim{color:#5aa7b3}
+.cur::after{content:"▌";color:var(--c);animation:blink 1s infinite}
+.row{display:flex;flex-wrap:wrap;gap:8px}
+button,a.btn{appearance:none;-webkit-appearance:none;font:600 15px -apple-system,system-ui,sans-serif;color:var(--c);background:rgba(0,229,255,.06);border:1.5px solid var(--c2);border-radius:12px;min-height:50px;padding:0 14px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;touch-action:manipulation;cursor:pointer}
+button:active,a.btn:active{background:rgba(0,229,255,.25)}
+button.on{background:var(--c);color:#001418;border-color:var(--c)}
+.sports button{flex:1 1 calc(20% - 8px);min-width:56px;padding:0 6px;font-size:14px}
+.games button{flex:1 1 calc(50% - 8px);flex-direction:column;align-items:flex-start;justify-content:center;min-height:54px;padding:6px 10px;text-align:left;line-height:1.2}
+.games button small{font:500 11px ui-monospace,Menlo,monospace;opacity:.8}
+.games button b{font-size:13px}
+.big{flex:1 1 100%;min-height:58px;font-size:17px;letter-spacing:.1em}
+.big.p{background:var(--c);color:#001418}
+.mets{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.met{border:1px solid var(--line);border-radius:10px;padding:9px 10px}
+.met b{display:block;font:700 16px ui-monospace,Menlo,monospace;color:#fff;overflow-wrap:anywhere}
+.met span{font-size:11px;color:var(--c2);letter-spacing:.06em}
+.met.ok b{color:var(--ok)}.met.bad b{color:var(--bad)}
+svg.ch{width:100%;height:auto;display:block;margin-top:10px}
+table{width:100%;border-collapse:collapse;font:12px ui-monospace,Menlo,monospace;margin-top:8px}
+td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--c2);font-weight:600}
+td.r,th.r{text-align:right}
+.links a.btn{flex:1 1 100%;justify-content:space-between}
+.links a.btn span{font-size:11px;font-weight:500;opacity:.7}
+.note{font-size:12px;color:#6fb9c4;margin:8px 0 0}
+footer{font-size:11px;color:#4e8e99;text-align:center;margin-top:14px;letter-spacing:.04em}
+.hide{display:none}
+@media (prefers-reduced-motion:reduce){header svg,.pill i,.cur::after{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg viewBox="0 0 64 64" fill="none" stroke="#00e5ff" stroke-width="3" aria-hidden="true"><path d="M32 6a26 26 0 1 1-18 7"/><path d="M8 8l8 4-5 7z" fill="#00e5ff"/><polygon points="32,18 45,25 45,39 32,46 19,39 19,25" stroke-width="2"/><path d="M32 32V18M32 32l13-7M32 32L19 25" stroke-width="1" opacity=".6"/></svg>
+<div><h1>OROBORO</h1><div class="sub">Speculative modeling only</div></div>
+<div class="pill" id="pill"><i></i><span>RUNNING</span></div>
+</header>
+
+<section class="card"><p class="lbl">Launcher · live run</p><pre id="term" aria-live="polite"></pre></section>
+
+<section class="card">
+<p class="lbl">Sport</p><div class="row sports" id="sports"></div>
+<p class="lbl" style="margin-top:12px">Game</p><div class="row games" id="games"></div>
+<div class="row" style="margin-top:12px"><button class="big p" id="rerun">↻ RE-RUN</button><button class="big" id="runall">RUN ALL GAMES</button></div>
+<p class="note" id="note"></p>
+</section>
+
+<section class="card hide" id="res">
+<p class="lbl">Results</p>
+<div class="mets" id="mets"></div>
+<svg class="ch" id="chart" viewBox="0 0 360 150" role="img" aria-label="Excitement over time, full field versus reduced"></svg>
+<table id="evt"></table>
+</section>
+
+<section class="card hide" id="allres"><p class="lbl">All embedded games in this sport</p><table id="alltab"></table></section>
+
+<section class="card links"><p class="lbl">Open</p><div class="row">
+<a class="btn" href="https://caitlynrandels-del.github.io/oroboro-sports-launcher/" target="_blank" rel="noopener">Full game <span>github.io</span></a>
+<a class="btn" href="https://github.com/caitlynrandels-del/oroboro-sports-launcher" target="_blank" rel="noopener">Repo &amp; code <span>github.com</span></a>
+<a class="btn" href="https://cursor.com/canvas/store-769d6fe5-af03-4d1f-9e5b-cad2b9a24cc0/3622dce8-9691-4b6d-ba2e-909e7f7b53a2" target="_blank" rel="noopener">Widget page <span>cursor.com</span></a>
+</div></section>
+<footer>Unofficial fan concept · no EA / league logos · speculative modeling only · works offline once opened</footer>
+</main>
+<script>
+"use strict";
+const D=/*__DATA__*/null;
+const SPORTS=["NHL","NBA","NFL","MLB","Soccer"];
+const OW={N:.3,T:.25,C:.25,R:.2},NOV={opener:1,equalizer:.9,go_ahead:1,extend:.5,cut:.6},RELAY={alpha:.35,gain:1,restLevy:10,pressureLimit:.5};
+const P={D:.15,decay:.02,spm:3,commit:.65,buffer:.325,admit:.5,sector:5};
+function pyFloorDiv(a,b){let mod=a%b,div=(a-mod)/b;if(mod!==0&&((b<0)!==(mod<0))){mod+=b;div-=1;}let fd=Math.floor(div);if(div-fd>.5)fd+=1;return fd;}
+const gateOf=S=>S>=P.commit?"commit":S>=P.buffer?"buffer":"recycle";
+function parseEv(g,k){const names=g.n?g.n.split("|"):[];return g.e.split(";").map((s,i)=>{const p=s.split(",").map(Number);return{t:p[0],x:p[1],z:p[2],team:p[3],value:p[4],amp:k*p[4],C:p[5],label:names[i]||"",S:0,jlb:0,jtype:"",gate:""};});}
+/* Oroboro engine: JS port of ChunkGrid.locate, diffuse_step, Oasis gate, Relay damper, R1 reduction (same as src/v2.js) */
+function simulate(sd,g){const t0=performance.now(),s=sd.sp;const spec={W:s[0],L:s[1],nx:s[2],nz:s[3],Treg:s[4],unit:s[5],res_k:s[6],res_window:s[7],T:g.T};
+const ev=parseEv(g,sd.k);let a=0,b=0;const types={opener:0,equalizer:0,go_ahead:0,extend:0,cut:0};
+ev.forEach((e,i)=>{const lb=a-b;if(e.team===0)a+=e.value;else b+=e.value;const la=a-b;let ty;
+ if(i===0)ty="opener";else if(la===0)ty="equalizer";else if((lb<=0&&0<la)||(lb>=0&&0>la))ty="go_ahead";else if(Math.abs(la)>Math.abs(lb))ty="extend";else ty="cut";e.jlb=lb;e.jtype=ty;types[ty]++;});
+ev.forEach(e=>{const N=NOV[e.jtype],Tn=(1/(1+Math.abs(e.jlb)/spec.unit))*(.5+.5*Math.min(e.t,spec.Treg)/spec.Treg);let near=0;for(const o of ev)if(o!==e&&Math.abs(o.t-e.t)<=spec.res_window)near++;
+ const R=Math.min(1,near/(3*spec.res_k));e.S=OW.N*N+OW.T*Tn+OW.C*e.C+OW.R*R;e.gate=gateOf(e.S);});
+const {nx,nz,W,L,T}=spec,n=nx*nz,wE=new Float64Array(n);let cnt=0;
+for(let z=0;z<nz;z++)for(let x=0;x<nx;x++){if((x+.5)*(W/nx)>=W*2/3){wE[z*nx+x]=1;cnt++;}}for(let i=0;i<n;i++)wE[i]/=cnt;
+const cell=e=>{const sx=W/nx,sz=L/nz;let ix=Math.min(nx-1,Math.max(0,pyFloorDiv(e.x,sx))),iz=Math.min(nz-1,Math.max(0,pyFloorDiv(e.z,sz)));if(e.x>=W)ix=nx-1;if(e.z>=L)iz=nz-1;return[ix,iz];};
+const step=u=>{const o=new Float64Array(n);for(let z=0;z<nz;z++)for(let x=0;x<nx;x++){const up=u[Math.max(z-1,0)*nx+x],dn=u[Math.min(z+1,nz-1)*nx+x],lf=u[z*nx+Math.max(x-1,0)],rt=u[z*nx+Math.min(x+1,nx-1)];o[z*nx+x]=u[z*nx+x]*(1-P.decay-P.D)+(up+dn+lf+rt)/4*P.D;}return o;};
+const runField=(t0,t1,init)=>{let u=init?Float64Array.from(init):new Float64Array(n);const out=[Float64Array.from(u)];
+ for(let m=t0;m<t1;m++){for(const e of ev){if(m<=e.t&&e.t<m+1&&e.gate!=="recycle"){const c=cell(e);u[c[1]*nx+c[0]]+=e.S*e.amp*(e.gate==="commit"?1:P.admit);}}for(let k=0;k<P.spm;k++)u=step(u);out.push(Float64Array.from(u));}return out;};
+const sumw=(F,w)=>F.map(f=>{let q=0;for(let i=0;i<n;i++)q+=f[i]*(w?w[i]:1);return q;});
+const reduceR1=u=>{let tot=0;for(let i=0;i<n;i++)tot+=u[i];const r=new Float64Array(n);if(tot<=0)return r;let sx=0,sz=0;for(let z=0;z<nz;z++)for(let x=0;x<nx;x++){sx+=u[z*nx+x]*x;sz+=u[z*nx+x]*z;}r[Math.round(sz/tot)*nx+Math.round(sx/tot)]=tot;return r;};
+const F=runField(0,T);let carry=new Float64Array(n);const RF=[];
+for(let a0=0,i=0;a0<T;a0+=P.sector,i++){const seg=runField(a0,Math.min(a0+P.sector,T),reduceR1(carry));carry=seg[seg.length-1];(i===0?seg:seg.slice(1)).forEach(f=>RF.push(f));}
+const E=sumw(F,wE),RE=sumw(RF,wE),tots=sumw(F),rtots=sumw(RF);
+let pr=0;const dm=[];for(let m=0;m<T;m++){let pulse=RELAY.restLevy;for(const e of ev)if(m<=e.t&&e.t<m+1)pulse+=e.gate==="commit"?10:e.gate==="buffer"?5:1;const spike=Math.max(0,(pulse-RELAY.restLevy)/Math.max(1,RELAY.restLevy));pr=(1-RELAY.alpha)*pr+RELAY.alpha*RELAY.gain*spike;dm.push({pressure:pr,limit:Math.max(.05,.2-.15*Math.min(1,pr/RELAY.pressureLimit))});}
+let wm=0,worst=-1;for(let m=0;m<E.length;m++){const d=Math.abs(E[m]-RE[m]);if(d>worst){worst=d;wm=m;}}
+const pk=Math.max(...E),dmr=dm[Math.min(Math.max(wm-1,0),T-1)],gates=[0,0,0];ev.forEach(e=>{gates[e.gate==="commit"?0:e.gate==="buffer"?1:2]++;});
+const peakAll=Math.max(...F.map(f=>{let q=0;for(let i=0;i<n;i++)q+=f[i];return .5*q/n;}));
+return{ev,E,RE,peakAll,tot:tots[tots.length-1],rtot:rtots[rtots.length-1],pk,pkm:E.indexOf(pk),worst,wm,lim:dmr.limit,pr:dmr.pressure,coh:worst<dmr.limit,rel:worst/Math.max(1e-12,pk),gates,ms:Math.round(performance.now()-t0),spec,types};}
+function parity(r,g){const py=g.py,dPk=Math.abs(r.pk-py[0]),dW=Math.abs(r.worst-py[2]),dTot=Math.abs(r.tot-py[6]);
+const ok=dPk<=1e-6*py[0]+1e-9&&dW<=1e-6*py[2]+1e-9&&dTot<=1e-6*py[6]+1e-9&&r.pkm===py[1]&&r.wm===py[3]&&r.coh===(py[5]===1)&&r.gates[0]===py[7]&&r.gates[1]===py[8]&&r.gates[2]===py[9];return{ok,dPk,dW,dTot};}
+const f6=x=>x.toFixed(6),f3=x=>x.toFixed(3);
+const esc=s=>String(s).replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]));
+/* ---------- terminal lines: [text, css class] ---------- */
+function makeLines(sk,sd,g,r){const sp=r.spec,L=[],pa=parity(r,g);
+L.push(["[1/6] ISOLATE","st"]);
+L.push(["  "+g.t+" · "+g.d+" · final "+g.f]);
+L.push(["  grid "+sp.nx+"x"+sp.nz+" over "+sp.W+"x"+sp.L+" · T="+sp.T+" min"]);
+L.push(["  "+Math.ceil(sp.T/P.sector)+" sectors of "+P.sector+" min · "+r.ev.length+" scoring events"]);
+L.push(["  opener "+r.types.opener+" · equalizer "+r.types.equalizer+" · go_ahead "+r.types.go_ahead+" · extend "+r.types.extend+" · cut "+r.types.cut,"dim"]);
+L.push(["[2/6] REDUCE (R1)","st"]);L.push(["  sector state → centroid cell, mass kept"]);L.push(["  1 of "+sp.nx*sp.nz+" cells per sector boundary"]);
+L.push(["[3/6] PROCESS (Oasis gate + diffusion)","st"]);
+const top=r.ev.map((e,i)=>({e,i})).sort((p,q)=>q.e.S-p.e.S).slice(0,6).sort((p,q)=>p.i-q.i);
+top.forEach(q=>L.push(["  #"+(q.i+1)+" "+q.e.t.toFixed(1)+"' "+q.e.jtype+" S="+f3(q.e.S)+" "+q.e.gate+(q.e.label?" · "+q.e.label:""),q.e.gate==="commit"?"am":""]));
+if(r.ev.length>6)L.push(["  … "+(r.ev.length-6)+" more (top 6 by S shown)","dim"]);
+L.push(["  gates commit "+r.gates[0]+" · buffer "+r.gates[1]+" · recycle "+r.gates[2]]);
+L.push(["  D="+P.D+" decay="+P.decay+" · "+sp.T*P.spm+" steps × 2 fields"]);
+L.push(["[4/6] RECONCILE","st"]);L.push(["  worst |E − E_R1| = "+f6(r.worst)+" @ min "+r.wm]);L.push(["  Relay limit = "+f6(r.lim)+" (pressure "+f3(r.pr)+")"]);
+L.push(["[5/6] RECOMBINE","st"]);L.push(["  peak east-cone E = "+f6(r.pk)+" @ min "+r.pkm]);
+L.push(["  peak all-ice "+f6(r.peakAll)+" · end mass "+f6(r.tot)+" (R1 "+f6(r.rtot)+")"]);
+L.push(["[6/6] OBSERVABLE EQUIVALENCE","st"]);
+L.push(["  residual/peak "+(100*r.rel).toFixed(1)+"% vs limit → "+(r.coh?"COHERENT ✓":"NOT COHERENT ✗"),r.coh?"ok":"bad"]);
+L.push(["  vs Python reference: Δpeak "+pa.dPk.toExponential(1)+" Δresid "+pa.dW.toExponential(1)+" "+(pa.ok?"MATCH ✓":"MISMATCH ✗"),pa.ok?"ok":"bad"]);
+L.push(["✓ done in "+r.ms+" ms · speculative modeling only","ok"]);return L;}
+/* ---------- UI ---------- */
+const $=s=>document.querySelector(s);
+const term=$("#term"),pill=$("#pill");
+let S={sport:"NHL",gid:D.NHL.g[0].id},token=0,timers=[];
+const later=(fn,ms)=>{timers.push(setTimeout(fn,ms));};const clear=()=>{timers.forEach(clearTimeout);timers=[];};
+function setPill(done){pill.className="pill"+(done?" done":"");pill.innerHTML="<i></i><span>"+(done?"DONE":"RUNNING")+"</span>";}
+function play(cmd,lines,onDone){clear();const my=++token;setPill(false);$("#res").classList.add("hide");$("#allres").classList.add("hide");term.innerHTML="";
+ const cl=document.createElement("div");cl.className="cmd cur";term.appendChild(cl);let k=0;
+ const next=i=>{if(token!==my)return;if(i>=lines.length){cl.className="cmd";setPill(true);onDone&&onDone();return;}
+  const d=document.createElement("div");if(lines[i][1])d.className=lines[i][1];d.textContent=lines[i][0];term.appendChild(d);window.scrollTo(0,0);
+  later(()=>next(i+1),lines[i][1]==="st"?220:60);};
+ const type=()=>{if(token!==my)return;k=Math.min(cmd.length,k+3);cl.textContent="$ "+cmd.slice(0,k);if(k<cmd.length)later(type,18);else later(()=>next(0),220);};
+ type();}
+function pickedGame(){const sd=D[S.sport];return sd.g.find(g=>g.id===S.gid)||sd.g[0];}
+function runOne(auto){const sd=D[S.sport],g=pickedGame();S.gid=g.id;renderControls();const r=simulate(sd,g);
+ play("oro run --sport "+S.sport.toLowerCase()+" --game "+g.id+(auto?" --autorun":""),makeLines(S.sport,sd,g,r),()=>showRes(sd,g,r));}
+function runAll(){const sd=D[S.sport];renderControls();const rows=[],L=[["[1/6] ISOLATE · "+sd.g.length+" games","st"],["[2/6] REDUCE · R1 per game","st"],["[3/6] PROCESS · Oasis + diffusion","st"]];let coh=0,ok=0;
+ sd.g.forEach(g=>{const r=simulate(sd,g),pa=parity(r,g);if(r.coh)coh++;if(pa.ok)ok++;rows.push([g.d,g.t+" "+g.f,f6(r.pk)+" @"+r.pkm,(100*r.rel).toFixed(1)+"%",r.coh]);L.push(["  "+g.id+" peak "+f6(r.pk)+" @"+r.pkm]);});
+ L.push(["[4/6] RECONCILE · "+coh+"/"+sd.g.length+" within Relay limit","st"]);L.push(["[5/6] RECOMBINE · table below","st"]);L.push(["[6/6] OBSERVABLE EQUIVALENCE","st"]);
+ L.push(["  JS vs Python reference: "+ok+"/"+sd.g.length+" MATCH ✓","ok"]);L.push(["✓ done · speculative modeling only","ok"]);
+ play("oro run --sport "+S.sport.toLowerCase()+" --all",L,()=>{$("#alltab").innerHTML="<tr><th>Date</th><th>Game</th><th class=r>Peak E</th><th class=r>Res</th><th></th></tr>"+rows.map(q=>"<tr><td>"+q[0].slice(2)+"</td><td>"+esc(q[1])+"</td><td class=r>"+q[2]+"</td><td class=r>"+q[3]+"</td><td>"+(q[4]?"✓":"✗")+"</td></tr>").join("");$("#allres").classList.remove("hide");});}
+function showRes(sd,g,r){$("#mets").innerHTML=[["Peak east-cone E",f6(r.pk),"minute "+r.pkm,""],["Worst R0↔R1 residual",f6(r.worst),"minute "+r.wm,""],["Relay limit",f6(r.lim),"pressure "+f3(r.pr),""],["Observable equivalence",r.coh?"COHERENT":"NOT COHERENT",(100*r.rel).toFixed(1)+"% of peak",r.coh?"ok":"bad"]]
+ .map(m=>'<div class="met '+m[3]+'"><b>'+m[1]+"</b><span>"+m[0]+" · "+m[2]+"</span></div>").join("");
+ const W=360,H=150,pl=8,pr=8,pt=12,pb=22,mx=Math.max(...r.E,...r.RE)*1.12||1,T=r.E.length-1,X=m=>pl+(W-pl-pr)*m/T,Y=v=>pt+(H-pt-pb)*(1-v/mx);
+ const path=a=>a.map((v,m)=>(m?"L":"M")+X(m).toFixed(1)+" "+Y(v).toFixed(1)).join("");
+ let svg='';for(let i=0;i<=4;i++)svg+='<line x1="'+pl+'" x2="'+(W-pr)+'" y1="'+(pt+(H-pt-pb)*i/4)+'" y2="'+(pt+(H-pt-pb)*i/4)+'" stroke="#06323a"/>';
+ svg+='<path d="'+path(r.E)+'" fill="none" stroke="#00e5ff" stroke-width="2"/><path d="'+path(r.RE)+'" fill="none" stroke="#ffb454" stroke-width="1.5" stroke-dasharray="4 3"/>';
+ r.ev.forEach(e=>{const cx=X(Math.min(T,e.t));svg+='<circle cx="'+cx.toFixed(1)+'" cy="'+(H-pb+8)+'" r="3.2" fill="'+(e.team===0?"#00e5ff":"none")+'" stroke="'+(e.team===0?"#00e5ff":"#ffb454")+'"/>';});
+ svg+='<line x1="'+X(r.pkm)+'" x2="'+X(r.pkm)+'" y1="'+pt+'" y2="'+(H-pb)+'" stroke="#4dffb0" stroke-dasharray="2 3"/><text x="'+Math.min(W-60,X(r.pkm)+4)+'" y="'+(pt+8)+'" fill="#4dffb0" font-size="10" font-family="ui-monospace,monospace">peak @'+r.pkm+'</text>';
+ svg+='<text x="'+pl+'" y="'+(H-1)+'" fill="#5aa7b3" font-size="9" font-family="ui-monospace,monospace">0</text><text x="'+(W-pr)+'" y="'+(H-1)+'" text-anchor="end" fill="#5aa7b3" font-size="9" font-family="ui-monospace,monospace">'+T+' min · cyan full field · amber reduced R1 · dots = scores</text>';
+ $("#chart").innerHTML=svg;
+ const rows=r.ev.slice().sort((p,q)=>q.S-p.S).slice(0,8);$("#evt").innerHTML="<tr><th>Min</th><th>Event</th><th>Type</th><th class=r>S</th><th>Gate</th></tr>"+rows.map(e=>"<tr><td>"+e.t.toFixed(1)+"'</td><td>"+esc(e.label||((e.team===0?(sd.a==="home"?"team 1":sd.a):"opp")+" +"+e.value))+"</td><td>"+e.jtype+"</td><td class=r>"+e.S.toFixed(3)+"</td><td>"+e.gate+"</td></tr>").join("");
+ $("#res").classList.remove("hide");}
+function renderControls(){const sd=D[S.sport];
+ $("#sports").innerHTML=SPORTS.map(s=>'<button data-s="'+s+'" class="'+(s===S.sport?"on":"")+'">'+s+"</button>").join("");
+ $("#games").innerHTML=sd.g.map(g=>'<button data-g="'+g.id+'" class="'+(g.id===S.gid?"on":"")+'"><b>'+esc(g.t)+"</b><small>"+g.d+" · "+esc(g.f)+"</small></button>").join("");
+ $("#note").textContent=sd.g.length+" of "+sd.tot+" "+S.sport+" games embedded for offline use · team of interest: "+(sd.a==="home"?"team listed first":sd.a)+".";}
+document.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;
+ if(b.dataset.s){S.sport=b.dataset.s;S.gid=D[S.sport].g[0].id;runOne(false);}
+ else if(b.dataset.g){S.gid=b.dataset.g;runOne(false);}
+ else if(b.id==="rerun")runOne(false);else if(b.id==="runall")runAll();});
+/* AUTORUN: starts on load with no taps. Optional deep link: #NBA/NUGGETS_1023 */
+(function boot(){const h=decodeURIComponent(location.hash.slice(1)).split("/");if(h[0]&&D[h[0]]){S.sport=h[0];if(h[1]&&D[h[0]].g.some(g=>g.id===h[1]))S.gid=h[1];else S.gid=D[h[0]].g[0].id;}
+ const go=()=>runOne(true);if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",go);else go();})();
+if("serviceWorker" in navigator&&/^https?:/.test(location.protocol)){addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}));}
+</script>
+</body>
+</html>
