@@ -1,0 +1,15 @@
+sport,jar,definition,born,games_at_promotion,games_since_promotion,effect_logit,effect_pp_at_50pct,merged_from,state
+NHL,1,"rest_h∈[3,+inf) & hsplit∈[0.592,+inf)",2025-10-28,85,127,-0.1426,-3.56,[],used_for_Dec1_predictions
+NBA,1,"gap∈[-inf,0.181) & rest_a∈[-inf,2)",2026-03-05,87,26,-0.056,-1.4,[],used_for_Dec1_predictions
+NCAAM,23,"gp_a∈[-inf,1)",2025-11-20,352,557,0.3707,9.16,[],used_for_Dec1_predictions
+NCAAM,31,"rest_d∈[-inf,-1) & rest_a∈[6,+inf)",2026-11-25,246,49,0.3409,8.44,[],used_for_Dec1_predictions
+NCAAM,30,"rest_d∈[-inf,-2) & sday∈[-inf,22)",2026-11-20,177,14,0.31,7.69,[],used_for_Dec1_predictions
+NCAAM,16,"gp_h∈[-inf,2)",2025-11-03,169,719,0.3036,7.53,[],used_for_Dec1_predictions
+NCAAM,3,known=False,2024-11-22,82,203,0.2899,7.2,[],used_for_Dec1_predictions
+NCAAM,29,"rest_d∈[-inf,-1) & sday∈[-inf,22)",2026-11-18,199,54,0.2591,6.44,[],used_for_Dec1_predictions
+NCAAM,28,"sday∈[-inf,22) & strk_h∈[1,2)",2026-11-06,101,194,0.2417,6.01,[],used_for_Dec1_predictions
+NCAAM,19,"rest_a∈[7,+inf) & sday∈[-inf,8)",2025-11-07,264,297,0.1702,4.24,[],used_for_Dec1_predictions
+NCAAM,27,"gap∈[0.667,1.02) & strk_a∈[1,2)",2026-02-09,404,151,-0.1544,-3.85,[],used_for_Dec1_predictions
+NCAAM,20,"rest_d∈[0,1) & sday∈[-inf,8)",2025-11-08,306,342,0.1403,3.5,[],used_for_Dec1_predictions
+NCAAM,4,neutral=False,2025-01-02,2376,10132,-0.1282,-3.2,[],used_for_Dec1_predictions
+NCAAM,18,"rest_h∈[7,+inf) & sday∈[-inf,8)",2025-11-06,221,230,0.1118,2.79,[],used_for_Dec1_predictions

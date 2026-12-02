@@ -1,0 +1,1011 @@
+[
+ {
+  "milestone": "Dec 1 2026 slice",
+  "games_scored": 1,
+  "date": "20261201",
+  "active_jars": 14,
+  "events_to_date": {
+   "promoted": 33,
+   "retired": 19
+  },
+  "jars": [
+   {
+    "jar": 23,
+    "definition": "gp_a\u2208[-inf,1)",
+    "born": 739575,
+    "games_since_promotion": 557,
+    "games_at_promotion": 352,
+    "effect_logit": 0.3707,
+    "effect_pp_at_50pct": 9.16,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 31,
+    "definition": "rest_d\u2208[-inf,-1) & rest_a\u2208[6,+inf)",
+    "born": 739945,
+    "games_since_promotion": 49,
+    "games_at_promotion": 246,
+    "effect_logit": 0.3409,
+    "effect_pp_at_50pct": 8.44,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 30,
+    "definition": "rest_d\u2208[-inf,-2) & sday\u2208[-inf,22)",
+    "born": 739940,
+    "games_since_promotion": 14,
+    "games_at_promotion": 177,
+    "effect_logit": 0.31,
+    "effect_pp_at_50pct": 7.69,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 16,
+    "definition": "gp_h\u2208[-inf,2)",
+    "born": 739558,
+    "games_since_promotion": 719,
+    "games_at_promotion": 169,
+    "effect_logit": 0.3036,
+    "effect_pp_at_50pct": 7.53,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 3,
+    "definition": "known=False",
+    "born": 739212,
+    "games_since_promotion": 203,
+    "games_at_promotion": 82,
+    "effect_logit": 0.2899,
+    "effect_pp_at_50pct": 7.2,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 29,
+    "definition": "rest_d\u2208[-inf,-1) & sday\u2208[-inf,22)",
+    "born": 739938,
+    "games_since_promotion": 54,
+    "games_at_promotion": 199,
+    "effect_logit": 0.2591,
+    "effect_pp_at_50pct": 6.44,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 28,
+    "definition": "sday\u2208[-inf,22) & strk_h\u2208[1,2)",
+    "born": 739926,
+    "games_since_promotion": 194,
+    "games_at_promotion": 101,
+    "effect_logit": 0.2417,
+    "effect_pp_at_50pct": 6.01,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 19,
+    "definition": "rest_a\u2208[7,+inf) & sday\u2208[-inf,8)",
+    "born": 739562,
+    "games_since_promotion": 297,
+    "games_at_promotion": 264,
+    "effect_logit": 0.1702,
+    "effect_pp_at_50pct": 4.24,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 27,
+    "definition": "gap\u2208[0.667,1.02) & strk_a\u2208[1,2)",
+    "born": 739656,
+    "games_since_promotion": 151,
+    "games_at_promotion": 404,
+    "effect_logit": -0.1544,
+    "effect_pp_at_50pct": -3.85,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 1,
+    "definition": "rest_h\u2208[3,+inf) & hsplit\u2208[0.592,+inf)",
+    "born": 739552,
+    "games_since_promotion": 127,
+    "games_at_promotion": 85,
+    "effect_logit": -0.1426,
+    "effect_pp_at_50pct": -3.56,
+    "merged_from": [],
+    "sport": "NHL"
+   },
+   {
+    "jar": 20,
+    "definition": "rest_d\u2208[0,1) & sday\u2208[-inf,8)",
+    "born": 739563,
+    "games_since_promotion": 342,
+    "games_at_promotion": 306,
+    "effect_logit": 0.1403,
+    "effect_pp_at_50pct": 3.5,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 4,
+    "definition": "neutral=False",
+    "born": 739253,
+    "games_since_promotion": 10132,
+    "games_at_promotion": 2376,
+    "effect_logit": -0.1282,
+    "effect_pp_at_50pct": -3.2,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 18,
+    "definition": "rest_h\u2208[7,+inf) & sday\u2208[-inf,8)",
+    "born": 739561,
+    "games_since_promotion": 230,
+    "games_at_promotion": 221,
+    "effect_logit": 0.1118,
+    "effect_pp_at_50pct": 2.79,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 1,
+    "definition": "gap\u2208[-inf,0.181) & rest_a\u2208[-inf,2)",
+    "born": 739680,
+    "games_since_promotion": 26,
+    "games_at_promotion": 87,
+    "effect_logit": -0.056,
+    "effect_pp_at_50pct": -1.4,
+    "merged_from": [],
+    "sport": "NBA"
+   }
+  ]
+ },
+ {
+  "milestone": "Dec 1 2026 slice",
+  "games_scored": 10,
+  "date": "20261201",
+  "active_jars": 14,
+  "events_to_date": {
+   "promoted": 33,
+   "retired": 19
+  },
+  "jars": [
+   {
+    "jar": 23,
+    "definition": "gp_a\u2208[-inf,1)",
+    "born": 739575,
+    "games_since_promotion": 557,
+    "games_at_promotion": 352,
+    "effect_logit": 0.3707,
+    "effect_pp_at_50pct": 9.16,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 31,
+    "definition": "rest_d\u2208[-inf,-1) & rest_a\u2208[6,+inf)",
+    "born": 739945,
+    "games_since_promotion": 49,
+    "games_at_promotion": 246,
+    "effect_logit": 0.3409,
+    "effect_pp_at_50pct": 8.44,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 30,
+    "definition": "rest_d\u2208[-inf,-2) & sday\u2208[-inf,22)",
+    "born": 739940,
+    "games_since_promotion": 14,
+    "games_at_promotion": 177,
+    "effect_logit": 0.31,
+    "effect_pp_at_50pct": 7.69,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 16,
+    "definition": "gp_h\u2208[-inf,2)",
+    "born": 739558,
+    "games_since_promotion": 719,
+    "games_at_promotion": 169,
+    "effect_logit": 0.3036,
+    "effect_pp_at_50pct": 7.53,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 3,
+    "definition": "known=False",
+    "born": 739212,
+    "games_since_promotion": 203,
+    "games_at_promotion": 82,
+    "effect_logit": 0.2899,
+    "effect_pp_at_50pct": 7.2,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 29,
+    "definition": "rest_d\u2208[-inf,-1) & sday\u2208[-inf,22)",
+    "born": 739938,
+    "games_since_promotion": 54,
+    "games_at_promotion": 199,
+    "effect_logit": 0.2591,
+    "effect_pp_at_50pct": 6.44,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 28,
+    "definition": "sday\u2208[-inf,22) & strk_h\u2208[1,2)",
+    "born": 739926,
+    "games_since_promotion": 194,
+    "games_at_promotion": 101,
+    "effect_logit": 0.2417,
+    "effect_pp_at_50pct": 6.01,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 19,
+    "definition": "rest_a\u2208[7,+inf) & sday\u2208[-inf,8)",
+    "born": 739562,
+    "games_since_promotion": 297,
+    "games_at_promotion": 264,
+    "effect_logit": 0.1702,
+    "effect_pp_at_50pct": 4.24,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 27,
+    "definition": "gap\u2208[0.667,1.02) & strk_a\u2208[1,2)",
+    "born": 739656,
+    "games_since_promotion": 151,
+    "games_at_promotion": 404,
+    "effect_logit": -0.1544,
+    "effect_pp_at_50pct": -3.85,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 1,
+    "definition": "rest_h\u2208[3,+inf) & hsplit\u2208[0.592,+inf)",
+    "born": 739552,
+    "games_since_promotion": 127,
+    "games_at_promotion": 85,
+    "effect_logit": -0.1426,
+    "effect_pp_at_50pct": -3.56,
+    "merged_from": [],
+    "sport": "NHL"
+   },
+   {
+    "jar": 20,
+    "definition": "rest_d\u2208[0,1) & sday\u2208[-inf,8)",
+    "born": 739563,
+    "games_since_promotion": 342,
+    "games_at_promotion": 306,
+    "effect_logit": 0.1403,
+    "effect_pp_at_50pct": 3.5,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 4,
+    "definition": "neutral=False",
+    "born": 739253,
+    "games_since_promotion": 10132,
+    "games_at_promotion": 2376,
+    "effect_logit": -0.1282,
+    "effect_pp_at_50pct": -3.2,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 18,
+    "definition": "rest_h\u2208[7,+inf) & sday\u2208[-inf,8)",
+    "born": 739561,
+    "games_since_promotion": 230,
+    "games_at_promotion": 221,
+    "effect_logit": 0.1118,
+    "effect_pp_at_50pct": 2.79,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 1,
+    "definition": "gap\u2208[-inf,0.181) & rest_a\u2208[-inf,2)",
+    "born": 739680,
+    "games_since_promotion": 26,
+    "games_at_promotion": 87,
+    "effect_logit": -0.056,
+    "effect_pp_at_50pct": -1.4,
+    "merged_from": [],
+    "sport": "NBA"
+   }
+  ]
+ },
+ {
+  "milestone": "Dec 1 2026 slice",
+  "games_scored": 82,
+  "date": "20261201",
+  "active_jars": 14,
+  "events_to_date": {
+   "promoted": 33,
+   "retired": 19
+  },
+  "jars": [
+   {
+    "jar": 23,
+    "definition": "gp_a\u2208[-inf,1)",
+    "born": 739575,
+    "games_since_promotion": 557,
+    "games_at_promotion": 352,
+    "effect_logit": 0.3707,
+    "effect_pp_at_50pct": 9.16,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 31,
+    "definition": "rest_d\u2208[-inf,-1) & rest_a\u2208[6,+inf)",
+    "born": 739945,
+    "games_since_promotion": 49,
+    "games_at_promotion": 246,
+    "effect_logit": 0.3409,
+    "effect_pp_at_50pct": 8.44,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 30,
+    "definition": "rest_d\u2208[-inf,-2) & sday\u2208[-inf,22)",
+    "born": 739940,
+    "games_since_promotion": 14,
+    "games_at_promotion": 177,
+    "effect_logit": 0.31,
+    "effect_pp_at_50pct": 7.69,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 16,
+    "definition": "gp_h\u2208[-inf,2)",
+    "born": 739558,
+    "games_since_promotion": 719,
+    "games_at_promotion": 169,
+    "effect_logit": 0.3036,
+    "effect_pp_at_50pct": 7.53,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 3,
+    "definition": "known=False",
+    "born": 739212,
+    "games_since_promotion": 203,
+    "games_at_promotion": 82,
+    "effect_logit": 0.2899,
+    "effect_pp_at_50pct": 7.2,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 29,
+    "definition": "rest_d\u2208[-inf,-1) & sday\u2208[-inf,22)",
+    "born": 739938,
+    "games_since_promotion": 54,
+    "games_at_promotion": 199,
+    "effect_logit": 0.2591,
+    "effect_pp_at_50pct": 6.44,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 28,
+    "definition": "sday\u2208[-inf,22) & strk_h\u2208[1,2)",
+    "born": 739926,
+    "games_since_promotion": 194,
+    "games_at_promotion": 101,
+    "effect_logit": 0.2417,
+    "effect_pp_at_50pct": 6.01,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 19,
+    "definition": "rest_a\u2208[7,+inf) & sday\u2208[-inf,8)",
+    "born": 739562,
+    "games_since_promotion": 297,
+    "games_at_promotion": 264,
+    "effect_logit": 0.1702,
+    "effect_pp_at_50pct": 4.24,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 27,
+    "definition": "gap\u2208[0.667,1.02) & strk_a\u2208[1,2)",
+    "born": 739656,
+    "games_since_promotion": 151,
+    "games_at_promotion": 404,
+    "effect_logit": -0.1544,
+    "effect_pp_at_50pct": -3.85,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 1,
+    "definition": "rest_h\u2208[3,+inf) & hsplit\u2208[0.592,+inf)",
+    "born": 739552,
+    "games_since_promotion": 127,
+    "games_at_promotion": 85,
+    "effect_logit": -0.1426,
+    "effect_pp_at_50pct": -3.56,
+    "merged_from": [],
+    "sport": "NHL"
+   },
+   {
+    "jar": 20,
+    "definition": "rest_d\u2208[0,1) & sday\u2208[-inf,8)",
+    "born": 739563,
+    "games_since_promotion": 342,
+    "games_at_promotion": 306,
+    "effect_logit": 0.1403,
+    "effect_pp_at_50pct": 3.5,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 4,
+    "definition": "neutral=False",
+    "born": 739253,
+    "games_since_promotion": 10132,
+    "games_at_promotion": 2376,
+    "effect_logit": -0.1282,
+    "effect_pp_at_50pct": -3.2,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 18,
+    "definition": "rest_h\u2208[7,+inf) & sday\u2208[-inf,8)",
+    "born": 739561,
+    "games_since_promotion": 230,
+    "games_at_promotion": 221,
+    "effect_logit": 0.1118,
+    "effect_pp_at_50pct": 2.79,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 1,
+    "definition": "gap\u2208[-inf,0.181) & rest_a\u2208[-inf,2)",
+    "born": 739680,
+    "games_since_promotion": 26,
+    "games_at_promotion": 87,
+    "effect_logit": -0.056,
+    "effect_pp_at_50pct": -1.4,
+    "merged_from": [],
+    "sport": "NBA"
+   }
+  ]
+ },
+ {
+  "milestone": "Longitudinal walk-forward",
+  "games_scored": 1,
+  "date": "20241101",
+  "active_jars": 0,
+  "events_to_date": {},
+  "jars": []
+ },
+ {
+  "milestone": "Longitudinal walk-forward",
+  "games_scored": 10,
+  "date": "20241101",
+  "active_jars": 0,
+  "events_to_date": {},
+  "jars": []
+ },
+ {
+  "milestone": "Longitudinal walk-forward",
+  "games_scored": 100,
+  "date": "20241104",
+  "active_jars": 0,
+  "events_to_date": {},
+  "jars": []
+ },
+ {
+  "milestone": "Longitudinal walk-forward",
+  "games_scored": 1000,
+  "date": "20241116",
+  "active_jars": 2,
+  "events_to_date": {
+   "promoted": 2
+  },
+  "jars": [
+   {
+    "jar": 1,
+    "definition": "dow=0",
+    "born": 739194,
+    "games_since_promotion": 42,
+    "games_at_promotion": 198,
+    "effect_logit": 0.4215,
+    "effect_pp_at_50pct": 10.38,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 2,
+    "definition": "neutral=False",
+    "born": 739196,
+    "games_since_promotion": 437,
+    "games_at_promotion": 239,
+    "effect_logit": 0.3688,
+    "effect_pp_at_50pct": 9.12,
+    "merged_from": [],
+    "sport": "NCAAM"
+   }
+  ]
+ },
+ {
+  "milestone": "Longitudinal walk-forward",
+  "games_scored": 5000,
+  "date": "20250125",
+  "active_jars": 9,
+  "events_to_date": {
+   "promoted": 10,
+   "retired": 1
+  },
+  "jars": [
+   {
+    "jar": 7,
+    "definition": "pb\u2208[0.857,0.935) & favhome=True",
+    "born": 739270,
+    "games_since_promotion": 27,
+    "games_at_promotion": 159,
+    "effect_logit": -0.4027,
+    "effect_pp_at_50pct": -9.93,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 4,
+    "definition": "neutral=False",
+    "born": 739253,
+    "games_since_promotion": 1034,
+    "games_at_promotion": 2376,
+    "effect_logit": -0.3067,
+    "effect_pp_at_50pct": -7.61,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 3,
+    "definition": "known=False",
+    "born": 739212,
+    "games_since_promotion": 46,
+    "games_at_promotion": 82,
+    "effect_logit": 0.2915,
+    "effect_pp_at_50pct": 7.24,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 10,
+    "definition": "rest_d\u2208[0,1) & strk_a\u2208[-2,-1)",
+    "born": 739273,
+    "games_since_promotion": 5,
+    "games_at_promotion": 80,
+    "effect_logit": -0.2861,
+    "effect_pp_at_50pct": -7.1,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 5,
+    "definition": "dow=3 & favhome=True",
+    "born": 739260,
+    "games_since_promotion": 96,
+    "games_at_promotion": 256,
+    "effect_logit": -0.2736,
+    "effect_pp_at_50pct": -6.8,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 6,
+    "definition": "dow=5 & neutral=False",
+    "born": 739269,
+    "games_since_promotion": 0,
+    "games_at_promotion": 982,
+    "effect_logit": -0.2605,
+    "effect_pp_at_50pct": -6.48,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 8,
+    "definition": "gp_h\u2208[10,+inf)",
+    "born": 739271,
+    "games_since_promotion": 152,
+    "games_at_promotion": 969,
+    "effect_logit": -0.2433,
+    "effect_pp_at_50pct": -6.05,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 9,
+    "definition": "sday\u2208[42,+inf) & favhome=True",
+    "born": 739272,
+    "games_since_promotion": 96,
+    "games_at_promotion": 790,
+    "effect_logit": -0.2208,
+    "effect_pp_at_50pct": -5.5,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 1,
+    "definition": "dow=0",
+    "born": 739194,
+    "games_since_promotion": 291,
+    "games_at_promotion": 198,
+    "effect_logit": 0.1643,
+    "effect_pp_at_50pct": 4.1,
+    "merged_from": [],
+    "sport": "NCAAM"
+   }
+  ]
+ },
+ {
+  "milestone": "Longitudinal walk-forward",
+  "games_scored": 10000,
+  "date": "20251115",
+  "active_jars": 15,
+  "events_to_date": {
+   "promoted": 22,
+   "retired": 7
+  },
+  "jars": [
+   {
+    "jar": 16,
+    "definition": "gp_h\u2208[-inf,2)",
+    "born": 739558,
+    "games_since_promotion": 272,
+    "games_at_promotion": 169,
+    "effect_logit": 0.4274,
+    "effect_pp_at_50pct": 10.53,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 19,
+    "definition": "rest_a\u2208[7,+inf) & sday\u2208[-inf,8)",
+    "born": 739562,
+    "games_since_promotion": 29,
+    "games_at_promotion": 264,
+    "effect_logit": 0.371,
+    "effect_pp_at_50pct": 9.17,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 18,
+    "definition": "rest_h\u2208[7,+inf) & sday\u2208[-inf,8)",
+    "born": 739561,
+    "games_since_promotion": 7,
+    "games_at_promotion": 221,
+    "effect_logit": 0.3704,
+    "effect_pp_at_50pct": 9.15,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 21,
+    "definition": "rest_h\u2208[7,+inf) & dow=0",
+    "born": 739565,
+    "games_since_promotion": 0,
+    "games_at_promotion": 187,
+    "effect_logit": 0.3364,
+    "effect_pp_at_50pct": 8.33,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 17,
+    "definition": "rest_d\u2208[0,1) & rest_a\u2208[7,+inf)",
+    "born": 739560,
+    "games_since_promotion": 4,
+    "games_at_promotion": 303,
+    "effect_logit": 0.3229,
+    "effect_pp_at_50pct": 8.0,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 20,
+    "definition": "rest_d\u2208[0,1) & sday\u2208[-inf,8)",
+    "born": 739563,
+    "games_since_promotion": 20,
+    "games_at_promotion": 306,
+    "effect_logit": 0.3109,
+    "effect_pp_at_50pct": 7.71,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 3,
+    "definition": "known=False",
+    "born": 739212,
+    "games_since_promotion": 95,
+    "games_at_promotion": 82,
+    "effect_logit": 0.3081,
+    "effect_pp_at_50pct": 7.64,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 1,
+    "definition": "dow=0",
+    "born": 739194,
+    "games_since_promotion": 657,
+    "games_at_promotion": 198,
+    "effect_logit": 0.2869,
+    "effect_pp_at_50pct": 7.12,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 13,
+    "definition": "sday\u2208[42,+inf) & strk_h\u2208[2,+inf)",
+    "born": 739318,
+    "games_since_promotion": 165,
+    "games_at_promotion": 872,
+    "effect_logit": 0.2609,
+    "effect_pp_at_50pct": 6.49,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 12,
+    "definition": "strk_h\u2208[2,+inf) & strk_a\u2208[1,2)",
+    "born": 739317,
+    "games_since_promotion": 78,
+    "games_at_promotion": 180,
+    "effect_logit": 0.235,
+    "effect_pp_at_50pct": 5.85,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 11,
+    "definition": "pb\u2208[0.588,0.754) & rest_h\u2208[4,5)",
+    "born": 739316,
+    "games_since_promotion": 68,
+    "games_at_promotion": 181,
+    "effect_logit": 0.2188,
+    "effect_pp_at_50pct": 5.45,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 1,
+    "definition": "rest_h\u2208[3,+inf) & hsplit\u2208[0.592,+inf)",
+    "born": 739552,
+    "games_since_promotion": 15,
+    "games_at_promotion": 85,
+    "effect_logit": -0.1964,
+    "effect_pp_at_50pct": -4.9,
+    "merged_from": [],
+    "sport": "NHL"
+   },
+   {
+    "jar": 14,
+    "definition": "ptot\u2208[148,153) & strk_h\u2208[2,+inf)",
+    "born": 739319,
+    "games_since_promotion": 48,
+    "games_at_promotion": 167,
+    "effect_logit": 0.1927,
+    "effect_pp_at_50pct": 4.8,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 15,
+    "definition": "rest_h\u2208[4,5) & favhome=True",
+    "born": 739320,
+    "games_since_promotion": 191,
+    "games_at_promotion": 565,
+    "effect_logit": 0.1399,
+    "effect_pp_at_50pct": 3.49,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 4,
+    "definition": "neutral=False",
+    "born": 739253,
+    "games_since_promotion": 3856,
+    "games_at_promotion": 2376,
+    "effect_logit": -0.0647,
+    "effect_pp_at_50pct": -1.62,
+    "merged_from": [],
+    "sport": "NCAAM"
+   }
+  ]
+ },
+ {
+  "milestone": "Longitudinal walk-forward",
+  "games_scored": 20175,
+  "date": "20261130",
+  "active_jars": 14,
+  "events_to_date": {
+   "promoted": 33,
+   "retired": 19
+  },
+  "jars": [
+   {
+    "jar": 23,
+    "definition": "gp_a\u2208[-inf,1)",
+    "born": 739575,
+    "games_since_promotion": 555,
+    "games_at_promotion": 352,
+    "effect_logit": 0.3679,
+    "effect_pp_at_50pct": 9.09,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 31,
+    "definition": "rest_d\u2208[-inf,-1) & rest_a\u2208[6,+inf)",
+    "born": 739945,
+    "games_since_promotion": 46,
+    "games_at_promotion": 246,
+    "effect_logit": 0.3367,
+    "effect_pp_at_50pct": 8.34,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 30,
+    "definition": "rest_d\u2208[-inf,-2) & sday\u2208[-inf,22)",
+    "born": 739940,
+    "games_since_promotion": 14,
+    "games_at_promotion": 177,
+    "effect_logit": 0.3106,
+    "effect_pp_at_50pct": 7.7,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 16,
+    "definition": "gp_h\u2208[-inf,2)",
+    "born": 739558,
+    "games_since_promotion": 719,
+    "games_at_promotion": 169,
+    "effect_logit": 0.3039,
+    "effect_pp_at_50pct": 7.54,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 3,
+    "definition": "known=False",
+    "born": 739212,
+    "games_since_promotion": 202,
+    "games_at_promotion": 82,
+    "effect_logit": 0.2855,
+    "effect_pp_at_50pct": 7.09,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 29,
+    "definition": "rest_d\u2208[-inf,-1) & sday\u2208[-inf,22)",
+    "born": 739938,
+    "games_since_promotion": 54,
+    "games_at_promotion": 199,
+    "effect_logit": 0.2595,
+    "effect_pp_at_50pct": 6.45,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 28,
+    "definition": "sday\u2208[-inf,22) & strk_h\u2208[1,2)",
+    "born": 739926,
+    "games_since_promotion": 194,
+    "games_at_promotion": 101,
+    "effect_logit": 0.242,
+    "effect_pp_at_50pct": 6.02,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 19,
+    "definition": "rest_a\u2208[7,+inf) & sday\u2208[-inf,8)",
+    "born": 739562,
+    "games_since_promotion": 297,
+    "games_at_promotion": 264,
+    "effect_logit": 0.1704,
+    "effect_pp_at_50pct": 4.25,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 27,
+    "definition": "gap\u2208[0.667,1.02) & strk_a\u2208[1,2)",
+    "born": 739656,
+    "games_since_promotion": 149,
+    "games_at_promotion": 404,
+    "effect_logit": -0.1615,
+    "effect_pp_at_50pct": -4.03,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 1,
+    "definition": "rest_h\u2208[3,+inf) & hsplit\u2208[0.592,+inf)",
+    "born": 739552,
+    "games_since_promotion": 127,
+    "games_at_promotion": 85,
+    "effect_logit": -0.1429,
+    "effect_pp_at_50pct": -3.57,
+    "merged_from": [],
+    "sport": "NHL"
+   },
+   {
+    "jar": 20,
+    "definition": "rest_d\u2208[0,1) & sday\u2208[-inf,8)",
+    "born": 739563,
+    "games_since_promotion": 342,
+    "games_at_promotion": 306,
+    "effect_logit": 0.1404,
+    "effect_pp_at_50pct": 3.5,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 4,
+    "definition": "neutral=False",
+    "born": 739253,
+    "games_since_promotion": 10117,
+    "games_at_promotion": 2376,
+    "effect_logit": -0.1292,
+    "effect_pp_at_50pct": -3.23,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 18,
+    "definition": "rest_h\u2208[7,+inf) & sday\u2208[-inf,8)",
+    "born": 739561,
+    "games_since_promotion": 230,
+    "games_at_promotion": 221,
+    "effect_logit": 0.1119,
+    "effect_pp_at_50pct": 2.8,
+    "merged_from": [],
+    "sport": "NCAAM"
+   },
+   {
+    "jar": 1,
+    "definition": "gap\u2208[-inf,0.181) & rest_a\u2208[-inf,2)",
+    "born": 739680,
+    "games_since_promotion": 25,
+    "games_at_promotion": 87,
+    "effect_logit": -0.0451,
+    "effect_pp_at_50pct": -1.13,
+    "merged_from": [],
+    "sport": "NBA"
+   }
+  ]
+ }
+]
