@@ -1,0 +1,6 @@
+Running matched sponge on/off comparison (demo scale)...
+prostate: off_elim=0.000, on_elim=0.000
+er_breast: off_elim=0.000, on_elim=0.000
+lung: off_elim=0.000, on_elim=0.000
+melanoma: off_elim=0.000, on_elim=0.000
+colorectal: off_elim=0.000, on_elim=0.000
