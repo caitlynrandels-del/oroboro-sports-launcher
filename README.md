@@ -78,6 +78,13 @@ Python dependencies used by the sim scripts: `python3`, `numpy`, and `matplotlib
 
 The checked-in `index.html` can also be opened directly in a browser; it does not require the Python pipeline.
 
+
+## GitHub Pages
+
+The live site is served from the `main` branch root (`index.html`). A `.nojekyll` file is included so GitHub Pages will not run Jekyll on the tree.
+
+To enable it (one time), open the repository on GitHub: **Settings → Pages → Build and deployment → Source: Deploy from a branch → Branch: `main` → Folder: `/ (root)` → Save.** After GitHub finishes the first build, the URL above should return HTTP 200.
+
 ## License
 
 This repository is released under the [MIT License](LICENSE), Copyright (c) 2026 Caitlyn Randels. The named Oroboro framework repositories (`Oroboro-Unified-System`, `oroboro-os`, `oroboro-relay`) did not declare an OSI license at the time this repo was published, so MIT is used here. Public sports data remains under its original providers' terms.
