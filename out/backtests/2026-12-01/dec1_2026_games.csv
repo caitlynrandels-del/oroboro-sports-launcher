@@ -1,0 +1,83 @@
+sport,matchup,away,home,pick,win_prob,p_home,pred_score,actual,winner,result,p_elo_home,p_plain_home,record_pick,home_score_err,away_score_err,gate,known_teams
+NHL,CGY @ DET,Calgary Flames,Detroit Red Wings,DET,0.575,0.575358,CGY 2.6 - DET 3.0,CGY 3 - DET 1,CGY,MISS,0.584398,0.579615,CGY,2.0,-0.4,buffer,True
+NHL,FLA @ NYI,Florida Panthers,New York Islanders,NYI,0.5,0.500302,FLA 2.8 - NYI 2.9,FLA 6 - NYI 3,FLA,MISS,0.5375,0.486461,FLA,-0.1,-3.2,commit,True
+NHL,VAN @ WSH,Vancouver Canucks,Washington Capitals,WSH,0.657,0.657435,VAN 3.1 - WSH 4.1,VAN 0 - WSH 3,WSH,HIT,0.719593,0.690269,WSH,1.1,3.1,buffer,True
+NHL,SJ @ NJ,San Jose Sharks,New Jersey Devils,NJ,0.637,0.637262,SJ 2.8 - NJ 3.7,SJ 2 - NJ 5,NJ,HIT,0.679355,0.657455,NJ,-1.3,0.8,buffer,True
+NHL,COL @ BOS,Colorado Avalanche,Boston Bruins,COL,0.52,0.479691,COL 3.4 - BOS 3.1,COL 6 - BOS 3,COL,HIT,0.507598,0.452358,BOS,0.1,-2.6,buffer,True
+NHL,BUF @ EDM,Buffalo Sabres,Edmonton Oilers,EDM,0.507,0.507024,BUF 3.2 - EDM 3.6,BUF 2 - EDM 3 (Final/SO),EDM,HIT,0.587669,0.507875,EDM,0.6,1.2,buffer,True
+NHL,DAL @ SEA,Dallas Stars,Seattle Kraken,DAL,0.606,0.393865,DAL 3.2 - SEA 2.7,DAL 4 - SEA 2,DAL,HIT,0.461855,0.408305,DAL,0.7,-0.8,commit,True
+NHL,MIN @ ANA,Minnesota Wild,Anaheim Ducks,MIN,0.582,0.417624,MIN 3.6 - ANA 3.1,MIN 5 - ANA 4 (Final/OT),MIN,HIT,0.48082,0.401045,MIN,-0.9,-1.4,commit,True
+NHL,VGK @ LA,Vegas Golden Knights,Los Angeles Kings,VGK,0.611,0.389266,VGK 3.3 - LA 2.8,VGK 3 - LA 4 (Final/SO),LA,MISS,0.493859,0.412696,VGK,-1.2,0.3,commit,True
+NBA,IND @ CLE,Indiana Pacers,Cleveland Cavaliers,CLE,0.701,0.701015,IND 113.1 - CLE 120.5,IND 124 - CLE 107,IND,MISS,0.808184,0.700967,CLE,13.5,-10.9,buffer,True
+NBA,MEM @ PHI,Memphis Grizzlies,Philadelphia 76ers,MEM,0.553,0.447364,MEM 116.0 - PHI 115.5,MEM 97 - PHI 103,PHI,MISS,0.766493,0.4513,PHI,12.5,19.0,buffer,True
+NBA,ATL @ MIA,Atlanta Hawks,Miami Heat,MIA,0.552,0.552156,ATL 120.0 - MIA 121.7,ATL 100 - MIA 105,MIA,HIT,0.601552,0.515643,ATL,16.7,20.0,buffer,True
+NBA,NY @ CHI,New York Knicks,Chicago Bulls,NY,0.681,0.31854,NY 117.5 - CHI 108.8,NY 117 - CHI 123,CHI,MISS,0.357772,0.31693,NY,-14.2,0.5,buffer,True
+NBA,TOR @ HOU,Toronto Raptors,Houston Rockets,HOU,0.668,0.668128,TOR 108.2 - HOU 115.5,TOR 114 - HOU 119,HOU,HIT,0.794243,0.663019,HOU,-3.5,-5.8,buffer,True
+NBA,LAC @ PHX,LA Clippers,Phoenix Suns,PHX,0.711,0.711377,LAC 109.6 - PHX 114.8,LAC 104 - PHX 94,LAC,MISS,0.716515,0.685615,PHX,20.8,5.6,commit,True
+NBA,UTAH @ GS,Utah Jazz,Golden State Warriors,GS,0.6,0.599556,UTAH 108.8 - GS 114.8,UTAH 114 - GS 110,UTAH,MISS,0.824396,0.612298,GS,4.8,-5.2,commit,True
+NBA,MIN @ POR,Minnesota Timberwolves,Portland Trail Blazers,POR,0.531,0.531418,MIN 111.0 - POR 111.7,MIN 113 - POR 104,MIN,MISS,0.63377,0.530293,MIN,7.7,-2.0,buffer,True
+NCAAM,USI @ WGA,Southern Indiana Screaming Eagles,West Georgia Wolves,WGA,0.627,0.626552,USI 70.5 - WGA 76.0,USI 68 - WGA 84,WGA,HIT,0.716441,0.611888,WGA,-8.0,2.5,buffer,True
+NCAAM,CHCC @ SOU,Champion Christian Tigers,Southern Jaguars,SOU,0.99,0.99,CHCC 66.4 - SOU 98.0,CHCC 57 - SOU 109,SOU,HIT,0.723151,0.99,SOU,-11.0,9.4,buffer,True
+NCAAM,WAU @ NCAT,Washington Adventist Shock,North Carolina A&T Aggies,NCAT,0.931,0.93077,WAU 70.3 - NCAT 85.2,WAU 67 - NCAT 90,NCAT,HIT,0.61416,0.94051,NCAT,-4.8,3.3,buffer,True
+NCAAM,BC @ UGA,Boston College Eagles,Georgia Bulldogs,UGA,0.857,0.856594,BC 67.7 - UGA 82.7,BC 61 - UGA 68 (Final/OT),UGA,HIT,0.748087,0.861847,BC,14.7,6.7,buffer,True
+NCAAM,UNCG @ VMI,UNC Greensboro Spartans,VMI Keydets,UNCG,0.539,0.460756,UNCG 74.9 - VMI 74.8,UNCG 80 - VMI 83 (Final/OT),VMI,MISS,0.491474,0.422734,VMI,-8.2,-5.1,buffer,True
+NCAAM,UMA @ ME,Maine Augusta Moose,Maine Black Bears,ME,0.978,0.978206,UMA 63.6 - ME 87.1,UMA 60 - ME 97,ME,HIT,0.576916,0.989821,ME,-9.9,3.6,buffer,True
+NCAAM,VC @ BRY,Vassar Brewers,Bryant Bulldogs,BRY,0.907,0.906547,VC 66.3 - BRY 80.3,VC 55 - BRY 88,BRY,HIT,0.594543,0.936335,VC,-7.7,11.3,buffer,True
+NCAAM,COLU @ SJU,Columbia Lions,St. John's Red Storm,SJU,0.94,0.940058,COLU 66.3 - SJU 87.1,COLU 57 - SJU 92,SJU,HIT,0.831767,0.957631,SJU,-4.9,9.3,buffer,True
+NCAAM,VILL @ TEM,Villanova Wildcats,Temple Owls,VILL,0.653,0.347359,VILL 75.1 - TEM 71.5,VILL 82 - TEM 76,VILL,HIT,0.490897,0.311983,VILL,-4.5,-6.9,buffer,True
+NCAAM,CU @ APP,Carolina University Bruins,App State Mountaineers,APP,0.99,0.99,CU 47.5 - APP 89.6,CU 47 - APP 98,APP,HIT,0.771748,0.99,APP,-8.4,0.5,buffer,True
+NCAAM,FSU @ TENN,Florida State Seminoles,Tennessee Volunteers,TENN,0.773,0.772797,FSU 66.8 - TENN 79.3,FSU 75 - TENN 87,TENN,HIT,0.744499,0.797287,TENN,-7.7,-8.2,buffer,True
+NCAAM,STO @ PROV,Stonehill Skyhawks,Providence Friars,PROV,0.926,0.925653,STO 64.3 - PROV 84.2,STO 52 - PROV 61,PROV,HIT,0.745022,0.95391,PROV,23.2,12.3,buffer,True
+NCAAM,PITT @ MIZ,Pittsburgh Panthers,Missouri Tigers,MIZ,0.805,0.804834,PITT 69.3 - MIZ 79.4,PITT 74 - MIZ 61,PITT,MISS,0.664974,0.773687,PITT,18.4,-4.7,buffer,True
+NCAAM,BU @ FOR,Boston University Terriers,Fordham Rams,FOR,0.792,0.792016,BU 67.1 - FOR 76.8,BU 55 - FOR 65,FOR,HIT,0.640439,0.790568,FOR,11.8,12.1,buffer,True
+NCAAM,SELA @ GW,SE Louisiana Lions,George Washington Revolutionaries,GW,0.951,0.950531,SELA 62.9 - GW 80.7,SELA 61 - GW 78,GW,HIT,0.744768,0.957782,GW,2.7,1.9,buffer,True
+NCAAM,RICH @ ECU,Richmond Spiders,East Carolina Pirates,RICH,0.519,0.481005,RICH 75.1 - ECU 76.3,RICH 87 - ECU 79,RICH,HIT,0.575775,0.477441,RICH,-2.7,-11.9,buffer,True
+NCAAM,BRWN @ URI,Brown Bears,Rhode Island Rams,URI,0.848,0.847577,BRWN 63.7 - URI 76.2,BRWN 63 - URI 78,URI,HIT,0.775321,0.85114,URI,-1.8,0.7,buffer,True
+NCAAM,CIT @ CHSO,The Citadel Bulldogs,Charleston Southern Buccaneers,CHSO,0.73,0.729645,CIT 69.9 - CHSO 80.9,CIT 75 - CHSO 83,CHSO,HIT,0.673542,0.717524,CIT,-2.1,-5.1,buffer,True
+NCAAM,UALB @ PSU,UAlbany Great Danes,Penn State Nittany Lions,PSU,0.898,0.898057,UALB 67.6 - PSU 82.8,UALB 64 - PSU 97,PSU,HIT,0.704038,0.909792,PSU,-14.2,3.6,buffer,True
+NCAAM,AUB @ CLEM,Auburn Tigers,Clemson Tigers,AUB,0.554,0.446375,AUB 74.1 - CLEM 75.7,AUB 76 - CLEM 51,AUB,HIT,0.600819,0.433268,AUB,24.7,-1.9,buffer,True
+NCAAM,WSSU @ W&M,Winston-Salem State Rams,William & Mary Tribe,W&M,0.925,0.924631,WSSU 70.7 - W&M 88.5,WSSU 69 - W&M 91,W&M,HIT,0.72535,0.945638,W&M,-2.5,1.7,buffer,False
+NCAAM,SC @ NCSU,South Carolina Gamecocks,NC State Wolfpack,NCSU,0.842,0.842342,SC 68.8 - NCSU 80.8,SC 72 - NCSU 68,SC,MISS,0.719825,0.837523,NCSU,12.8,-3.2,buffer,True
+NCAAM,MERC @ WVU,Mercyhurst Lakers,West Virginia Mountaineers,WVU,0.929,0.929151,MERC 55.3 - WVU 74.5,MERC 46 - WVU 87,WVU,HIT,0.754047,0.948906,WVU,-12.5,9.3,buffer,True
+NCAAM,JAX @ UCF,Jacksonville Dolphins,UCF Knights,UCF,0.855,0.8549,JAX 68.2 - UCF 84.4,JAX 72 - UCF 97,UCF,HIT,0.784278,0.886675,UCF,-12.6,-3.8,buffer,True
+NCAAM,AAMU @ UTC,Alabama A&M Bulldogs,Chattanooga Mocs,UTC,0.875,0.874877,AAMU 67.0 - UTC 83.1,AAMU 85 - UTC 74,AAMU,MISS,0.708499,0.883065,UTC,9.1,-18.0,buffer,True
+NCAAM,KUTZ @ PENN,Kutztown Golden Bears,Pennsylvania Quakers,PENN,0.892,0.892203,KUTZ 68.0 - PENN 83.6,KUTZ 67 - PENN 107,PENN,HIT,0.700039,0.927251,PENN,-23.4,1.0,buffer,False
+NCAAM,IOWA @ PUR,Iowa Hawkeyes,Purdue Boilermakers,PUR,0.604,0.604467,IOWA 68.5 - PUR 75.8,IOWA 67 - PUR 66,IOWA,MISS,0.678253,0.612491,IOWA,9.8,1.5,buffer,True
+NCAAM,MVSU @ MICH,Mississippi Valley State Delta Devils,Michigan Wolverines,MICH,0.99,0.99,MVSU 53.1 - MICH 98.5,MVSU 67 - MICH 90,MICH,HIT,0.949456,0.99,MICH,8.5,-13.9,buffer,True
+NCAAM,WOF @ LAS,Wofford Terriers,La Salle Explorers,WOF,0.503,0.496521,WOF 75.2 - LAS 77.6,WOF 86 - LAS 93,LAS,MISS,0.48942,0.512367,WOF,-15.4,-10.8,buffer,True
+NCAAM,VUL @ ETSU,Virginia Lynchburg Dragons,East Tennessee State Buccaneers,ETSU,0.99,0.99,VUL 53.8 - ETSU 115.3,VUL 66 - ETSU 108,ETSU,HIT,0.845177,0.99,ETSU,7.3,-12.2,buffer,True
+NCAAM,FUR @ TROY,Furman Paladins,Troy Trojans,FUR,0.557,0.443182,FUR 72.2 - TROY 76.2,FUR 70 - TROY 76,TROY,MISS,0.531401,0.471803,FUR,0.2,2.2,buffer,True
+NCAAM,LR @ JXST,Little Rock Trojans,Jacksonville State Gamecocks,JXST,0.7,0.699949,LR 67.4 - JXST 76.3,LR 59 - JXST 73,JXST,HIT,0.667403,0.726792,LR,3.3,8.4,commit,True
+NCAAM,DREX @ ODU,Drexel Dragons,Old Dominion Monarchs,ODU,0.715,0.714888,DREX 65.8 - ODU 72.4,DREX 55 - ODU 65,ODU,HIT,0.608915,0.705041,ODU,7.4,10.8,commit,True
+NCAAM,MER @ GAST,Mercer Bears,Georgia State Panthers,GAST,0.514,0.513941,MER 76.9 - GAST 79.9,MER 87 - GAST 86,MER,MISS,0.500313,0.498957,MER,-6.1,-10.1,buffer,True
+NCAAM,WAG @ MARQ,Wagner Seahawks,Marquette Golden Eagles,MARQ,0.937,0.936702,WAG 59.2 - MARQ 78.7,WAG 47 - MARQ 73,MARQ,HIT,0.680752,0.959965,MARQ,5.7,12.2,commit,True
+NCAAM,ARK @ UNC,Arkansas Razorbacks,North Carolina Tar Heels,UNC,0.618,0.618286,ARK 77.3 - UNC 82.9,ARK 83 - UNC 82,ARK,MISS,0.610844,0.608394,UNC,0.9,-5.7,buffer,True
+NCAAM,BEL @ WKU,Belmont Bruins,Western Kentucky Hilltoppers,WKU,0.591,0.591173,BEL 75.5 - WKU 79.3,BEL 62 - WKU 74,WKU,HIT,0.539539,0.563514,WKU,5.3,13.5,buffer,True
+NCAAM,ECCL @ NWST,Ecclesia Royals,Northwestern State Demons,NWST,0.99,0.99,ECCL 53.0 - NWST 105.8,ECCL 54 - NWST 126,NWST,HIT,0.641177,0.99,NWST,-20.2,-1.0,buffer,True
+NCAAM,TNTC @ MTSU,Tennessee Tech Golden Eagles,Middle Tennessee Blue Raiders,MTSU,0.582,0.581781,TNTC 73.5 - MTSU 80.3,TNTC 81 - MTSU 73,TNTC,MISS,0.694412,0.622756,MTSU,7.3,-7.5,buffer,True
+NCAAM,NHVN @ DSU,New Haven Chargers,Delaware State Hornets,NHVN,0.532,0.468368,NHVN 62.2 - DSU 63.9,NHVN 68 - DSU 72 (Final/OT),DSU,MISS,0.480443,0.445026,NHVN,-8.1,-5.8,buffer,True
+NCAAM,TOCC @ NCCU,Toccoa Falls Eagles,North Carolina Central Eagles,NCCU,0.985,0.985346,TOCC 65.4 - NCCU 91.1,TOCC 39 - NCCU 85,NCCU,HIT,0.622015,0.988573,NCCU,6.1,26.4,buffer,True
+NCAAM,UNA @ DEP,North Alabama Lions,DePaul Blue Demons,DEP,0.906,0.905863,UNA 60.2 - DEP 76.4,UNA 75 - DEP 102,DEP,HIT,0.697479,0.9329,DEP,-25.6,-14.8,buffer,True
+NCAAM,UNI @ KU,Northern Iowa Panthers,Kansas Jayhawks,KU,0.93,0.929902,UNI 62.8 - KU 80.0,UNI 57 - KU 80,KU,HIT,0.771176,0.940327,KU,0.0,5.8,buffer,True
+NCAAM,PEPP @ ACU,Pepperdine Waves,Abilene Christian Wildcats,PEPP,0.5,0.499756,PEPP 73.0 - ACU 77.5,PEPP 62 - ACU 71,ACU,MISS,0.696683,0.486659,PEPP,6.5,11.0,buffer,True
+NCAAM,SFA @ SMU,Stephen F. Austin Lumberjacks,SMU Mustangs,SMU,0.774,0.774366,SFA 70.5 - SMU 81.3,SFA 92 - SMU 98,SMU,HIT,0.538171,0.822401,SFA,-16.7,-21.5,buffer,True
+NCAAM,RUTG @ IU,Rutgers Scarlet Knights,Indiana Hoosiers,IU,0.813,0.812761,RUTG 70.5 - IU 82.8,RUTG 61 - IU 77,IU,HIT,0.754367,0.803931,IU,5.8,9.5,buffer,True
+NCAAM,ALCN @ ISU,Alcorn State Braves,Iowa State Cyclones,ISU,0.99,0.99,ALCN 51.3 - ISU 92.2,ALCN 50 - ISU 96,ISU,HIT,0.893082,0.99,ISU,-3.8,1.3,buffer,True
+NCAAM,LOR @ BRAD,Loras Duhawks,Bradley Braves,BRAD,0.953,0.953177,LOR 63.2 - BRAD 82.6,LOR 40 - BRAD 90,BRAD,HIT,0.695785,0.970164,LOR,-7.4,23.2,buffer,True
+NCAAM,MMU @ OMA,Mount Marty Lancers,Omaha Mavericks,OMA,0.966,0.9656,MMU 63.2 - OMA 85.0,MMU 50 - OMA 87,OMA,HIT,0.696655,0.975746,OMA,-2.0,13.2,buffer,True
+NCAAM,WLDF @ UND,Waldorf Warriors,North Dakota Fighting Hawks,UND,0.933,0.932787,WLDF 68.1 - UND 84.8,WLDF 73 - UND 106,UND,HIT,0.699658,0.937721,UND,-21.2,-4.9,buffer,True
+NCAAM,SYR @ OU,Syracuse Orange,Oklahoma Sooners,OU,0.733,0.733016,SYR 72.8 - OU 82.1,SYR 66 - OU 62,SYR,MISS,0.708487,0.715499,OU,20.1,6.8,buffer,True
+NCAAM,TEX @ LOU,Texas Longhorns,Louisville Cardinals,LOU,0.676,0.676328,TEX 76.0 - LOU 84.8,TEX 77 - LOU 64,TEX,MISS,0.691673,0.662721,TEX,20.8,-1.0,buffer,True
+NCAAM,WAKE @ LSU,Wake Forest Demon Deacons,LSU Tigers,LSU,0.727,0.727449,WAKE 73.3 - LSU 81.0,WAKE 80 - LSU 84,LSU,HIT,0.651247,0.730715,LSU,-3.0,-6.7,buffer,True
+NCAAM,NOLA @ ARIZ,LSU New Orleans Privateers,Arizona Wildcats,ARIZ,0.988,0.987997,NOLA 65.9 - ARIZ 97.1,NOLA 63 - ARIZ 97,ARIZ,HIT,0.911007,0.99,ARIZ,0.1,2.9,buffer,True
+NCAAM,UTEP @ COLO,UTEP Miners,Colorado Buffaloes,COLO,0.737,0.737296,UTEP 67.5 - COLO 77.8,UTEP 56 - COLO 88,COLO,HIT,0.602008,0.781129,UTEP,-10.2,11.5,buffer,True
+NCAAM,DEN @ AF,Denver Pioneers,Air Force Falcons,DEN,0.642,0.357995,DEN 78.3 - AF 75.4,DEN 87 - AF 75,DEN,HIT,0.542495,0.366413,AF,0.4,-8.7,buffer,True
+NCAAM,PORT @ UCD,Portland Pilots,UC Davis Aggies,UCD,0.677,0.676812,PORT 72.6 - UCD 80.5,PORT 66 - UCD 60,PORT,MISS,0.71734,0.671374,UCD,20.5,6.6,buffer,True
+NCAAM,MISS @ VT,Ole Miss Rebels,Virginia Tech Hokies,VT,0.505,0.504713,MISS 73.8 - VT 76.3,MISS 72 - VT 66,MISS,MISS,0.639569,0.484735,VT,10.3,1.8,buffer,True
+NCAAM,WIS @ NU,Wisconsin Badgers,Northwestern Wildcats,WIS,0.585,0.414734,WIS 72.7 - NU 72.3,WIS 82 - NU 73,WIS,HIT,0.489913,0.393632,WIS,-0.7,-9.3,buffer,True
+NCAAM,UTA @ CSU,UT Arlington Mavericks,Colorado State Rams,CSU,0.775,0.775284,UTA 65.4 - CSU 77.1,UTA 74 - CSU 95,CSU,HIT,0.674304,0.815249,UTA,-17.9,-8.6,buffer,True
+NCAAM,DUKE @ FLA,Duke Blue Devils,Florida Gators,FLA,0.62,0.619813,DUKE 74.3 - FLA 77.7,DUKE 74 - FLA 63,DUKE,MISS,0.61441,0.578237,FLA,14.7,0.3,buffer,True
+NCAAM,HOF @ SMC,Hofstra Pride,Saint Mary's Gaels,SMC,0.922,0.921905,HOF 59.4 - SMC 77.1,HOF 71 - SMC 81,SMC,HIT,0.79404,0.93795,SMC,-3.9,-11.6,commit,True
+NCAAM,HAW @ USD,Hawai'i Rainbow Warriors,San Diego Toreros,USD,0.589,0.588705,HAW 72.1 - USD 75.2,HAW 68 - USD 69,USD,HIT,0.549957,0.550858,USD,6.2,4.1,buffer,True
+NCAAM,NORF @ SEA,Norfolk State Spartans,Seattle U Redhawks,SEA,0.918,0.918369,NORF 61.8 - SEA 78.6,NORF 38 - SEA 89,SEA,HIT,0.75657,0.920673,SEA,-10.4,23.8,buffer,True
+NCAAM,ORE @ UCLA,Oregon Ducks,UCLA Bruins,UCLA,0.865,0.864517,ORE 65.7 - UCLA 79.0,ORE 73 - UCLA 88,UCLA,HIT,0.788393,0.846237,UCLA,-9.0,-7.3,buffer,True
