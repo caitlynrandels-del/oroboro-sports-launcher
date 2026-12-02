@@ -1,0 +1,75 @@
+# File gallery
+
+Click a thumbnail or name to open the file. This is a snapshot of the Oroboro Sports Launcher screenshots, charts, results, code, and data. **Speculative modeling only.** Unofficial fan concept; not affiliated with EA Sports or any league.
+
+Contact sheet of the interface screenshots: [thumbs/contact_sheet.png](thumbs/contact_sheet.png)
+
+[![Contact sheet of Oroboro Sports Launcher screenshots](thumbs/contact_sheet.png)](thumbs/contact_sheet.png)
+
+Back to the [README](README.md). Live site (once GitHub Pages is enabled): <https://caitlynrandels-del.github.io/oroboro-sports-launcher/>
+
+## Screenshots
+
+| | | |
+| :---: | :---: | :---: |
+| [![Main menu, v2](preview/v2_menu.png)](preview/v2_menu.png)<br>[Main menu, v2](preview/v2_menu.png) | [![Replay, v2](preview/v2_game_v1.png)](preview/v2_game_v1.png)<br>[Replay, v2](preview/v2_game_v1.png) | [![Framework, v2](preview/v2_fw.png)](preview/v2_fw.png)<br>[Framework, v2](preview/v2_fw.png) |
+| [![Audit, v2](preview/v2_audit.png)](preview/v2_audit.png)<br>[Audit, v2](preview/v2_audit.png) | [![Franchise, NHL](preview/v2_franchise_nhl.png)](preview/v2_franchise_nhl.png)<br>[Franchise, NHL](preview/v2_franchise_nhl.png) | [![Franchise, MLB](preview/v2_franchise_mlb.png)](preview/v2_franchise_mlb.png)<br>[Franchise, MLB](preview/v2_franchise_mlb.png) |
+| [![Multi-Game, NHL](preview/v2_multi_nhl.png)](preview/v2_multi_nhl.png)<br>[Multi-Game, NHL](preview/v2_multi_nhl.png) | [![Multi-Game, NBA](preview/v2_multi_nba.png)](preview/v2_multi_nba.png)<br>[Multi-Game, NBA](preview/v2_multi_nba.png) | [![Multi-Game, NFL](preview/v2_multi_nfl.png)](preview/v2_multi_nfl.png)<br>[Multi-Game, NFL](preview/v2_multi_nfl.png) |
+| [![Multi-Game, MLB](preview/v2_multi_mlb.png)](preview/v2_multi_mlb.png)<br>[Multi-Game, MLB](preview/v2_multi_mlb.png) | [![Multi-Game, soccer](preview/v2_multi_soccer.png)](preview/v2_multi_soccer.png)<br>[Multi-Game, soccer](preview/v2_multi_soccer.png) | [![Original main menu](preview/menu.png)](preview/menu.png)<br>[Original main menu](preview/menu.png) |
+| [![Original replay](preview/game.png)](preview/game.png)<br>[Original replay](preview/game.png) | [![Goal camera](preview/goalcam.png)](preview/goalcam.png)<br>[Goal camera](preview/goalcam.png) | [![Section 140 view](preview/s140.png)](preview/s140.png)<br>[Section 140 view](preview/s140.png) |
+| [![What-If Lab](preview/lab2.png)](preview/lab2.png)<br>[What-If Lab](preview/lab2.png) | [![Free Skate](preview/free2.png)](preview/free2.png)<br>[Free Skate](preview/free2.png) | [![Framework](preview/fw.png)](preview/fw.png)<br>[Framework](preview/fw.png) |
+| [![Audit](preview/audit.png)](preview/audit.png)<br>[Audit](preview/audit.png) | | |
+
+## Charts
+
+October 28 Avalanche–Devils simulation charts (speculative).
+
+| | | |
+| :---: | :---: | :---: |
+| [![Seat excitement over the game](out/charts/01_timeseries.png)](out/charts/01_timeseries.png)<br>[Seat excitement over the game](out/charts/01_timeseries.png) | [![Oasis scores](out/charts/02_oasis.png)](out/charts/02_oasis.png)<br>[Oasis scores](out/charts/02_oasis.png) | [![What-If results](out/charts/03_whatif.png)](out/charts/03_whatif.png)<br>[What-If results](out/charts/03_whatif.png) |
+
+## Results
+
+- [out/sim_results.json](out/sim_results.json)
+- [out/goal_table.csv](out/goal_table.csv)
+- [out/sim_timeseries.csv](out/sim_timeseries.csv)
+- [out/ui_data.json](out/ui_data.json)
+- [out/v2/report.json](out/v2/report.json)
+- [out/v2/history.json](out/v2/history.json)
+- [out/v2/nhl_games.json](out/v2/nhl_games.json)
+- [out/v2/nba_games.json](out/v2/nba_games.json)
+- [out/v2/nfl_games.json](out/v2/nfl_games.json)
+- [out/v2/mlb_games.json](out/v2/mlb_games.json)
+- [out/v2/soccer_games.json](out/v2/soccer_games.json)
+
+## Code
+
+- [README.md](README.md)
+- [LICENSE](LICENSE) (MIT)
+- [build.py](build.py)
+- [run.sh](run.sh)
+- [sim/oroboro_engine.py](sim/oroboro_engine.py)
+- [sim/run_sim.py](sim/run_sim.py)
+- [sim/adapt_nhl.py](sim/adapt_nhl.py)
+- [sim/adapt_others.py](sim/adapt_others.py)
+- [sim/history.py](sim/history.py)
+- [sim/report.py](sim/report.py)
+- [sim/charts.py](sim/charts.py)
+- [sim/common.py](sim/common.py)
+- [fetch/fetch_nhl.py](fetch/fetch_nhl.py)
+- [fetch/fetch_others.py](fetch/fetch_others.py)
+- [src/body.html](src/body.html)
+- [src/main.js](src/main.js)
+- [src/style.css](src/style.css)
+- [src/v2.js](src/v2.js)
+- [index.html](index.html)
+
+## Data
+
+- [data/Avalanche_Ball_Arena_2026-11-28_Oroboro_CrossRef.xlsx](data/Avalanche_Ball_Arena_2026-11-28_Oroboro_CrossRef.xlsx) — November 28, 2026 Sharks at Avalanche cross-reference workbook (official period clocks plus chat-window notes; family names and secrets omitted). Scanned for emails, phone numbers, and addresses before publishing.
+- [data/nhl_repo_extract.json](data/nhl_repo_extract.json)
+- [data/audit.json](data/audit.json)
+- [sources/SOURCES_nhl.json](sources/SOURCES_nhl.json)
+- [sources/SOURCES_other.json](sources/SOURCES_other.json)
+
+Raw public downloads (~95 MB) are not in this repository. Re-fetch them with the scripts in `fetch/`.

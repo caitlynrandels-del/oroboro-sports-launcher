@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Decode assets-b64/**/*.png.b64 into preview/ and out/charts/."""
+"""Decode assets-b64/**/*.b64 into the matching paths under the repo root."""
 from __future__ import annotations
 import base64
 import pathlib
@@ -14,9 +14,9 @@ def main() -> int:
         print("No assets-b64/ directory; nothing to decode.", file=sys.stderr)
         return 0
     written = 0
-    for b64_path in sorted(SRC.rglob("*.png.b64")):
+    for b64_path in sorted(SRC.rglob("*.b64")):
         rel = b64_path.relative_to(SRC)
-        dest = ROOT / rel.with_suffix("")  # drop .b64, keep .png
+        dest = ROOT / rel.with_suffix("")  # drop .b64, keep .png / .xlsx
         dest.parent.mkdir(parents=True, exist_ok=True)
         data = base64.b64decode("".join(b64_path.read_text().split()))
         if dest.exists() and dest.read_bytes() == data:

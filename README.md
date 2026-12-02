@@ -8,6 +8,8 @@ Live GitHub Pages site (once deployed): <https://caitlynrandels-del.github.io/or
 
 Companion widget: [Oroboro Sports Launcher Widget](https://cursor.com/canvas/store-769d6fe5-af03-4d1f-9e5b-cad2b9a24cc0/3622dce8-9691-4b6d-ba2e-909e7f7b53a2)
 
+Thumbnail gallery of every screenshot, chart, results file, and data file: [FILES.md](FILES.md).
+
 ## What this is
 
 The launcher runs scoring timelines through Caitlyn Randels' Oroboro engine (`ChunkGrid.locate`, `diffuse_step`, the Oasis salience gate, and the Relay damper) and presents an interactive, NHL 27–style page: a 3D rink replay, camera angles, a What-If Lab, Free Skate, Multi-Game mode for hockey, basketball, football, baseball, and soccer, and a Franchise Mode with team history.
@@ -38,7 +40,9 @@ To re-run the Python simulations you need a local clone of `oroboro-skeletal` (s
 | `fetch/` | Scripts that re-download public data into `public_data/` (not committed) |
 | `out/` | Simulation results (JSON, CSV) and charts |
 | `preview/` | Screenshots of the interface |
-| `data/` | Repo-derived NHL extract and audit used for the first run |
+| `FILES.md` | Clickable thumbnail gallery of screenshots, charts, results, and data |
+| `thumbs/contact_sheet.png` | Contact sheet of the interface screenshots |
+| `data/` | Repo-derived NHL extract and audit, plus the Nov 28 Avalanche–Sharks crossref workbook |
 | `sources/` | Recorded source URLs and row counts for public-data fetches |
 | `build.py` / `run.sh` | Rebuild the page and serve it locally |
 | `LICENSE` | MIT License, Copyright (c) 2026 Caitlyn Randels |
