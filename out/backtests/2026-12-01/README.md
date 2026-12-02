@@ -22,7 +22,7 @@ shot/xG data; `public_data/nhl/team_seasons.json` & `nbaallelo.csv` (the first c
 
 ## "Double blind" — what that means here (honest version)
 Not a human trial. It is a **leakage-free walk-forward + label-masked scoring**:
-1. **Sealed predictions** (`seal.py`): every game date from 2024-11-01 → 2026-12-01 is predicted using only games dated strictly before it, written outcome-free to `sealed_predictions.jsonl` (20,257 games, 529 dates) with a SHA-256 chain (`commit_log.json`, head `04f822d3…833cba`, sealed 14:32 America/Chicago) **before** outcomes are joined.
+1. **Sealed predictions** (`seal.py`): every game date from 2024-11-01 → 2026-12-01 is predicted using only games dated strictly before it, written outcome-free to `sealed/` (parts of `sealed_predictions.jsonl`) (20,257 games, 529 dates) with a SHA-256 chain (`commit_log.json`, head `04f822d3…833cba`, sealed 14:32 America/Chicago) **before** outcomes are joined.
 2. **Leak test** (`leak_test.json`): scrambling all scores on/after Dec 1 2026 and on/after 2026-01-15 leaves the predictions for those dates bit-identical (all True).
 3. **Masked scoring** (`score.py`): chain re-verified, outcomes joined, models scored under shuffled labels M1…M6; the shuffle key was committed by hash first and revealed after (see `commit_log.json`, `metrics.json`).
    Caveat: the same operator/program ran both steps; the first scoring pass crashed in the table formatter after printing, so the key was re-drawn and scoring rerun (predictions unchanged).
@@ -48,4 +48,4 @@ Honest takeaways: beats home-team/record/Elo on Brier & log loss in aggregate; N
 Calibration (`calibration.csv`) is good for NBA/NCAAM; NHL slightly over-confident above 0.7. By-month/season tables: `by_period.csv`. Score MAE (`metrics.json`): NHL margin MAE 1.83 on Dec 1 (2.15 longitudinal), NBA 10.8 (11.4), NCAAM 11.1 (10.7); all beat the naive "margin 0" guess except NBA on Dec 1.
 
 ## Files
-`dec1_2026_games.csv/json`, `metrics.json`, `by_period.csv`, `calibration.csv`, `scored_all_games.csv`, `sealed_predictions.jsonl`, `commit_log.json`, `leak_test.json`, `code/`. Progress log: `../progress.md`.
+`dec1_2026_games.csv/json`, `metrics.json`, `by_period.csv`, `calibration.csv`, `scored_all_games.csv`, `sealed/sealed_predictions.part00-04.jsonl` (concatenate in order to rebuild `sealed_predictions.jsonl`, sha256 e8081d25…360d16e; GitHub transport limit forced the split), `commit_log.json`, `leak_test.json`, `code/`. Progress log: `../progress.md`.
