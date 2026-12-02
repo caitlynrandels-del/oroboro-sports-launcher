@@ -410,5 +410,6 @@ $("#q").addEventListener("input",e=>search(e.target.value));
  setTimeout(()=>run(id,null,true),250);
  if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});})();
 </script>
+<a href="nodes.html" id="nodesLink" style="position:fixed;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:9999;background:#1f3a5f;color:#fff;padding:9px 13px;border-radius:20px;font:14px -apple-system,system-ui,sans-serif;text-decoration:none;box-shadow:0 2px 8px rgba(0,0,0,.3)">Node graph &amp; projections (hindsight-fit)</a>
 </body>
 </html>
