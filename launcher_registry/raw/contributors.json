@@ -1,0 +1,308 @@
+{
+ "AegisMesh": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 4
+  }
+ ],
+ "BROADWAY-PROJECTION-MASTER": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 4
+  }
+ ],
+ "caitlynrandels-del": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 2
+  }
+ ],
+ "colorado-water-rights-assistant": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 3
+  }
+ ],
+ "dnd_ar_widget": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 5
+  }
+ ],
+ "DnD_Widget_ChatGPT": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 4
+  }
+ ],
+ "epilepsy-sim": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 33
+  }
+ ],
+ "Full-Interactive-React-App-Firefly-Edition-": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 3
+  }
+ ],
+ "Meta-Thesis": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 3
+  }
+ ],
+ "metastatic-cascade-analysis": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 42
+  }
+ ],
+ "O.W.L.S": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 3
+  }
+ ],
+ "OpenSourceDATASim": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 3
+  }
+ ],
+ "ORB": [
+  {
+   "login": "Caitl",
+   "type": "Anonymous",
+   "commits": 10
+  }
+ ],
+ "Oroboro": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 141
+  }
+ ],
+ "oroboro-case-analysis": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 276
+  }
+ ],
+ "oroboro-dejavu-hivemind-epilepsy": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 8
+  }
+ ],
+ "oroboro-launcher": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 7
+  }
+ ],
+ "oroboro-metastasis-ecosystem": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 29
+  }
+ ],
+ "oroboro-metastasis-wall": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 5
+  }
+ ],
+ "oroboro-multidb-sim-v3": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 10
+  }
+ ],
+ "oroboro-multidb-sim-v4": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 10
+  }
+ ],
+ "oroboro-os": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 12
+  }
+ ],
+ "oroboro-peterson-sandbox": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 94
+  }
+ ],
+ "oroboro-prevention-paper": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 2
+  }
+ ],
+ "oroboro-redstone-unified": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 11
+  }
+ ],
+ "oroboro-relay": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 15
+  }
+ ],
+ "oroboro-repo-log": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 8
+  }
+ ],
+ "oroboro-skeletal": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 2
+  }
+ ],
+ "oroboro-sports-launcher": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 27
+  },
+  {
+   "login": "github-actions[bot]",
+   "type": "Bot",
+   "commits": 4
+  }
+ ],
+ "Oroboro-Unified-System": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 18
+  }
+ ],
+ "Oroboro-Widgets-KISS-Style-...": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 4
+  }
+ ],
+ "Oroboro_Auto": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 3
+  }
+ ],
+ "Orroboro-Wildfire-Sim-3D-Spatial-": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 3
+  }
+ ],
+ "Paradox-Engine-via-Oroboro": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 3
+  }
+ ],
+ "Simulation-Platform-ORO-": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 5
+  }
+ ],
+ "SimulationEngine---Template---Stateful-Particle-Engine": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 19
+  }
+ ],
+ "sky-ari-ai": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 17
+  }
+ ],
+ "State-Engine-Interface": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 9
+  }
+ ],
+ "The-Live-Rig-Power-Play": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 2
+  }
+ ],
+ "Track-Generator": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 4
+  }
+ ],
+ "VisionRxGuesstimate": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 2
+  }
+ ],
+ "Wattson-Widget": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 3
+  }
+ ],
+ "wii": [
+  {
+   "login": "caitlynrandels-del",
+   "type": "User",
+   "commits": 4
+  }
+ ]
+}
