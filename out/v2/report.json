@@ -1,0 +1,705 @@
+{
+ "sports": {
+  "NHL": {
+   "raw": [
+    [
+     "api.nhle.com team/summary team-seasons",
+     1791
+    ],
+    [
+     "api.nhle.com skater/summary careers",
+     7942
+    ],
+    [
+     "api.nhle.com goalie/summary careers",
+     903
+    ],
+    [
+     "api.nhle.com franchise list",
+     40
+    ],
+    [
+     "api.nhle.com team list (franchise ids)",
+     62
+    ],
+    [
+     "api-web club-schedule COL 2025-26 (completed)",
+     "101 (95)"
+    ],
+    [
+     "api-web club-schedule COL 2026-27 (completed)",
+     "88 (26)"
+    ],
+    [
+     "api-web play-by-play files (COL)",
+     121
+    ],
+    [
+     "box: Avalanche_Ball_Arena_2026-11-28_Oroboro_CrossRef.xlsx goals",
+     9
+    ]
+   ],
+   "games": 121,
+   "events": 754,
+   "spec": {
+    "sport": "NHL",
+    "W": 200,
+    "L": 85,
+    "nx": 12,
+    "nz": 5,
+    "Treg": 60,
+    "unit": 1,
+    "res_k": 1,
+    "res_window": 5
+   },
+   "bookkeeping": {
+    "nexus": {
+     "deltas": 754,
+     "reconciliations": 121,
+     "isolations": 1477
+    },
+    "levy_total": 2797.0,
+    "transcribed": 754
+   },
+   "gates": {
+    "commit": 227,
+    "buffer": 520,
+    "recycle": 7
+   },
+   "coherent": 121,
+   "mean_peakE": 0.04252113332636363,
+   "mean_rel": 0.43896774839534713,
+   "max_rel": 0.999999908,
+   "top": {
+    "meta": {
+     "id": 2025020161,
+     "date": "2025-10-28",
+     "season": 20252026,
+     "gameType": 2,
+     "home": "COL",
+     "away": "NJD",
+     "hs": 8,
+     "as_": 4,
+     "venue": "Ball Arena",
+     "col_home": true,
+     "flip": -1,
+     "last": "REG",
+     "so": false
+    },
+    "summary": {
+     "peakE": 0.116397307,
+     "peakE_min": 35,
+     "peakALL": 0.024372216,
+     "finalTOTAL": 0.959346524,
+     "worst": 0.0660987644,
+     "worst_min": 41,
+     "limit": 0.176738556,
+     "coherent": true,
+     "rel": 0.56787194,
+     "gates": {
+      "commit": 5,
+      "buffer": 7,
+      "recycle": 0
+     }
+    }
+   },
+   "history_eq": {
+    "whole": 3.039191802305221,
+    "R0": 3.039191802305221,
+    "R1": 3.1096864094527827,
+    "residual_R0": 0.0,
+    "rel_R1": 0.023195182052706115,
+    "sectors": 12,
+    "seasons": 109
+   }
+  },
+  "NBA": {
+   "raw": [
+    [
+     "538 nbaallelo.csv team-game rows (1946-2015)",
+     126314
+    ],
+    [
+     "ESPN Nuggets 2026-27 game summaries",
+     19
+    ]
+   ],
+   "games": 19,
+   "events": 2299,
+   "spec": {
+    "sport": "NBA",
+    "W": 94,
+    "L": 50,
+    "nx": 12,
+    "nz": 5,
+    "Treg": 48,
+    "unit": 5,
+    "res_window": 4.0,
+    "res_k": 19.417772
+   },
+   "bookkeeping": {
+    "nexus": {
+     "deltas": 2299,
+     "reconciliations": 19,
+     "isolations": 192
+    },
+    "levy_total": 4567.0,
+    "transcribed": 2299
+   },
+   "gates": {
+    "commit": 252,
+    "buffer": 2047,
+    "recycle": 0
+   },
+   "coherent": 19,
+   "mean_peakE": 0.015419105103157894,
+   "mean_rel": 0.856247817631579,
+   "max_rel": 0.935046967,
+   "top": {
+    "meta": {
+     "id": "401909312",
+     "date": "2026-11-21",
+     "home": "DEN",
+     "away": "HOU",
+     "hs": 133,
+     "as_": 124,
+     "ofinterest": "DEN"
+    },
+    "summary": {
+     "peakE": 0.0325923863,
+     "peakE_min": 33,
+     "peakALL": 0.00923431524,
+     "finalTOTAL": 0.935559078,
+     "worst": 0.0248597313,
+     "worst_min": 36,
+     "limit": 0.05,
+     "coherent": true,
+     "rel": 0.762746582,
+     "gates": {
+      "commit": 48,
+      "buffer": 94,
+      "recycle": 0
+     }
+    }
+   },
+   "history_eq": {
+    "whole": 102.88257729517623,
+    "R0": 102.88257729517623,
+    "R1": 99.896019375899,
+    "residual_R0": 0.0,
+    "rel_R1": 0.029028801550223797,
+    "sectors": 8,
+    "seasons": 69
+   }
+  },
+  "NFL": {
+   "raw": [
+    [
+     "nflverse games.csv rows (1999-2026)",
+     7548
+    ],
+    [
+     "nflverse pbp 2025 plays",
+     48771
+    ],
+    [
+     "nflverse pbp 2026 plays (through wk 12)",
+     31236
+    ]
+   ],
+   "games": 30,
+   "events": 371,
+   "spec": {
+    "sport": "NFL",
+    "W": 120,
+    "L": 53.3,
+    "nx": 12,
+    "nz": 5,
+    "Treg": 60,
+    "unit": 8,
+    "res_window": 5.0,
+    "res_k": 1.984571
+   },
+   "bookkeeping": {
+    "nexus": {
+     "deltas": 371,
+     "reconciliations": 30,
+     "isolations": 366
+    },
+    "levy_total": 1442.0,
+    "transcribed": 371
+   },
+   "gates": {
+    "commit": 119,
+    "buffer": 252,
+    "recycle": 0
+   },
+   "coherent": 29,
+   "mean_peakE": 0.03957462550766667,
+   "mean_rel": 0.5023692215833333,
+   "max_rel": 0.932669919,
+   "top": {
+    "meta": {
+     "id": "2025_07_NYG_DEN",
+     "date": "2025-10-19",
+     "season": 2025,
+     "home": "DEN",
+     "away": "NYG",
+     "hs": 33,
+     "as_": 32,
+     "stype": "REG",
+     "ofinterest": "DEN"
+    },
+    "summary": {
+     "peakE": 0.124847771,
+     "peakE_min": 60,
+     "peakALL": 0.02846353,
+     "finalTOTAL": 3.4156236,
+     "worst": 0.0129622968,
+     "worst_min": 51,
+     "limit": 0.117893865,
+     "coherent": true,
+     "rel": 0.103824815,
+     "gates": {
+      "commit": 8,
+      "buffer": 8,
+      "recycle": 0
+     }
+    }
+   },
+   "history_eq": {
+    "whole": 22.151374916163647,
+    "R0": 22.151374916163647,
+    "R1": 21.918179490415426,
+    "residual_R0": 0.0,
+    "rel_R1": 0.010527356727552856,
+    "sectors": 4,
+    "seasons": 28
+   }
+  },
+  "MLB": {
+   "raw": [
+    [
+     "statsapi standings team-seasons (1901-2026)",
+     2736
+    ],
+    [
+     "statsapi Rockies 2026 schedule+linescore games",
+     164
+    ]
+   ],
+   "games": 162,
+   "events": 909,
+   "spec": {
+    "sport": "MLB",
+    "W": 180,
+    "L": 75,
+    "nx": 12,
+    "nz": 5,
+    "Treg": 54,
+    "unit": 2,
+    "res_window": 4.5,
+    "res_k": 0.900457
+   },
+   "bookkeeping": {
+    "nexus": {
+     "deltas": 909,
+     "reconciliations": 162,
+     "isolations": 1803
+    },
+    "levy_total": 3051.0,
+    "transcribed": 909
+   },
+   "gates": {
+    "commit": 238,
+    "buffer": 659,
+    "recycle": 12
+   },
+   "coherent": 162,
+   "mean_peakE": 0.03408859604866043,
+   "mean_rel": 0.600572982268179,
+   "max_rel": 1.0,
+   "top": {
+    "meta": {
+     "id": 824376,
+     "date": "2026-04-06",
+     "home": "Colorado Rockies",
+     "away": "Houston Astros",
+     "hs": 9,
+     "as_": 7,
+     "ofinterest": "COL (Rockies)"
+    },
+    "summary": {
+     "peakE": 0.156963748,
+     "peakE_min": 29,
+     "peakALL": 0.0271493011,
+     "finalTOTAL": 0.971058745,
+     "worst": 0.0172488015,
+     "worst_min": 41,
+     "limit": 0.179931892,
+     "coherent": true,
+     "rel": 0.109890352,
+     "gates": {
+      "commit": 1,
+      "buffer": 6,
+      "recycle": 0
+     }
+    }
+   },
+   "history_eq": {
+    "whole": 4.413556795454121,
+    "R0": 4.413556795454121,
+    "R1": 4.396196894683502,
+    "residual_R0": 0.0,
+    "rel_R1": 0.003933313102144568,
+    "sectors": 13,
+    "seasons": 126
+   }
+  },
+  "Soccer": {
+   "raw": [
+    [
+     "football-data EPL E0 matches (1993-94 \u2192 2025-26)",
+     12614
+    ],
+    [
+     "openfootball World Cup 2022 matches",
+     64
+    ]
+   ],
+   "games": 57,
+   "events": 172,
+   "spec": {
+    "sport": "Soccer",
+    "W": 105,
+    "L": 68,
+    "nx": 12,
+    "nz": 5,
+    "Treg": 90,
+    "unit": 1,
+    "res_window": 7.5,
+    "res_k": 0.484248
+   },
+   "bookkeeping": {
+    "nexus": {
+     "deltas": 172,
+     "reconciliations": 57,
+     "isolations": 1050
+    },
+    "levy_total": 496.0,
+    "transcribed": 172
+   },
+   "gates": {
+    "commit": 36,
+    "buffer": 133,
+    "recycle": 3
+   },
+   "coherent": 57,
+   "mean_peakE": 0.039092834734085126,
+   "mean_rel": 0.3345379715422807,
+   "max_rel": 1.0,
+   "top": {
+    "meta": {
+     "id": 44,
+     "date": "2022-11-24",
+     "round": "Matchday 5",
+     "home": "Portugal",
+     "away": "Ghana",
+     "hs": 3,
+     "as_": 2,
+     "pens": null,
+     "ofinterest": "team1 (listed first)",
+     "venue": "Stadium 974, Doha"
+    },
+    "summary": {
+     "peakE": 0.113961767,
+     "peakE_min": 80,
+     "peakALL": 0.0266929376,
+     "finalTOTAL": 2.10182657,
+     "worst": 0.0281962181,
+     "worst_min": 81,
+     "limit": 0.133640299,
+     "coherent": true,
+     "rel": 0.247418224,
+     "gates": {
+      "commit": 2,
+      "buffer": 3,
+      "recycle": 0
+     }
+    }
+   },
+   "history_eq": {
+    "whole": 1.3478278103694308,
+    "R0": 1.3478278103694308,
+    "R1": 1.3547814204414894,
+    "residual_R0": 0.0,
+    "rel_R1": 0.005159123456691918,
+    "sectors": 4,
+    "seasons": 33
+   }
+  }
+ },
+ "nhl_seasons": {
+  "20252026": {
+   "gp": 82,
+   "w": 55,
+   "l": 27,
+   "gf": 302,
+   "ga": 203,
+   "mean_peakE": 0.043376851913292686,
+   "mean_rel": 0.4398546168904878,
+   "coherent": 82,
+   "commit": 167,
+   "buffer": 323,
+   "peak_in_3rd_or_later": 28,
+   "mean_peak_wins": 0.04189382055053273,
+   "mean_peak_losses": 0.04639784172632222
+  },
+  "20252026-PO": {
+   "gp": 13,
+   "w": 8,
+   "l": 5,
+   "gf": 44,
+   "ga": 37,
+   "mean_peakE": 0.03951568811538462,
+   "mean_rel": 0.4100372971013077,
+   "coherent": 13,
+   "commit": 22,
+   "buffer": 59,
+   "peak_in_3rd_or_later": 6,
+   "mean_peak_wins": 0.0455748062375,
+   "mean_peak_losses": 0.02982109912
+  },
+  "20262027": {
+   "gp": 26,
+   "w": 16,
+   "l": 10,
+   "gf": 106,
+   "ga": 74,
+   "mean_peakE": 0.041325051157692305,
+   "mean_rel": 0.45063592725,
+   "coherent": 26,
+   "commit": 38,
+   "buffer": 138,
+   "peak_in_3rd_or_later": 12,
+   "mean_peak_wins": 0.0408458678125,
+   "mean_peak_losses": 0.04209174451
+  }
+ },
+ "key_games": {
+  "2026020201": {
+   "meta": {
+    "id": 2026020201,
+    "date": "2026-10-28",
+    "season": 20262027,
+    "gameType": 2,
+    "home": "COL",
+    "away": "NJD",
+    "hs": 5,
+    "as_": 2,
+    "venue": "Ball Arena",
+    "col_home": true,
+    "flip": -1,
+    "last": "REG",
+    "so": false
+   },
+   "summary": {
+    "peakE": 0.055944726,
+    "peakE_min": 53,
+    "peakALL": 0.0104825932,
+    "finalTOTAL": 0.987103939,
+    "worst": 0.00667502031,
+    "worst_min": 46,
+    "limit": 0.148901081,
+    "coherent": true,
+    "rel": 0.119314559,
+    "gates": {
+     "commit": 1,
+     "buffer": 6,
+     "recycle": 0
+    }
+   },
+   "events": [
+    [
+     "C. Brown P1 12:21",
+     "B",
+     12.35,
+     30.0,
+     20.5,
+     "opener",
+     0.575729167
+    ],
+    [
+     "G. Landeskog P2 10:58",
+     "A",
+     30.9666667,
+     13.0,
+     40.5,
+     "equalizer",
+     0.489756944
+    ],
+    [
+     "N. Kadri P3 02:45",
+     "A",
+     42.75,
+     187.0,
+     35.5,
+     "go_ahead",
+     0.830729167
+    ],
+    [
+     "P. Kelly P3 03:47",
+     "A",
+     43.7833333,
+     162.0,
+     63.5,
+     "extend",
+     0.574774306
+    ],
+    [
+     "N. MacKinnon P3 12:00",
+     "A",
+     52.0,
+     176.0,
+     41.5,
+     "extend",
+     0.611111111
+    ],
+    [
+     "J. Schwartz P3 12:30",
+     "A",
+     52.5,
+     171.0,
+     30.5,
+     "extend",
+     0.591927083
+    ],
+    [
+     "C. Brown P3 15:35",
+     "B",
+     55.5833333,
+     23.0,
+     46.5,
+     "cut",
+     0.486493056
+    ]
+   ]
+  },
+  "2026020425": {
+   "meta": {
+    "id": 2026020425,
+    "date": "2026-11-28",
+    "season": 20262027,
+    "gameType": 2,
+    "home": "COL",
+    "away": "SJS",
+    "hs": 6,
+    "as_": 3,
+    "venue": "Ball Arena",
+    "col_home": true,
+    "flip": -1,
+    "last": "REG",
+    "so": false
+   },
+   "summary": {
+    "peakE": 0.0589792873,
+    "peakE_min": 48,
+    "peakALL": 0.0108597164,
+    "finalTOTAL": 1.10220523,
+    "worst": 0.00673033856,
+    "worst_min": 51,
+    "limit": 0.146181064,
+    "coherent": true,
+    "rel": 0.114113596,
+    "gates": {
+     "commit": 2,
+     "buffer": 7,
+     "recycle": 0
+    }
+   },
+   "events": [
+    [
+     "B. Nelson P1 08:15",
+     "A",
+     8.25,
+     162.0,
+     56.5,
+     "opener",
+     0.758854167
+    ],
+    [
+     "B. Nelson P1 11:48",
+     "A",
+     11.8,
+     172.0,
+     44.5,
+     "extend",
+     0.541458333
+    ],
+    [
+     "I. Stenberg P2 07:17",
+     "B",
+     27.2833333,
+     180.0,
+     53.5,
+     "cut",
+     0.490613426
+    ],
+    [
+     "M. Celebrini P2 16:04",
+     "B",
+     36.0666667,
+     174.0,
+     42.5,
+     "equalizer",
+     0.620069444
+    ],
+    [
+     "P. Kelly P3 03:52",
+     "A",
+     43.8666667,
+     177.0,
+     45.5,
+     "go_ahead",
+     0.833055556
+    ],
+    [
+     "B. Nelson P3 07:17",
+     "A",
+     47.2833333,
+     181.0,
+     35.5,
+     "extend",
+     0.645086806
+    ],
+    [
+     "W. Smith P3 09:25",
+     "B",
+     49.4166667,
+     14.0,
+     41.5,
+     "cut",
+     0.447650463
+    ],
+    [
+     "J. Schwartz P3 14:33",
+     "A",
+     54.55,
+     163.0,
+     52.5,
+     "extend",
+     0.585989583
+    ],
+    [
+     "A. Lehkonen P3 18:10",
+     "A",
+     58.1666667,
+     119.0,
+     61.5,
+     "extend",
+     0.423726852
+    ]
+   ]
+  }
+ }
+}
