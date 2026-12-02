@@ -6,6 +6,8 @@ An unofficial fan concept for exploring sports games through the [Oroboro](https
 
 Live GitHub Pages site (once deployed): <https://caitlynrandels-del.github.io/oroboro-sports-launcher/>
 
+**iPhone launcher (just the launcher, auto-runs on open):** [launcher/](launcher/) · live URL once Pages is on: <https://caitlynrandels-del.github.io/oroboro-sports-launcher/launcher/> · instant version: [Oroboro Launcher page](https://cursor.com/canvas/store-769d6fe5-af03-4d1f-9e5b-cad2b9a24cc0/e23aed26-bc39-4d1e-9d84-93cb7d00f771)
+
 Companion widget: [Oroboro Sports Launcher Widget](https://cursor.com/canvas/store-769d6fe5-af03-4d1f-9e5b-cad2b9a24cc0/3622dce8-9691-4b6d-ba2e-909e7f7b53a2)
 
 Thumbnail gallery of every screenshot, chart, results file, and data file: [FILES.md](FILES.md).

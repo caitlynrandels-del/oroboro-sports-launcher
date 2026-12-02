@@ -14,13 +14,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Decode base64 assets into thumbs/, data/, preview/, and out/charts/
+      - name: Decode base64 assets into thumbs/, data/, preview/, out/charts/, and launcher/
         run: python3 scripts/decode_images.py
       - name: Commit decoded files and drop the temporary base64 copies
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add thumbs/ data/*.xlsx preview/*.png out/charts/*.png || true
+          git add thumbs/ data/*.xlsx preview/*.png out/charts/*.png launcher/*.png || true
           if [ -d assets-b64 ]; then
             git rm -r --ignore-unmatch assets-b64
           fi
@@ -28,5 +28,5 @@ jobs:
             echo "No decoded-asset changes to commit"
             exit 0
           fi
-          git commit -m "Add decoded contact sheet and Avalanche crossref workbook."
+          git commit -m "Add decoded launcher icons and screenshots."
           git push

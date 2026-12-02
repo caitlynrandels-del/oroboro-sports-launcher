@@ -8,6 +8,14 @@ Contact sheet of the interface screenshots: [thumbs/contact_sheet.png](thumbs/co
 
 Back to the [README](README.md). Live site (once GitHub Pages is enabled): <https://caitlynrandels-del.github.io/oroboro-sports-launcher/>
 
+## Launcher (iPhone app)
+
+Launcher only, auto-runs on open. Folder: [launcher/](launcher/) · [index.html](launcher/index.html) · [manifest](launcher/manifest.webmanifest) · [service worker](launcher/sw.js) · [how to add to Home Screen](launcher/README.md). Live URL once Pages is on: <https://caitlynrandels-del.github.io/oroboro-sports-launcher/launcher/>
+
+| | | |
+| :---: | :---: | :---: |
+| [![Launcher running on iPhone](preview/launcher_iphone_running.png)](preview/launcher_iphone_running.png)<br>[Launcher auto-running (390x844)](preview/launcher_iphone_running.png) | [![Launcher icon](launcher/apple-touch-icon.png)](launcher/apple-touch-icon.png)<br>[Home Screen icon](launcher/apple-touch-icon.png) | |
+
 ## Screenshots
 
 | | | |
