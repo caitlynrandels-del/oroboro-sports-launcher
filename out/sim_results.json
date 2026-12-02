@@ -1,0 +1,874 @@
+{
+ "_label": "SPECULATIVE MODELING ONLY. Game facts from Caitlyn's repos; salience inputs and mesh geometry are my glue (see params_mine).",
+ "game": "2026-10-28_COL_NJD",
+ "params_her": {
+  "oasis_weights": {
+   "N": 0.3,
+   "T": 0.25,
+   "C": 0.25,
+   "R": 0.2
+  },
+  "commit": 0.65,
+  "buffer": 0.325,
+  "relay_damper": {
+   "alpha": 0.35,
+   "gain": 1.0,
+   "restLevy": 10,
+   "pressureLimit": 0.5
+  },
+  "levy_critical": 10,
+  "diffusion": {
+   "D": 0.15,
+   "decay": 0.02
+  },
+  "avalanche_weight": 8
+ },
+ "params_mine": {
+  "grid_nx": 12,
+  "grid_nz": 5,
+  "steps_per_game_minute": 3,
+  "game_minutes": 60,
+  "novelty_by_type": {
+   "opener": 1.0,
+   "equalizer": 0.9,
+   "go_ahead": 1.0,
+   "extend": 0.5,
+   "cut": 0.6
+  },
+  "tension": "(1/(1+|lead_before|)) * (0.5 + 0.5*t/60)",
+  "coherence": "1.0 if goal is at the east end (Sec 140 view cone) else 0.5",
+  "resonance": "min(1, goals_within_5_game_min_of_this_goal / 3)",
+  "net_x": [
+   11.0,
+   189.0
+  ],
+  "net_z": 42.5,
+  "seat_cone_S140": "east third of mesh (x>=133), weight 1.0",
+  "seat_cone_S342": "whole mesh, uniform weight, reported x0.5 (broader/lower per her doc)",
+  "wall_to_game": "linear map of wall-clock window midpoint inside the official period window; Kadri exact 2:45",
+  "impulse": "amplitude = Oasis salience S x admit, injected at the net cell",
+  "buffer_admit": 0.5,
+  "sector_minutes": 5
+ },
+ "events": [
+  {
+   "n": 1,
+   "team": "NJD",
+   "scorer": "Brown",
+   "period": 1,
+   "t": 11.143,
+   "t_unc": 4.29,
+   "end": "west",
+   "type": "opener",
+   "lead_before": 0,
+   "score_after": [
+    0,
+    1
+   ],
+   "note": "shorthanded",
+   "soundtrack_estimate": "Genghis Khan, Miike Snow",
+   "N": 1.0,
+   "T_": 0.592858333,
+   "C": 0.5,
+   "R": 0.0,
+   "S": 0.573214583,
+   "gate": "buffer"
+  },
+  {
+   "n": 2,
+   "team": "COL",
+   "scorer": "Landeskog",
+   "period": 2,
+   "t": 30.5,
+   "t_unc": 5.0,
+   "end": "west",
+   "type": "equalizer",
+   "lead_before": -1,
+   "score_after": [
+    1,
+    1
+   ],
+   "note": "power play",
+   "soundtrack_estimate": "Heart of Courage, Thomas Bergersen",
+   "N": 0.9,
+   "T_": 0.377083333,
+   "C": 0.5,
+   "R": 0.0,
+   "S": 0.489270833,
+   "gate": "buffer"
+  },
+  {
+   "n": 3,
+   "team": "COL",
+   "scorer": "Kadri",
+   "period": 3,
+   "t": 42.75,
+   "t_unc": 0.0,
+   "end": "east",
+   "type": "go_ahead",
+   "lead_before": 0,
+   "score_after": [
+    2,
+    1
+   ],
+   "note": "go-ahead; exact clock 2:45 of the 3rd (score bug showed 1-1 with 17:16 left)",
+   "soundtrack_estimate": "Vendetta, Izzy Escobar",
+   "N": 1.0,
+   "T_": 0.85625,
+   "C": 1.0,
+   "R": 0.333333333,
+   "S": 0.830729167,
+   "gate": "commit"
+  },
+  {
+   "n": 4,
+   "team": "COL",
+   "scorer": "Kelly",
+   "period": 3,
+   "t": 47.0,
+   "t_unc": 5.0,
+   "end": "east",
+   "type": "extend",
+   "lead_before": 1,
+   "score_after": [
+    3,
+    1
+   ],
+   "note": "game-winner; score_after INFERRED as 3-1 (7 goals total, 5-2 final)",
+   "soundtrack_estimate": "Vendetta, or Remember the Name by Fort Minor",
+   "N": 0.5,
+   "T_": 0.445833333,
+   "C": 1.0,
+   "R": 1.0,
+   "S": 0.711458333,
+   "gate": "commit"
+  },
+  {
+   "n": 5,
+   "team": "COL",
+   "scorer": "MacKinnon",
+   "period": 3,
+   "t": 51.0,
+   "t_unc": 5.0,
+   "end": "east",
+   "type": "extend",
+   "lead_before": 2,
+   "score_after": [
+    4,
+    1
+   ],
+   "note": "4-1",
+   "soundtrack_estimate": "Lies, Zach Bryan",
+   "N": 0.5,
+   "T_": 0.308333333,
+   "C": 1.0,
+   "R": 1.0,
+   "S": 0.677083333,
+   "gate": "commit"
+  },
+  {
+   "n": 6,
+   "team": "COL",
+   "scorer": "Schwartz",
+   "period": 3,
+   "t": 51.5,
+   "t_unc": 5.0,
+   "end": "east",
+   "type": "extend",
+   "lead_before": 3,
+   "score_after": [
+    5,
+    1
+   ],
+   "note": "5-1",
+   "soundtrack_estimate": "Petty Crimes, Mollie Elizabeth",
+   "N": 0.5,
+   "T_": 0.232291667,
+   "C": 1.0,
+   "R": 1.0,
+   "S": 0.658072917,
+   "gate": "commit"
+  },
+  {
+   "n": 7,
+   "team": "NJD",
+   "scorer": "Brown",
+   "period": 3,
+   "t": 53.0,
+   "t_unc": 5.0,
+   "end": "west",
+   "type": "cut",
+   "lead_before": 4,
+   "score_after": [
+    5,
+    2
+   ],
+   "note": "5-2",
+   "soundtrack_estimate": "Petty Crimes, Mollie Elizabeth",
+   "N": 0.6,
+   "T_": 0.188333333,
+   "C": 0.5,
+   "R": 0.666666667,
+   "S": 0.485416667,
+   "gate": "buffer"
+  }
+ ],
+ "gate_counts": {
+  "commit": 4,
+  "buffer": 3,
+  "recycle": 0
+ },
+ "peaks": {
+  "S140": {
+   "minute": 52,
+   "value": 0.11142728621716752
+  },
+  "S342": {
+   "minute": 52,
+   "value": 0.019363457009785607
+  },
+  "S140_peak_in_third_period": true,
+  "S342_peak_in_third_period": true,
+  "S140_to_S342_ratio_at_peak": 5.7545140912005595
+ },
+ "final_minute_60": {
+  "S140": 0.06724159929255709,
+  "S342": 0.013246913888313437,
+  "TOTAL": 1.5896296665976122
+ },
+ "reconcile": {
+  "R0": {
+   "residual_max": {
+    "S140": 0.0,
+    "S342": 0.0,
+    "TOTAL": 0.0
+   },
+   "residual_rel_of_peak": {
+    "S140": 0.0,
+    "S342": 0.0,
+    "TOTAL": 0.0
+   },
+   "field_residual_max": 0.0,
+   "coherence": {
+    "S140": {
+     "minute": 0,
+     "residual": 0.0,
+     "limit": 0.2,
+     "coherent": true
+    },
+    "S342": {
+     "minute": 0,
+     "residual": 0.0,
+     "limit": 0.2,
+     "coherent": true
+    },
+    "TOTAL": {
+     "minute": 0,
+     "residual": 0.0,
+     "limit": 0.2,
+     "coherent": true
+    }
+   }
+  },
+  "R1": {
+   "residual_max": {
+    "S140": 0.014005953177306588,
+    "S342": 6.938893903907228e-18,
+    "TOTAL": 8.881784197001252e-16
+   },
+   "residual_rel_of_peak": {
+    "S140": 0.1256959013612655,
+    "S342": 3.583499527176659e-16,
+    "TOTAL": 3.8223994956551034e-16
+   },
+   "field_residual_max": 1.1999844232888928,
+   "coherence": {
+    "S140": {
+     "minute": 56,
+     "residual": 0.014005953177306588,
+     "limit": 0.13659735597685357,
+     "coherent": true
+    },
+    "S342": {
+     "minute": 52,
+     "residual": 6.938893903907228e-18,
+     "limit": 0.05000000000000002,
+     "coherent": true
+    },
+    "TOTAL": {
+     "minute": 55,
+     "residual": 8.881784197001252e-16,
+     "limit": 0.10245747073362088,
+     "coherent": true
+    }
+   }
+  },
+  "R2": {
+   "residual_max": {
+    "S140": 0.030090396447629633,
+    "S342": 3.469446951953614e-18,
+    "TOTAL": 1.3322676295501878e-15
+   },
+   "residual_rel_of_peak": {
+    "S140": 0.27004513408847275,
+    "S342": 1.7917497635883295e-16,
+    "TOTAL": 5.733599243482655e-16
+   },
+   "field_residual_max": 0.30299350309521095,
+   "coherence": {
+    "S140": {
+     "minute": 56,
+     "residual": 0.030090396447629633,
+     "limit": 0.13659735597685357,
+     "coherent": true
+    },
+    "S342": {
+     "minute": 48,
+     "residual": 3.469446951953614e-18,
+     "limit": 0.08278229012224636,
+     "coherent": true
+    },
+    "TOTAL": {
+     "minute": 53,
+     "residual": 1.3322676295501878e-15,
+     "limit": 0.05000000000000002,
+     "coherent": true
+    }
+   }
+  }
+ },
+ "nexus_metrics": {
+  "deltas": 12,
+  "reconciliations": 1,
+  "isolations": 12
+ },
+ "levy_total": 51.0,
+ "chronicle_count": 9,
+ "epcot_toggle_max_delta": 0.0,
+ "whatif": [
+  {
+   "removed": "#1 Brown (NJD, P1)",
+   "peak_S140": 0.11141462986490537,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.019164429412849814,
+   "peak_S342_minute": 52,
+   "delta_peak_S140": -1.2656352262149784e-05,
+   "final_total": 1.574922792923727,
+   "delta_final_total": -0.014706873673885124
+  },
+  {
+   "removed": "#2 Landeskog (COL, P2)",
+   "peak_S140": 0.11142478248586646,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.018826104748101622,
+   "peak_S342_minute": 52,
+   "delta_peak_S140": -2.5037313010622952e-06,
+   "final_total": 1.5499227518147711,
+   "delta_final_total": -0.03970691478284105
+  },
+  {
+   "removed": "#3 Kadri (COL, P3)",
+   "peak_S140": 0.08908046375592367,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.01571143671222235,
+   "peak_S342_minute": 54,
+   "delta_peak_S140": -0.02234682246124385,
+   "final_total": 1.3105889708628007,
+   "delta_final_total": -0.2790406957348115
+  },
+  {
+   "removed": "#4 Kelly (COL, P3)",
+   "peak_S140": 0.08519390160730711,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.015177632458138178,
+   "peak_S342_minute": 54,
+   "delta_peak_S140": -0.02623338460986041,
+   "final_total": 1.2660610272497181,
+   "delta_final_total": -0.32356863934789404
+  },
+  {
+   "removed": "#5 MacKinnon (COL, P3)",
+   "peak_S140": 0.07956401538383417,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.014352291090342667,
+   "peak_S342_minute": 54,
+   "delta_peak_S140": -0.031863270833333346,
+   "final_total": 1.197214153877015,
+   "delta_final_total": -0.39241551272059727
+  },
+  {
+   "removed": "#6 Schwartz (COL, P3)",
+   "peak_S140": 0.08045863798800085,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.01448437352661763,
+   "peak_S342_minute": 54,
+   "delta_peak_S140": -0.030968648229166673,
+   "final_total": 1.2082319740418626,
+   "delta_final_total": -0.3813976925557496
+  },
+  {
+   "removed": "#7 Brown (NJD, P3)",
+   "peak_S140": 0.11142728621716752,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.019363457009785607,
+   "peak_S342_minute": 52,
+   "delta_peak_S140": 0.0,
+   "final_total": 1.430836328815781,
+   "delta_final_total": -0.15879333778183113
+  }
+ ],
+ "sweep": [
+  {
+   "D": 0.05,
+   "steps_per_min": 1,
+   "peak_S140": 0.1315158952089592,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.025290710299040897,
+   "peak_S342_minute": 54,
+   "S140_over_S342_at_peak140": 5.418940124708171,
+   "R1_residual_rel": 0.18575496635856362
+  },
+  {
+   "D": 0.05,
+   "steps_per_min": 3,
+   "peak_S140": 0.11175197388251762,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.019363457009785597,
+   "peak_S342_minute": 52,
+   "S140_over_S342_at_peak140": 5.7712821541134,
+   "R1_residual_rel": 0.12142139452908415
+  },
+  {
+   "D": 0.05,
+   "steps_per_min": 6,
+   "peak_S140": 0.0908373654748219,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.015308335210344757,
+   "peak_S342_minute": 52,
+   "S140_over_S342_at_peak140": 5.933850038339744,
+   "R1_residual_rel": 0.09928299473439363
+  },
+  {
+   "D": 0.15,
+   "steps_per_min": 1,
+   "peak_S140": 0.13150551474164957,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.025290710299040904,
+   "peak_S342_minute": 54,
+   "S140_over_S342_at_peak140": 5.418512411155159,
+   "R1_residual_rel": 0.18608800379135287
+  },
+  {
+   "D": 0.15,
+   "steps_per_min": 3,
+   "peak_S140": 0.11142728621716752,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.019363457009785607,
+   "peak_S342_minute": 52,
+   "S140_over_S342_at_peak140": 5.7545140912005595,
+   "R1_residual_rel": 0.1256959013612655
+  },
+  {
+   "D": 0.15,
+   "steps_per_min": 6,
+   "peak_S140": 0.08981588260669766,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.01530833521034476,
+   "peak_S342_minute": 52,
+   "S140_over_S342_at_peak140": 5.867122804183415,
+   "R1_residual_rel": 0.11088639279622235
+  },
+  {
+   "D": 0.25,
+   "steps_per_min": 1,
+   "peak_S140": 0.1314555911759089,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.025290710299040904,
+   "peak_S342_minute": 54,
+   "S140_over_S342_at_peak140": 5.416455376048257,
+   "R1_residual_rel": 0.18754287395992641
+  },
+  {
+   "D": 0.25,
+   "steps_per_min": 3,
+   "peak_S140": 0.11057821060000157,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.01936345700978561,
+   "peak_S342_minute": 52,
+   "S140_over_S342_at_peak140": 5.710664709515415,
+   "R1_residual_rel": 0.13671051316864516
+  },
+  {
+   "D": 0.25,
+   "steps_per_min": 6,
+   "peak_S140": 0.08816881353468609,
+   "peak_S140_minute": 52,
+   "peak_S342": 0.01530833521034477,
+   "peak_S342_minute": 52,
+   "S140_over_S342_at_peak140": 5.759529845878021,
+   "R1_residual_rel": 0.1288418567320621
+  }
+ ],
+ "damper": [
+  {
+   "minute": 1,
+   "pulse": 10,
+   "pressure": 0.0,
+   "coherence_limit": 0.2
+  },
+  {
+   "minute": 2,
+   "pulse": 10,
+   "pressure": 0.0,
+   "coherence_limit": 0.2
+  },
+  {
+   "minute": 3,
+   "pulse": 10,
+   "pressure": 0.0,
+   "coherence_limit": 0.2
+  },
+  {
+   "minute": 4,
+   "pulse": 10,
+   "pressure": 0.0,
+   "coherence_limit": 0.2
+  },
+  {
+   "minute": 5,
+   "pulse": 10,
+   "pressure": 0.0,
+   "coherence_limit": 0.2
+  },
+  {
+   "minute": 6,
+   "pulse": 10,
+   "pressure": 0.0,
+   "coherence_limit": 0.2
+  },
+  {
+   "minute": 7,
+   "pulse": 10,
+   "pressure": 0.0,
+   "coherence_limit": 0.2
+  },
+  {
+   "minute": 8,
+   "pulse": 10,
+   "pressure": 0.0,
+   "coherence_limit": 0.2
+  },
+  {
+   "minute": 9,
+   "pulse": 10,
+   "pressure": 0.0,
+   "coherence_limit": 0.2
+  },
+  {
+   "minute": 10,
+   "pulse": 10,
+   "pressure": 0.0,
+   "coherence_limit": 0.2
+  },
+  {
+   "minute": 11,
+   "pulse": 10,
+   "pressure": 0.0,
+   "coherence_limit": 0.2
+  },
+  {
+   "minute": 12,
+   "pulse": 15,
+   "pressure": 0.175,
+   "coherence_limit": 0.14750000000000002
+  },
+  {
+   "minute": 13,
+   "pulse": 10,
+   "pressure": 0.11374999999999999,
+   "coherence_limit": 0.16587500000000002
+  },
+  {
+   "minute": 14,
+   "pulse": 10,
+   "pressure": 0.07393749999999999,
+   "coherence_limit": 0.17781875000000003
+  },
+  {
+   "minute": 15,
+   "pulse": 10,
+   "pressure": 0.048059374999999994,
+   "coherence_limit": 0.18558218750000002
+  },
+  {
+   "minute": 16,
+   "pulse": 10,
+   "pressure": 0.031238593749999998,
+   "coherence_limit": 0.190628421875
+  },
+  {
+   "minute": 17,
+   "pulse": 10,
+   "pressure": 0.0203050859375,
+   "coherence_limit": 0.19390847421875002
+  },
+  {
+   "minute": 18,
+   "pulse": 10,
+   "pressure": 0.013198305859374999,
+   "coherence_limit": 0.19604050824218752
+  },
+  {
+   "minute": 19,
+   "pulse": 10,
+   "pressure": 0.008578898808593749,
+   "coherence_limit": 0.19742633035742188
+  },
+  {
+   "minute": 20,
+   "pulse": 10,
+   "pressure": 0.005576284225585937,
+   "coherence_limit": 0.19832711473232423
+  },
+  {
+   "minute": 21,
+   "pulse": 10,
+   "pressure": 0.0036245847466308593,
+   "coherence_limit": 0.19891262457601075
+  },
+  {
+   "minute": 22,
+   "pulse": 10,
+   "pressure": 0.0023559800853100586,
+   "coherence_limit": 0.199293205974407
+  },
+  {
+   "minute": 23,
+   "pulse": 10,
+   "pressure": 0.0015313870554515383,
+   "coherence_limit": 0.19954058388336454
+  },
+  {
+   "minute": 24,
+   "pulse": 10,
+   "pressure": 0.0009954015860435,
+   "coherence_limit": 0.19970137952418696
+  },
+  {
+   "minute": 25,
+   "pulse": 10,
+   "pressure": 0.000647011030928275,
+   "coherence_limit": 0.19980589669072152
+  },
+  {
+   "minute": 26,
+   "pulse": 10,
+   "pressure": 0.00042055717010337876,
+   "coherence_limit": 0.199873832848969
+  },
+  {
+   "minute": 27,
+   "pulse": 10,
+   "pressure": 0.0002733621605671962,
+   "coherence_limit": 0.19991799135182986
+  },
+  {
+   "minute": 28,
+   "pulse": 10,
+   "pressure": 0.00017768540436867753,
+   "coherence_limit": 0.19994669437868942
+  },
+  {
+   "minute": 29,
+   "pulse": 10,
+   "pressure": 0.0001154955128396404,
+   "coherence_limit": 0.19996535134614812
+  },
+  {
+   "minute": 30,
+   "pulse": 10,
+   "pressure": 7.507208334576626e-05,
+   "coherence_limit": 0.19997747837499627
+  },
+  {
+   "minute": 31,
+   "pulse": 15,
+   "pressure": 0.17504879685417474,
+   "coherence_limit": 0.1474853609437476
+  },
+  {
+   "minute": 32,
+   "pulse": 10,
+   "pressure": 0.11378171795521358,
+   "coherence_limit": 0.16586548461343595
+  },
+  {
+   "minute": 33,
+   "pulse": 10,
+   "pressure": 0.07395811667088883,
+   "coherence_limit": 0.17781256499873335
+  },
+  {
+   "minute": 34,
+   "pulse": 10,
+   "pressure": 0.04807277583607775,
+   "coherence_limit": 0.1855781672491767
+  },
+  {
+   "minute": 35,
+   "pulse": 10,
+   "pressure": 0.031247304293450538,
+   "coherence_limit": 0.19062580871196486
+  },
+  {
+   "minute": 36,
+   "pulse": 10,
+   "pressure": 0.02031074779074285,
+   "coherence_limit": 0.19390677566277714
+  },
+  {
+   "minute": 37,
+   "pulse": 10,
+   "pressure": 0.013201986063982853,
+   "coherence_limit": 0.19603940418080515
+  },
+  {
+   "minute": 38,
+   "pulse": 10,
+   "pressure": 0.008581290941588854,
+   "coherence_limit": 0.19742561271752335
+  },
+  {
+   "minute": 39,
+   "pulse": 10,
+   "pressure": 0.005577839112032755,
+   "coherence_limit": 0.19832664826639018
+  },
+  {
+   "minute": 40,
+   "pulse": 10,
+   "pressure": 0.0036255954228212907,
+   "coherence_limit": 0.19891232137315362
+  },
+  {
+   "minute": 41,
+   "pulse": 10,
+   "pressure": 0.002356637024833839,
+   "coherence_limit": 0.19929300889254986
+  },
+  {
+   "minute": 42,
+   "pulse": 10,
+   "pressure": 0.0015318140661419954,
+   "coherence_limit": 0.19954045578015742
+  },
+  {
+   "minute": 43,
+   "pulse": 20,
+   "pressure": 0.3509956791429923,
+   "coherence_limit": 0.09470129625710233
+  },
+  {
+   "minute": 44,
+   "pulse": 10,
+   "pressure": 0.22814719144294499,
+   "coherence_limit": 0.1315558425671165
+  },
+  {
+   "minute": 45,
+   "pulse": 10,
+   "pressure": 0.14829567443791425,
+   "coherence_limit": 0.15551129766862573
+  },
+  {
+   "minute": 46,
+   "pulse": 10,
+   "pressure": 0.09639218838464426,
+   "coherence_limit": 0.17108234348460674
+  },
+  {
+   "minute": 47,
+   "pulse": 10,
+   "pressure": 0.06265492245001877,
+   "coherence_limit": 0.1812035232649944
+  },
+  {
+   "minute": 48,
+   "pulse": 20,
+   "pressure": 0.3907256995925122,
+   "coherence_limit": 0.08278229012224636
+  },
+  {
+   "minute": 49,
+   "pulse": 10,
+   "pressure": 0.2539717047351329,
+   "coherence_limit": 0.12380848857946014
+  },
+  {
+   "minute": 50,
+   "pulse": 10,
+   "pressure": 0.1650816080778364,
+   "coherence_limit": 0.1504755175766491
+  },
+  {
+   "minute": 51,
+   "pulse": 10,
+   "pressure": 0.10730304525059366,
+   "coherence_limit": 0.16780908642482192
+  },
+  {
+   "minute": 52,
+   "pulse": 30,
+   "pressure": 0.7697469794128858,
+   "coherence_limit": 0.05000000000000002
+  },
+  {
+   "minute": 53,
+   "pulse": 10,
+   "pressure": 0.5003355366183758,
+   "coherence_limit": 0.05000000000000002
+  },
+  {
+   "minute": 54,
+   "pulse": 15,
+   "pressure": 0.5002180988019442,
+   "coherence_limit": 0.05000000000000002
+  },
+  {
+   "minute": 55,
+   "pulse": 10,
+   "pressure": 0.3251417642212638,
+   "coherence_limit": 0.10245747073362088
+  },
+  {
+   "minute": 56,
+   "pulse": 10,
+   "pressure": 0.21134214674382146,
+   "coherence_limit": 0.13659735597685357
+  },
+  {
+   "minute": 57,
+   "pulse": 10,
+   "pressure": 0.13737239538348395,
+   "coherence_limit": 0.15878828138495482
+  },
+  {
+   "minute": 58,
+   "pulse": 10,
+   "pressure": 0.08929205699926457,
+   "coherence_limit": 0.17321238290022065
+  },
+  {
+   "minute": 59,
+   "pulse": 10,
+   "pressure": 0.058039837049521974,
+   "coherence_limit": 0.1825880488851434
+  },
+  {
+   "minute": 60,
+   "pulse": 10,
+   "pressure": 0.037725894082189286,
+   "coherence_limit": 0.1886822317753432
+  }
+ ]
+}
