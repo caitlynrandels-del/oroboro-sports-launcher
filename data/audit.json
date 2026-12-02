@@ -1,0 +1,160 @@
+{
+ "coverage": [
+  {
+   "sport": "Hockey \u00b7 NHL",
+   "has": true,
+   "status": "PARTIAL",
+   "note": "One game record (COL 5\u20132 NJD, 28 Oct 2026) with goals, scorers, period windows, seats, attendance, weather. A second game (28 Nov, Avs 6\u20133) is score-only."
+  },
+  {
+   "sport": "Basketball",
+   "has": false,
+   "status": "NO DATA",
+   "note": "No NBA/NCAA content in any repo."
+  },
+  {
+   "sport": "Football",
+   "has": false,
+   "status": "NO DATA",
+   "note": "No NFL/college content."
+  },
+  {
+   "sport": "Baseball",
+   "has": false,
+   "status": "NO DATA",
+   "note": "No MLB content."
+  },
+  {
+   "sport": "Soccer",
+   "has": false,
+   "status": "NO DATA",
+   "note": "No soccer content."
+  },
+  {
+   "sport": "Tennis \u00b7 Golf \u00b7 Racing",
+   "has": false,
+   "status": "NO DATA",
+   "note": "No sport data. (A 'Line Rider'-style track generator exists as a graphics asset, not stats.)"
+  },
+  {
+   "sport": "Other sports",
+   "has": false,
+   "status": "NO DATA",
+   "note": "Searched 42 repos; no other sport named or modeled."
+  }
+ ],
+ "nhl": [
+  [
+   "Game result 28 Oct 2026: COL 5, NJD 2 (Ball Arena)",
+   "ok",
+   "FOUND",
+   "oroboro-os/docs/Avalanche_Devils_Neat_Expression_Visual.md; oroboro-os/oroboro L66-73"
+  ],
+  [
+   "Goal scorers (Brown NJD, Landeskog, Kadri, Kelly, MacKinnon, Schwartz, Brown NJD) + score after each",
+   "ok",
+   "FOUND (Kelly's 3\u20131 inferred)",
+   "oroboro-repo-log/chat-exports/Pip_Window_Full_Chat.txt L381, L396"
+  ],
+  [
+   "Goal times",
+   "part",
+   "ESTIMATED windows (15\u201320 min wall-clock); only Kadri exact (2:45 of 3rd)",
+   "same, L381 / L396"
+  ],
+  [
+   "Period start/end clock times (PT)",
+   "ok",
+   "FOUND",
+   "Pip_Window_Full_Chat.txt L381"
+  ],
+  [
+   "Attendance 18,101; weather 66\u00b0/40\u00b0",
+   "ok",
+   "FOUND",
+   "oroboro-os/docs/Avalanche_Devils_Neat_Expression_Visual.md"
+  ],
+  [
+   "Seat nodes Sec 140 / Sec 342, Epcot ball, overlay definitions",
+   "ok",
+   "FOUND",
+   "oroboro-os/docs/Avalanche_Devils_Seating_Nodes_Overlays.md"
+  ],
+  [
+   "28 Nov game (Avs 6\u20133; Will Smith 3rd-period goal ~9:24 PM MT est.)",
+   "part",
+   "STUB ONLY \u2014 not simulated",
+   "Pip_Window_Full_Chat.txt L1461; Sharks_Just_Scored_Window_2026-11-28.txt"
+  ],
+  [
+   "Player tracking / pose coordinates",
+   "no",
+   "NONE \u2014 example joints are invented placeholders; pose detection found almost no usable skeletons",
+   "oroboro-skeletal/example_joints.json (labeled EXAMPLE); Pip_Window L396"
+  ],
+  [
+   "Player/team season stats, rosters, shots, standings, schedules",
+   "no",
+   "NONE",
+   "\u2014"
+  ],
+  [
+   "Spotify listening export / highlight video / Avalanche cross-ref spreadsheet",
+   "no",
+   "NOT in repos (kept local / Drive)",
+   "oroboro-skeletal/SKIPPED_FILES.md"
+  ]
+ ],
+ "assets": [
+  [
+   "oroboro-skeletal/skeletal.py",
+   "Nexus / Transcriber / Levy / ChunkGrid (Python)",
+   "Imported unchanged \u2014 Isolate/Register/Levy"
+  ],
+  [
+   "oroboro-skeletal/diffusion.py",
+   "Her SignalField diffusion stencil (D .15, decay .02)",
+   "Imported \u2014 Process step; JS port in this page"
+  ],
+  [
+   "oroboro-skeletal/example_joints.json",
+   "15-bone skeleton format; 200\u00d785 domain; EXAMPLE data",
+   "Skater wireframes + rink domain"
+  ],
+  [
+   "Track-Generator/ORO DYNAMIC TRACK GENERATOR ENGINE",
+   "Bounded Catmull-Rom loop generator; cyan #00f3ff wireframe @0.6",
+   "Skater paths + wireframe look (re-implemented canvas, no THREE)"
+  ],
+  [
+   "oroboro-relay/oroboro-core.js",
+   "Damped pressure + coherence limit",
+   "\u0394 Reconcile limit (constants re-expressed)"
+  ],
+  [
+   "oroboro-redstone-unified/MAPPING.md",
+   "Oasis salience weights + commit/buffer thresholds",
+   "Goal gating"
+  ],
+  [
+   "oroboro-os (oroboro, docs/)",
+   "Avalanche 10/28 record, seats, Epcot ball, overlays",
+   "Game record + scene nodes"
+  ],
+  [
+   "oroboro-repo-log/chat-exports",
+   "Goal windows, period times",
+   "Event timeline (estimates)"
+  ],
+  [
+   "oroboro-launcher/oro-v2/oro",
+   "File\u2192app launcher (serve/vision/python/deploy)",
+   "Serves this page: oro serve"
+  ],
+  [
+   "Orroboro-Wildfire-Sim-3D-Spatial-, SimulationEngine template, State-Engine-Interface, BROADWAY, Firefly, Live-Rig",
+   "3D / particle / canvas templates",
+   "Reviewed; not reused \u2014 no sports content, bundled React artifacts"
+  ]
+ ]
+}

@@ -1,0 +1,61 @@
+{
+  "_readme": "Every value below was transcribed from Caitlyn Randels' public GitHub repos (caitlynrandels-del). Nothing comes from outside datasets. Items marked inferred/estimated say so. No player-level stats, rosters, shots, TOI, standings or schedules exist in the repos.",
+  "games": [
+    {
+      "id": "2026-10-28_COL_NJD",
+      "date": "2026-10-28",
+      "event_record": "Avalanche vs NK Devils",
+      "venue": "Ball Arena",
+      "venue_note": "Iron Flame night / arena light & crowd synchronization",
+      "attendance": 18101,
+      "weather": "66F/40F, no rain (mild dry Denver)",
+      "final": {"COL": 5, "NJD": 2},
+      "result_text": "5-2 Avalanche win",
+      "official_period_windows_PT": {"P1": ["6:08 PM", "6:43 PM"], "INT1": ["6:43 PM", "7:01 PM"], "P2": ["7:01 PM", "7:41 PM"], "INT2": ["7:41 PM", "8:00 PM"], "P3": ["8:00 PM", "8:40 PM"]},
+      "puck_drop_PT": "6:08 PM", "final_horn_PT": "8:40 PM",
+      "goals": [
+        {"n": 1, "team": "NJD", "scorer": "Brown", "period": 1, "note": "shorthanded", "score_after": [0, 1], "wall_window_PT": ["6:20", "6:35"], "soundtrack_estimate": "Genghis Khan, Miike Snow"},
+        {"n": 2, "team": "COL", "scorer": "Landeskog", "period": 2, "note": "power play", "score_after": [1, 1], "wall_window_PT": ["7:12", "7:32"], "soundtrack_estimate": "Heart of Courage, Thomas Bergersen"},
+        {"n": 3, "team": "COL", "scorer": "Kadri", "period": 3, "note": "go-ahead; exact clock 2:45 of the 3rd (score bug showed 1-1 with 17:16 left)", "score_after": [2, 1], "wall_window_PT": ["8:03", "8:23"], "exact_period_elapsed": "2:45", "soundtrack_estimate": "Vendetta, Izzy Escobar"},
+        {"n": 4, "team": "COL", "scorer": "Kelly", "period": 3, "note": "game-winner; score_after INFERRED as 3-1 (7 goals total, 5-2 final)", "score_after": [3, 1], "wall_window_PT": ["8:04", "8:24"], "soundtrack_estimate": "Vendetta, or Remember the Name by Fort Minor"},
+        {"n": 5, "team": "COL", "scorer": "MacKinnon", "period": 3, "note": "4-1", "score_after": [4, 1], "wall_window_PT": ["8:12", "8:32"], "soundtrack_estimate": "Lies, Zach Bryan"},
+        {"n": 6, "team": "COL", "scorer": "Schwartz", "period": 3, "note": "5-1", "score_after": [5, 1], "wall_window_PT": ["8:13", "8:33"], "soundtrack_estimate": "Petty Crimes, Mollie Elizabeth"},
+        {"n": 7, "team": "NJD", "scorer": "Brown", "period": 3, "note": "5-2", "score_after": [5, 2], "wall_window_PT": ["8:16", "8:36"], "soundtrack_estimate": "Petty Crimes, Mollie Elizabeth"}
+      ],
+      "seats": [
+        {"id": "SEC140", "label": "Section 140, Row 12, Seat 4", "level": "lower", "note": "East end, attack-twice zone (Avs shoot toward this end in 1st & 3rd)"},
+        {"id": "SEC342", "label": "Section 342, Row 6, Seat 7", "level": "upper", "note": "Upper balcony, near center / north side"}
+      ],
+      "landmark_node": {"id": "EPCOT_BALL", "label": "Epcot ball (Spaceship Earth) behind the east net", "toggleable": true, "temporal_velocity": "near-zero", "influence": "none (display landmark)"},
+      "oasis_windows_from_titles": [
+        {"window_PT": "6:00-6:15", "S": 0.70}, {"window_PT": "8:00-8:15", "S": 0.675}, {"window_PT": "8:15-8:30", "S": 0.75}
+      ],
+      "oroboro_os_record": {"event": "AVALANCHE_1028", "attractor": "EXECUTION_LOOP", "weight": 8, "prediction_model": "TopologicalPredictiveEngine", "attractors": ["DATA_CAPTURE", "PATTERN_SYNTHESIS", "CODE_REPLICATION", "EXECUTION_LOOP"]},
+      "sources": [
+        "oroboro-os/oroboro L66-73 (AVALANCHE_1028), L97-100",
+        "oroboro-os/docs/Avalanche_Devils_Neat_Expression_Visual.md (attendance 18,101; 5-2; goal scorers; weather)",
+        "oroboro-os/docs/Avalanche_Devils_Seating_Nodes_Overlays.md (seats, chunk mesh, Epcot ball, overlays)",
+        "oroboro-repo-log/chat-exports/Pip_Window_Full_Chat.txt L381 (period times, goal windows, songs), L396 (Kadri 2:45 of 3rd, Oasis windows)",
+        "oroboro-skeletal/example_joints.json (rink domain 200x85 abstract units; EXAMPLE skeletons)"
+      ]
+    },
+    {
+      "id": "2026-11-28_COL_SJS",
+      "date": "2026-11-28",
+      "teams_as_stated": "Avalanche; 'Sharks just scored' (Caitlyn's own chat message 9:23 PM MT)",
+      "final": {"COL": 6, "other": 3},
+      "result_text": "Avs won 6-3",
+      "game_window_MT": ["7:09 PM", "9:46 PM"],
+      "goals_known": [{"scorer": "Will Smith", "period": 3, "est_wall_MT": "about 9:24 PM", "note": "estimate; chat log only gives order of messages"}],
+      "usable_for_simulation": false,
+      "why_not": "Only the final score, game window and one estimated goal are in the repos. The spreadsheet that holds more (/workspace/avalanche-oroboro/build_crossref.py output) is not in any repo.",
+      "sources": ["oroboro-repo-log/chat-exports/Pip_Window_Full_Chat.txt L1461, L1548", "oroboro-repo-log/chat-exports/Sharks_Just_Scored_Window_2026-11-28.txt"]
+    }
+  ],
+  "rink_geometry_placeholder": {
+    "from": "oroboro-skeletal/example_joints.json space",
+    "width_x": 200, "length_z": 85, "units": "abstract rink units, not surveyed",
+    "net_x_offset": 11, "net_offset_note": "MY placeholder: nets placed 11 units in from each end boards to put goal impulses on the mesh; not from her repos"
+  },
+  "example_skeletons": "oroboro-skeletal/example_joints.json (15-bone format, 2 invented example players, labeled EXAMPLE DATA ONLY by the repo)"
+}
