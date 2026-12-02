@@ -1,0 +1,145 @@
+{
+ "elo": {
+  "K": 8,
+  "H": 35,
+  "REG": 0.3
+ },
+ "elo_val_ll": 0.6697126523061282,
+ "gbm_cfg": {
+  "learning_rate": 0.03,
+  "max_leaf_nodes": 15,
+  "min_samples_leaf": 200,
+  "l2_regularization": 0.0,
+  "max_iter": 500
+ },
+ "gbm_val": [
+  [
+   0.6803671836968271,
+   {
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 200,
+    "l2_regularization": 0.0,
+    "max_iter": 500
+   }
+  ],
+  [
+   0.6811683201418036,
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 300,
+    "l2_regularization": 0.0,
+    "max_iter": 400
+   }
+  ],
+  [
+   0.6813411422498972,
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 100,
+    "l2_regularization": 1.0,
+    "max_iter": 300
+   }
+  ],
+  [
+   0.6815238566771143,
+   {
+    "learning_rate": 0.08,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 100,
+    "l2_regularization": 1.0,
+    "max_iter": 250
+   }
+  ],
+  [
+   0.6816164105509006,
+   {
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 400,
+    "l2_regularization": 3.0,
+    "max_iter": 600
+   }
+  ],
+  [
+   0.6829631185456785,
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 200,
+    "l2_regularization": 1.0,
+    "max_iter": 300
+   }
+  ]
+ ],
+ "n_train_games_total": 14842,
+ "seasons": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026,
+  2027
+ ],
+ "features": [
+  "elo_d",
+  "elo_p",
+  "d_wpct",
+  "d_mpg",
+  "d_l10",
+  "d_ewm",
+  "d_rest",
+  "d_g4",
+  "d_g7",
+  "d_travel",
+  "d_tz",
+  "d_roadtrip",
+  "d_gp",
+  "d_pf",
+  "d_pa",
+  "h_b2b",
+  "a_b2b",
+  "h_rest",
+  "a_rest",
+  "h_travel",
+  "a_travel",
+  "h_tz",
+  "a_tz",
+  "h_g4",
+  "a_g4",
+  "h_roadtrip",
+  "a_roadtrip",
+  "hw_aw",
+  "a_homedist",
+  "h_homedist",
+  "alt",
+  "neutral",
+  "confgame",
+  "playoff",
+  "mingp",
+  "d_gsv",
+  "d_gsv10",
+  "d_gshare",
+  "d_shf",
+  "d_sha",
+  "d_pp",
+  "d_pk",
+  "h_gsv",
+  "a_gsv",
+  "h_gshare",
+  "a_gshare",
+  "h_gb2b",
+  "a_gb2b",
+  "h_gknown",
+  "a_gknown",
+  "shotshare_d"
+ ]
+}

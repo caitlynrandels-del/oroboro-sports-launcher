@@ -1,0 +1,130 @@
+{
+ "elo": {
+  "K": 30,
+  "H": 100,
+  "REG": 0.2
+ },
+ "elo_val_ll": 0.531885601333903,
+ "gbm_cfg": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 31,
+  "min_samples_leaf": 200,
+  "l2_regularization": 1.0,
+  "max_iter": 300
+ },
+ "gbm_val": [
+  [
+   0.5033144651328394,
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 200,
+    "l2_regularization": 1.0,
+    "max_iter": 300
+   }
+  ],
+  [
+   0.503328346475988,
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 300,
+    "l2_regularization": 0.0,
+    "max_iter": 400
+   }
+  ],
+  [
+   0.5035370939636254,
+   {
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 200,
+    "l2_regularization": 0.0,
+    "max_iter": 500
+   }
+  ],
+  [
+   0.5035955898946018,
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 100,
+    "l2_regularization": 1.0,
+    "max_iter": 300
+   }
+  ],
+  [
+   0.5037859668305068,
+   {
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 400,
+    "l2_regularization": 3.0,
+    "max_iter": 600
+   }
+  ],
+  [
+   0.503802798503931,
+   {
+    "learning_rate": 0.08,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 100,
+    "l2_regularization": 1.0,
+    "max_iter": 250
+   }
+  ]
+ ],
+ "n_train_games_total": 66752,
+ "seasons": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026,
+  2027
+ ],
+ "features": [
+  "elo_d",
+  "elo_p",
+  "d_wpct",
+  "d_mpg",
+  "d_l10",
+  "d_ewm",
+  "d_rest",
+  "d_g4",
+  "d_g7",
+  "d_travel",
+  "d_tz",
+  "d_roadtrip",
+  "d_gp",
+  "d_pf",
+  "d_pa",
+  "h_b2b",
+  "a_b2b",
+  "h_rest",
+  "a_rest",
+  "h_travel",
+  "a_travel",
+  "h_tz",
+  "a_tz",
+  "h_g4",
+  "a_g4",
+  "h_roadtrip",
+  "a_roadtrip",
+  "hw_aw",
+  "a_homedist",
+  "h_homedist",
+  "alt",
+  "neutral",
+  "confgame",
+  "playoff",
+  "mingp",
+  "sameconf"
+ ]
+}

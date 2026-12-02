@@ -1,0 +1,141 @@
+{
+ "elo": {
+  "K": 10,
+  "H": 50,
+  "REG": 0.4
+ },
+ "elo_val_ll": 0.6230335123619143,
+ "gbm_cfg": {
+  "learning_rate": 0.05,
+  "max_leaf_nodes": 15,
+  "min_samples_leaf": 100,
+  "l2_regularization": 1.0,
+  "max_iter": 300
+ },
+ "gbm_val": [
+  [
+   0.5948157865026419,
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 100,
+    "l2_regularization": 1.0,
+    "max_iter": 300
+   }
+  ],
+  [
+   0.5952981084089926,
+   {
+    "learning_rate": 0.08,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 100,
+    "l2_regularization": 1.0,
+    "max_iter": 250
+   }
+  ],
+  [
+   0.5953538810090018,
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 7,
+    "min_samples_leaf": 300,
+    "l2_regularization": 0.0,
+    "max_iter": 400
+   }
+  ],
+  [
+   0.5960075663153049,
+   {
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 200,
+    "l2_regularization": 0.0,
+    "max_iter": 500
+   }
+  ],
+  [
+   0.5974536395461009,
+   {
+    "learning_rate": 0.03,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 400,
+    "l2_regularization": 3.0,
+    "max_iter": 600
+   }
+  ],
+  [
+   0.5992581975202387,
+   {
+    "learning_rate": 0.05,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 200,
+    "l2_regularization": 1.0,
+    "max_iter": 300
+   }
+  ]
+ ],
+ "n_train_games_total": 14287,
+ "seasons": [
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025,
+  2026,
+  2027
+ ],
+ "features": [
+  "elo_d",
+  "elo_p",
+  "d_wpct",
+  "d_mpg",
+  "d_l10",
+  "d_ewm",
+  "d_rest",
+  "d_g4",
+  "d_g7",
+  "d_travel",
+  "d_tz",
+  "d_roadtrip",
+  "d_gp",
+  "d_pf",
+  "d_pa",
+  "h_b2b",
+  "a_b2b",
+  "h_rest",
+  "a_rest",
+  "h_travel",
+  "a_travel",
+  "h_tz",
+  "a_tz",
+  "h_g4",
+  "a_g4",
+  "h_roadtrip",
+  "a_roadtrip",
+  "hw_aw",
+  "a_homedist",
+  "h_homedist",
+  "alt",
+  "neutral",
+  "confgame",
+  "playoff",
+  "mingp",
+  "h_missmin",
+  "a_missmin",
+  "d_missmin",
+  "h_missn",
+  "a_missn",
+  "d_missn",
+  "h_misstop",
+  "a_misstop",
+  "d_misstop",
+  "h_rotmin",
+  "a_rotmin",
+  "d_rotmin"
+ ]
+}
