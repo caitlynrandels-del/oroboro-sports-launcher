@@ -1,0 +1,20 @@
+{
+ "name": "hindsight-v1",
+ "label": "FROZEN BOOKMARK of the full-history hindsight-fit launcher (81/82 on Dec 1 2026 in-sample, 73.6% in-sample all games). Speculative modeling only; in-sample accuracy is not predictive skill. Do not modify; later runs read these files only.",
+ "frozen_at_America_Chicago": "2026-12-02T16:48:52.351728-06:00",
+ "source_run": "out/backtests/hindsight-fit (commit 75f4410711d35deebb1c8d72f5c480acd17763e6 on main)",
+ "sha256": {
+  "launcher/bookmarks/hindsight-v1.html": "2c0fd7cbec9b63352aa1da2826097cbbbd26f88771951f9b2e408940dcf6f084",
+  "out/bookmarks/hindsight-v1/code/build_page.py": "27437a8dc676433b5d3ce622eba282fd71d6fae58d61ef0858367b4ba5d82b58",
+  "out/bookmarks/hindsight-v1/code/hs_build_data.py": "e0c04ea8b06794140ead6f984f1abd656fe6fa777545b84dbde2f8b8d057b2c5",
+  "out/bookmarks/hindsight-v1/code/hs_fit.py": "5765499bb4689fd5e1c9d34a54eca9ed26b7ac9a32cc84a26f34c7103a083636",
+  "out/bookmarks/hindsight-v1/code/hs_model.py": "3edb243ce4ea25d28e570c3900f0ea2c6d4ea5d1e782220f36868fcecd248eef",
+  "out/bookmarks/hindsight-v1/code/hs_prep.py": "59a3591e855d542313ccf02daa420a6367067a3d49ec3305c6b40ec89a75b549",
+  "out/bookmarks/hindsight-v1/code/node_graph.py": "953a5bab2722de2644477edb13cfe61acd13824e0c64f4bc3ef89138293a6e92",
+  "out/bookmarks/hindsight-v1/code/nodes_template.html": "2dca34ddba58700c955f7a530e86218d06372b24888235d8eca55e3e78bdd0f4",
+  "out/bookmarks/hindsight-v1/dec1_2026_hindsight.csv": "01746976efdd27aff6bace2fed925955ba6da618b77a78493a9a07f220743c76",
+  "out/bookmarks/hindsight-v1/fitted_params.json": "b686ebedc65188da31ae876b40016de47ce7e36dad61b8a7f2bd0275c4f5bc67",
+  "out/bookmarks/hindsight-v1/metrics.json": "d76ed2e62d2134aed77621f621f8ad5c4db6c547fe4224476e268fe7a4122dd0",
+  "out/bookmarks/hindsight-v1/node_graph.json": "91bb08a8afd084d50489caca61780e3d663bdb0ef54a6b80d1f28f6670c638f8"
+ }
+}

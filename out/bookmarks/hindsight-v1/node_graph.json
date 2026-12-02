@@ -1,0 +1,645 @@
+{
+ "label": "hindsight-fit / speculative modeling only; in-sample accuracy is not predictive skill",
+ "nodes": [
+  {
+   "id": "src_espn",
+   "title": "ESPN results 2023\u2192Nov 30 2026",
+   "kind": "source",
+   "x": 10,
+   "y": 10,
+   "params": [],
+   "inputs": [],
+   "note": "final scores, NHL/NBA/NCAAM"
+  },
+  {
+   "id": "src_launch",
+   "title": "Sealed launcher p (honest)",
+   "kind": "source",
+   "x": 10,
+   "y": 150,
+   "params": [],
+   "inputs": [],
+   "note": "walk-forward, SHA-256 sealed"
+  },
+  {
+   "id": "src_jars",
+   "title": "Jar learner (online)",
+   "kind": "source",
+   "x": 10,
+   "y": 260,
+   "params": [],
+   "inputs": [
+    "src_launch"
+   ],
+   "note": "bins\u2192jars adjustments"
+  },
+  {
+   "id": "src_hind",
+   "title": "Hindsight season table",
+   "kind": "source",
+   "x": 10,
+   "y": 370,
+   "params": [],
+   "inputs": [
+    "src_espn"
+   ],
+   "note": "ratings fit on the WHOLE season (knows results)"
+  },
+  {
+   "id": "hl",
+   "title": "Half-life (recency)",
+   "kind": "param",
+   "x": 250,
+   "y": 10,
+   "params": [
+    {
+     "k": "log_hl",
+     "label": "half-life days",
+     "min": 3.8066624897703196,
+     "max": 7.313220387090301,
+     "step": 0.01,
+     "kind": "log"
+    }
+   ],
+   "inputs": [
+    "src_espn"
+   ]
+  },
+  {
+   "id": "strength",
+   "title": "Strength rating",
+   "kind": "feature",
+   "x": 490,
+   "y": 10,
+   "params": [
+    {
+     "k": "w_str",
+     "label": "gain",
+     "min": -2,
+     "max": 2,
+     "step": 0.01,
+     "kind": "lin"
+    },
+    {
+     "k": "alpha_hind",
+     "label": "hindsight blend \u03b1",
+     "min": 0,
+     "max": 1,
+     "step": 0.01,
+     "kind": "lin"
+    }
+   ],
+   "inputs": [
+    "hl",
+    "src_hind"
+   ]
+  },
+  {
+   "id": "prior",
+   "title": "Launcher prior",
+   "kind": "feature",
+   "x": 250,
+   "y": 150,
+   "params": [
+    {
+     "k": "w_L",
+     "label": "gain on logit p",
+     "min": -1,
+     "max": 2,
+     "step": 0.01,
+     "kind": "lin"
+    }
+   ],
+   "inputs": [
+    "src_launch"
+   ]
+  },
+  {
+   "id": "jars",
+   "title": "Jars",
+   "kind": "feature",
+   "x": 250,
+   "y": 260,
+   "params": [
+    {
+     "k": "w_jar",
+     "label": "gain",
+     "min": -3,
+     "max": 3,
+     "step": 0.01,
+     "kind": "lin"
+    }
+   ],
+   "inputs": [
+    "src_jars"
+   ]
+  },
+  {
+   "id": "form",
+   "title": "Form (last 10)",
+   "kind": "feature",
+   "x": 250,
+   "y": 480,
+   "params": [
+    {
+     "k": "w_form",
+     "label": "gain",
+     "min": -1,
+     "max": 1,
+     "step": 0.005,
+     "kind": "lin"
+    }
+   ],
+   "inputs": [
+    "src_espn"
+   ]
+  },
+  {
+   "id": "h2h",
+   "title": "Head-to-head",
+   "kind": "feature",
+   "x": 250,
+   "y": 580,
+   "params": [
+    {
+     "k": "w_h2h",
+     "label": "gain",
+     "min": -1,
+     "max": 1,
+     "step": 0.005,
+     "kind": "lin"
+    }
+   ],
+   "inputs": [
+    "src_espn"
+   ]
+  },
+  {
+   "id": "rest",
+   "title": "Rest days",
+   "kind": "feature",
+   "x": 250,
+   "y": 680,
+   "params": [
+    {
+     "k": "w_rest",
+     "label": "gain",
+     "min": -1,
+     "max": 1,
+     "step": 0.005,
+     "kind": "lin"
+    }
+   ],
+   "inputs": [
+    "src_espn"
+   ]
+  },
+  {
+   "id": "b2b",
+   "title": "Back-to-back",
+   "kind": "feature",
+   "x": 250,
+   "y": 780,
+   "params": [
+    {
+     "k": "w_b2b",
+     "label": "gain",
+     "min": -1,
+     "max": 1,
+     "step": 0.005,
+     "kind": "lin"
+    }
+   ],
+   "inputs": [
+    "src_espn"
+   ]
+  },
+  {
+   "id": "hsplit",
+   "title": "Home/away split",
+   "kind": "feature",
+   "x": 250,
+   "y": 880,
+   "params": [
+    {
+     "k": "w_hsplit",
+     "label": "gain",
+     "min": -1,
+     "max": 1,
+     "step": 0.005,
+     "kind": "lin"
+    }
+   ],
+   "inputs": [
+    "src_espn"
+   ]
+  },
+  {
+   "id": "oasis",
+   "title": "Oasis salience N/T/C/R",
+   "kind": "param",
+   "x": 490,
+   "y": 700,
+   "params": [
+    {
+     "k": "wN",
+     "label": "N novelty",
+     "min": 0.01,
+     "max": 0.97,
+     "step": 0.01,
+     "kind": "oasis"
+    },
+    {
+     "k": "wT",
+     "label": "T timing",
+     "min": 0.01,
+     "max": 0.97,
+     "step": 0.01,
+     "kind": "oasis"
+    },
+    {
+     "k": "wC",
+     "label": "C context",
+     "min": 0.01,
+     "max": 0.97,
+     "step": 0.01,
+     "kind": "oasis"
+    },
+    {
+     "k": "wR",
+     "label": "R resonance",
+     "min": 0.01,
+     "max": 0.97,
+     "step": 0.01,
+     "kind": "oasis"
+    },
+    {
+     "k": "g_sal",
+     "label": "salience gain",
+     "min": -3,
+     "max": 3,
+     "step": 0.01,
+     "kind": "lin"
+    }
+   ],
+   "inputs": [
+    "src_espn"
+   ],
+   "note": "weights coupled: always sum to 1"
+  },
+  {
+   "id": "gate",
+   "title": "Gate (commit / buffer)",
+   "kind": "param",
+   "x": 730,
+   "y": 700,
+   "params": [
+    {
+     "k": "thr_commit",
+     "label": "commit \u2265",
+     "min": 0.4,
+     "max": 0.9,
+     "step": 0.005,
+     "kind": "lin"
+    },
+    {
+     "k": "thr_buffer",
+     "label": "buffer \u2265",
+     "min": 0.15,
+     "max": 0.6,
+     "step": 0.005,
+     "kind": "lin"
+    },
+    {
+     "k": "m_commit",
+     "label": "commit \u00d7",
+     "min": 0.2,
+     "max": 3,
+     "step": 0.01,
+     "kind": "lin"
+    },
+    {
+     "k": "m_buffer",
+     "label": "buffer \u00d7",
+     "min": 0.2,
+     "max": 3,
+     "step": 0.01,
+     "kind": "lin"
+    },
+    {
+     "k": "m_recycle",
+     "label": "recycle \u00d7",
+     "min": 0.2,
+     "max": 3,
+     "step": 0.01,
+     "kind": "lin"
+    }
+   ],
+   "inputs": [
+    "oasis"
+   ],
+   "note": "thresholds coupled: buffer \u2264 commit \u2212 0.05"
+  },
+  {
+   "id": "hfa",
+   "title": "Home advantage",
+   "kind": "param",
+   "x": 490,
+   "y": 300,
+   "params": [
+    {
+     "k": "hfa_nhl",
+     "label": "NHL",
+     "min": -1,
+     "max": 1,
+     "step": 0.005,
+     "kind": "lin"
+    },
+    {
+     "k": "hfa_nba",
+     "label": "NBA",
+     "min": -1,
+     "max": 1,
+     "step": 0.005,
+     "kind": "lin"
+    },
+    {
+     "k": "hfa_ncaam",
+     "label": "NCAAM",
+     "min": -1,
+     "max": 1,
+     "step": 0.005,
+     "kind": "lin"
+    }
+   ],
+   "inputs": []
+  },
+  {
+   "id": "bias",
+   "title": "Per-sport bias",
+   "kind": "param",
+   "x": 490,
+   "y": 500,
+   "params": [
+    {
+     "k": "bias_nhl",
+     "label": "NHL",
+     "min": -1,
+     "max": 1,
+     "step": 0.005,
+     "kind": "lin"
+    },
+    {
+     "k": "bias_nba",
+     "label": "NBA",
+     "min": -1,
+     "max": 1,
+     "step": 0.005,
+     "kind": "lin"
+    },
+    {
+     "k": "bias_ncaam",
+     "label": "NCAAM",
+     "min": -1,
+     "max": 1,
+     "step": 0.005,
+     "kind": "lin"
+    }
+   ],
+   "inputs": []
+  },
+  {
+   "id": "team",
+   "title": "Per-team offsets",
+   "kind": "param",
+   "x": 490,
+   "y": 165,
+   "params": [
+    {
+     "k": "k_team",
+     "label": "offset scale",
+     "min": 0,
+     "max": 3,
+     "step": 0.01,
+     "kind": "lin"
+    }
+   ],
+   "inputs": [
+    "src_espn"
+   ],
+   "note": "hundreds of fitted team knobs"
+  },
+  {
+   "id": "sum",
+   "title": "Logit sum z",
+   "kind": "combine",
+   "x": 730,
+   "y": 150,
+   "params": [],
+   "inputs": [
+    "strength",
+    "prior",
+    "jars",
+    "form",
+    "h2h",
+    "rest",
+    "b2b",
+    "hsplit",
+    "hfa",
+    "bias",
+    "team"
+   ]
+  },
+  {
+   "id": "temp",
+   "title": "Calibration temperature",
+   "kind": "param",
+   "x": 730,
+   "y": 420,
+   "params": [
+    {
+     "k": "logT_nhl",
+     "label": "NHL T",
+     "min": -1.5,
+     "max": 1.5,
+     "step": 0.01,
+     "kind": "exp"
+    },
+    {
+     "k": "logT_nba",
+     "label": "NBA T",
+     "min": -1.5,
+     "max": 1.5,
+     "step": 0.01,
+     "kind": "exp"
+    },
+    {
+     "k": "logT_ncaam",
+     "label": "NCAAM T",
+     "min": -1.5,
+     "max": 1.5,
+     "step": 0.01,
+     "kind": "exp"
+    }
+   ],
+   "inputs": []
+  },
+  {
+   "id": "out",
+   "title": "Win probability",
+   "kind": "output",
+   "x": 970,
+   "y": 250,
+   "params": [],
+   "inputs": [
+    "sum",
+    "gate",
+    "temp"
+   ]
+  },
+  {
+   "id": "proj",
+   "title": "Projection (season end)",
+   "kind": "output",
+   "x": 970,
+   "y": 470,
+   "params": [
+    {
+     "k": "proj_win",
+     "label": "recency window (games)",
+     "min": 3,
+     "max": 30,
+     "step": 1,
+     "kind": "lin"
+    }
+   ],
+   "inputs": [
+    "out"
+   ],
+   "note": "drives the projection charts"
+  }
+ ],
+ "edges": [
+  {
+   "src": "src_launch",
+   "dst": "src_jars"
+  },
+  {
+   "src": "src_espn",
+   "dst": "src_hind"
+  },
+  {
+   "src": "src_espn",
+   "dst": "hl"
+  },
+  {
+   "src": "hl",
+   "dst": "strength"
+  },
+  {
+   "src": "src_hind",
+   "dst": "strength"
+  },
+  {
+   "src": "src_launch",
+   "dst": "prior"
+  },
+  {
+   "src": "src_jars",
+   "dst": "jars"
+  },
+  {
+   "src": "src_espn",
+   "dst": "form"
+  },
+  {
+   "src": "src_espn",
+   "dst": "h2h"
+  },
+  {
+   "src": "src_espn",
+   "dst": "rest"
+  },
+  {
+   "src": "src_espn",
+   "dst": "b2b"
+  },
+  {
+   "src": "src_espn",
+   "dst": "hsplit"
+  },
+  {
+   "src": "src_espn",
+   "dst": "oasis"
+  },
+  {
+   "src": "oasis",
+   "dst": "gate"
+  },
+  {
+   "src": "src_espn",
+   "dst": "team"
+  },
+  {
+   "src": "strength",
+   "dst": "sum"
+  },
+  {
+   "src": "prior",
+   "dst": "sum"
+  },
+  {
+   "src": "jars",
+   "dst": "sum"
+  },
+  {
+   "src": "form",
+   "dst": "sum"
+  },
+  {
+   "src": "h2h",
+   "dst": "sum"
+  },
+  {
+   "src": "rest",
+   "dst": "sum"
+  },
+  {
+   "src": "b2b",
+   "dst": "sum"
+  },
+  {
+   "src": "hsplit",
+   "dst": "sum"
+  },
+  {
+   "src": "hfa",
+   "dst": "sum"
+  },
+  {
+   "src": "bias",
+   "dst": "sum"
+  },
+  {
+   "src": "team",
+   "dst": "sum"
+  },
+  {
+   "src": "sum",
+   "dst": "out"
+  },
+  {
+   "src": "gate",
+   "dst": "out"
+  },
+  {
+   "src": "temp",
+   "dst": "out"
+  },
+  {
+   "src": "out",
+   "dst": "proj"
+  }
+ ],
+ "formula": "p = sigmoid( sal(S)*gate(S)/T_sport * [ w_L*logit(p_launcher) + w_str*((1-\u03b1)*strength_walkforward(hl) + \u03b1*strength_hindsight) + \u03a3 w_f*feature_f + w_jar*jar + hfa_sport*(1-neutral) + bias_sport + k_team*(off_home-off_away) ] ),  S = Oasis weights \u00b7 (N,T,C,R)"
+}
