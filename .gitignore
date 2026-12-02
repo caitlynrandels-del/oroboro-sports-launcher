@@ -1,0 +1,15 @@
+# Raw public downloads (~95 MB). Re-fetch with the scripts in fetch/.
+public_data/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Local logs and OS junk
+*.log
+.DS_Store
+.idea/
+.vscode/

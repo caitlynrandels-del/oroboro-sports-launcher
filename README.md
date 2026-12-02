@@ -1,2 +1,83 @@
-# oroboro-sports-launcher
-Oroboro Sports Launcher: speculative multi-sport simulations and an unofficial NHL 27-style experience, built on the Oroboro framework. Speculative modeling only.
+# Oroboro Sports Launcher
+
+**Speculative modeling only.**
+
+An unofficial fan concept for exploring sports games through the [Oroboro](https://github.com/caitlynrandels-del/Oroboro-Unified-System) framework. It is **not affiliated with, endorsed by, or associated with EA Sports, the NHL, the NBA, the NFL, MLB, FIFA, or any related league, team, or game publisher.** There are no official logos or licensed assets.
+
+Live GitHub Pages site (once deployed): <https://caitlynrandels-del.github.io/oroboro-sports-launcher/>
+
+Companion widget: [Oroboro Sports Launcher Widget](https://cursor.com/canvas/store-769d6fe5-af03-4d1f-9e5b-cad2b9a24cc0/3622dce8-9691-4b6d-ba2e-909e7f7b53a2)
+
+## What this is
+
+The launcher runs scoring timelines through Caitlyn Randels' Oroboro engine (`ChunkGrid.locate`, `diffuse_step`, the Oasis salience gate, and the Relay damper) and presents an interactive, NHL 27–style page: a 3D rink replay, camera angles, a What-If Lab, Free Skate, Multi-Game mode for hockey, basketball, football, baseball, and soccer, and a Franchise Mode with team history.
+
+Checked-in results cover **389 games across five sports** (121 Colorado Avalanche, 19 Denver Nuggets, 30 Denver Broncos, 162 Colorado Rockies, and 57 World Cup matches), plus league-history tables. All figures and gates are speculative model output, not official statistics products.
+
+## Credits (framework and code)
+
+This project is glue around Caitlyn Randels' public Oroboro repositories. Nothing in those repositories was modified for this publication.
+
+- [Oroboro-Unified-System](https://github.com/caitlynrandels-del/Oroboro-Unified-System) — framework overview and publications
+- [oroboro-os](https://github.com/caitlynrandels-del/oroboro-os) — Oroboro OS notes
+- [oroboro-relay](https://github.com/caitlynrandels-del/oroboro-relay) — Relay damper / coherence (`oroboro-core.js`)
+- [oroboro-skeletal](https://github.com/caitlynrandels-del/oroboro-skeletal) — `skeletal.py` (`ChunkGrid`, Nexus, Transcriber, Levy) and `diffusion.py`
+- [oroboro-redstone-unified](https://github.com/caitlynrandels-del/oroboro-redstone-unified) — Oasis scoring / mapping
+- [oroboro-launcher](https://github.com/caitlynrandels-del/oroboro-launcher) — `oro serve` used to host the local page
+- [Oroboro](https://github.com/caitlynrandels-del/Oroboro) — related Oroboro work
+
+To re-run the Python simulations you need a local clone of `oroboro-skeletal` (see below). The published `index.html` is self-contained and does not call those repos at runtime.
+
+## Repository layout
+
+| Path | Contents |
+| --- | --- |
+| `index.html` | GitHub Pages root: self-contained interactive experience |
+| `src/` | Page source (`body.html`, CSS, JS, including the JS port of the engine) |
+| `sim/` | Engine, sport adapters, history/report, chart builder |
+| `fetch/` | Scripts that re-download public data into `public_data/` (not committed) |
+| `out/` | Simulation results (JSON, CSV) and charts |
+| `preview/` | Screenshots of the interface |
+| `data/` | Repo-derived NHL extract and audit used for the first run |
+| `sources/` | Recorded source URLs and row counts for public-data fetches |
+| `build.py` / `run.sh` | Rebuild the page and serve it locally |
+| `LICENSE` | MIT License, Copyright (c) 2026 Caitlyn Randels |
+
+`public_data/` (about 95 MB of raw downloads) is **not** included. See `.gitignore` and the fetch instructions below.
+
+## Re-fetching public data
+
+The raw dumps are omitted so the repository stays small and so each data provider's terms stay with the source. Recorded endpoints live in `sources/SOURCES_nhl.json` and `sources/SOURCES_other.json`.
+
+```bash
+python3 fetch/fetch_nhl.py      # writes public_data/nhl/
+python3 fetch/fetch_others.py   # writes public_data/{nba,nfl,mlb,soccer}/
+./run.sh                        # re-run adapters, report, and page build
+```
+
+You are responsible for complying with each provider's terms of use, rate limits, and licenses. This repository does not grant any rights to those datasets. Sources include:
+
+- **NHL** web/stats APIs — `https://api.nhle.com/` and `https://api-web.nhle.com/` (team seasons, skater/goalie career summaries, Colorado schedules, play-by-play). Subject to NHL terms.
+- **NBA** — ESPN site API team schedule and game summary (`site.api.espn.com`). Subject to ESPN terms. Historical Elo table from [FiveThirtyEight `nba-elo`](https://github.com/fivethirtyeight/data) (`nbaallelo.csv`).
+- **NFL** — [nflverse](https://github.com/nflverse) play-by-play releases and [`nfldata` games](https://github.com/nflverse/nfldata). Follow nflverse / source licenses.
+- **MLB** — Official [MLB Stats API](https://statsapi.mlb.com/) standings and Colorado Rockies schedules. Subject to MLB terms.
+- **Soccer** — [football-data.co.uk](https://www.football-data.co.uk/) Premier League results CSVs, and [openfootball/worldcup.json](https://github.com/openfootball/worldcup.json) for the 2022 World Cup.
+
+## Running locally
+
+```bash
+git clone https://github.com/caitlynrandels-del/oroboro-sports-launcher.git
+git clone https://github.com/caitlynrandels-del/oroboro-skeletal.git
+cd oroboro-sports-launcher
+./run.sh
+```
+
+`run.sh` looks for `oroboro-skeletal` as a sibling directory, or in `vendor/oroboro-skeletal`, or uses `$ORO_REPOS` (the parent of `oroboro-skeletal`). If [oroboro-launcher](https://github.com/caitlynrandels-del/oroboro-launcher) is also present under `$ORO_REPOS`, the page is served with `oro serve`; otherwise it falls back to `python3 -m http.server` (default port 8765).
+
+Python dependencies used by the sim scripts: `python3`, `numpy`, and `matplotlib` (for charts).
+
+The checked-in `index.html` can also be opened directly in a browser; it does not require the Python pipeline.
+
+## License
+
+This repository is released under the [MIT License](LICENSE), Copyright (c) 2026 Caitlyn Randels. The named Oroboro framework repositories (`Oroboro-Unified-System`, `oroboro-os`, `oroboro-relay`) did not declare an OSI license at the time this repo was published, so MIT is used here. Public sports data remains under its original providers' terms.
