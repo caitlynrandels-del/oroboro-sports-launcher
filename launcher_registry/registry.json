@@ -1,0 +1,3332 @@
+{
+ "generated": "2026-12-02T19:37+00:00",
+ "owner": "caitlynrandels-del",
+ "note": "Speculative modeling only. Built by Grok Bot executor from local clones (git pull 2 Dec 2026) + GitHub API.",
+ "counts": {
+  "repos": 42,
+  "public": 42,
+  "private": 0,
+  "systems": 34,
+  "live-verbatim": 5,
+  "live-port": 4,
+  "live-pyodide": 4,
+  "logic-chain": 21,
+  "apps": 23,
+  "data_files": 2651,
+  "data_link_only": 240
+ },
+ "repos": [
+  {
+   "name": "AegisMesh",
+   "url": "https://github.com/caitlynrandels-del/AegisMesh",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-02T05:41:54Z",
+   "last_push": "2026-08-02T05:57:12Z",
+   "license": "MIT",
+   "language": "JavaScript",
+   "size_bytes": 19391,
+   "n_files": 7,
+   "code_bytes_by_lang": {
+    "js": 8577,
+    "css": 2974,
+    "html": 2639
+   },
+   "entry_points": [
+    "sky-logistics-app/index.html",
+    "sky-logistics-app/package.json"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 4
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 4,
+   "data_bytes": 5201,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": [
+    "sky-logistics-app/index.html"
+   ]
+  },
+  {
+   "name": "BROADWAY-PROJECTION-MASTER",
+   "url": "https://github.com/caitlynrandels-del/BROADWAY-PROJECTION-MASTER",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-05T19:34:48Z",
+   "last_push": "2026-08-05T19:38:21Z",
+   "license": "MIT",
+   "language": null,
+   "size_bytes": 168704,
+   "n_files": 3,
+   "code_bytes_by_lang": {
+    "html": 165221
+   },
+   "entry_points": [
+    "Broadway Projection Master"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 4
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [
+    {
+     "what": "bundled React",
+     "files": [
+      "Broadway Projection Master"
+     ]
+    },
+    {
+     "what": "Tailwind CSS",
+     "files": [
+      "Broadway Projection Master"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 3483,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": [
+    "Broadway Projection Master"
+   ]
+  },
+  {
+   "name": "caitlynrandels-del",
+   "url": "https://github.com/caitlynrandels-del/caitlynrandels-del",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-25T05:23:00Z",
+   "last_push": "2026-11-25T05:23:15Z",
+   "license": "none",
+   "language": null,
+   "size_bytes": 1516,
+   "n_files": 1,
+   "code_bytes_by_lang": {},
+   "entry_points": [],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 2
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 1,
+   "assistant_marker_examples": [
+    "README.md"
+   ],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 1,
+   "data_bytes": 1516,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": []
+  },
+  {
+   "name": "colorado-water-rights-assistant",
+   "url": "https://github.com/caitlynrandels-del/colorado-water-rights-assistant",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-17T22:46:22Z",
+   "last_push": "2026-11-17T22:47:31Z",
+   "license": "none",
+   "language": "HTML",
+   "size_bytes": 20765,
+   "n_files": 3,
+   "code_bytes_by_lang": {
+    "html": 17021,
+    "py": 1032
+   },
+   "entry_points": [
+    "index.html",
+    "server.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 3
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 1,
+   "data_bytes": 2712,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [
+    "water-rights"
+   ],
+   "apps": []
+  },
+  {
+   "name": "dnd_ar_widget",
+   "url": "https://github.com/caitlynrandels-del/dnd_ar_widget",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-25T01:54:33Z",
+   "last_push": "2026-08-25T02:47:54Z",
+   "license": "MIT",
+   "language": "HTML",
+   "size_bytes": 6781,
+   "n_files": 3,
+   "code_bytes_by_lang": {
+    "html": 5676
+   },
+   "entry_points": [
+    "Hedwig.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 5
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 1105,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": [
+    "Hedwig.html"
+   ]
+  },
+  {
+   "name": "DnD_Widget_ChatGPT",
+   "url": "https://github.com/caitlynrandels-del/DnD_Widget_ChatGPT",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-26T16:29:20Z",
+   "last_push": "2026-08-26T16:33:47Z",
+   "license": "MIT",
+   "language": "HTML",
+   "size_bytes": 14346,
+   "n_files": 2,
+   "code_bytes_by_lang": {
+    "html": 13271
+   },
+   "entry_points": [
+    "indelx.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 4
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 1,
+   "data_bytes": 1075,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": [
+    "indelx.html"
+   ]
+  },
+  {
+   "name": "epilepsy-sim",
+   "url": "https://github.com/caitlynrandels-del/epilepsy-sim",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-27T06:40:43Z",
+   "last_push": "2026-11-27T23:02:39Z",
+   "license": "none",
+   "language": "Python",
+   "size_bytes": 11405168,
+   "n_files": 112,
+   "code_bytes_by_lang": {
+    "py": 234468,
+    "html": 126456,
+    "sh": 246
+   },
+   "entry_points": [
+    "code/calibrate.py",
+    "code/contrasts.py",
+    "code/nohist.py",
+    "code/preflight.py",
+    "code/run_all.py",
+    "code/update_sequence.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 33
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 13,
+   "assistant_marker_examples": [
+    "CELL_SHADING.md",
+    "ITERATION_LOG.md",
+    "PARAMETERS.md",
+    "README.md",
+    "README_PLAIN.md",
+    "RESULTS_SUMMARY.md"
+   ],
+   "third_party": [
+    {
+     "what": "GSAP",
+     "files": [
+      "sources/who_epilepsy_factsheet.html"
+     ]
+    },
+    {
+     "what": "CDN script",
+     "files": [
+      "sources/who_epilepsy_factsheet.html"
+     ]
+    },
+    {
+     "what": "Google Fonts (CDN)",
+     "files": [
+      "sources/who_epilepsy_factsheet.html"
+     ]
+    },
+    {
+     "what": "copied public reference material (web pages, Wikipedia/OCW/PubMed text, dataset pages) under sources/",
+     "files": [
+      "sources/"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 86,
+   "data_bytes": 11043899,
+   "data_link_only": 2,
+   "sensitivity": [
+    "MEDIUM: 2 file(s) of de-identified public patient-level EEG metadata (CHB-MIT subjects are children). Link only.",
+    "NOTE: medical topic; synthetic agents or public aggregate data, no personal records found by the scan."
+   ],
+   "systems": [
+    "epilepsy-sim"
+   ],
+   "apps": []
+  },
+  {
+   "name": "Full-Interactive-React-App-Firefly-Edition-",
+   "url": "https://github.com/caitlynrandels-del/Full-Interactive-React-App-Firefly-Edition-",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-05T18:52:32Z",
+   "last_push": "2026-08-05T19:09:30Z",
+   "license": "MIT",
+   "language": null,
+   "size_bytes": 348925,
+   "n_files": 4,
+   "code_bytes_by_lang": {
+    "html": 347518
+   },
+   "entry_points": [
+    "Firefly ORB React Mini",
+    "UpdateReactAPP"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 3
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [
+    {
+     "what": "bundled React",
+     "files": [
+      "Firefly ORB React Mini",
+      "UpdateReactAPP"
+     ]
+    },
+    {
+     "what": "Tailwind CSS",
+     "files": [
+      "Firefly ORB React Mini",
+      "UpdateReactAPP"
+     ]
+    },
+    {
+     "what": "Google Fonts (CDN)",
+     "files": [
+      "Firefly ORB React Mini"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 1407,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": [
+    "Firefly ORB React Mini"
+   ]
+  },
+  {
+   "name": "Meta-Thesis",
+   "url": "https://github.com/caitlynrandels-del/Meta-Thesis",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-06T20:40:16Z",
+   "last_push": "2026-08-06T20:58:56Z",
+   "license": "MIT",
+   "language": null,
+   "size_bytes": 1218,
+   "n_files": 3,
+   "code_bytes_by_lang": {},
+   "entry_points": [],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 3
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 3,
+   "data_bytes": 1218,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": []
+  },
+  {
+   "name": "metastatic-cascade-analysis",
+   "url": "https://github.com/caitlynrandels-del/metastatic-cascade-analysis",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-25T00:51:57Z",
+   "last_push": "2026-11-29T00:58:19Z",
+   "license": "none",
+   "language": "Python",
+   "size_bytes": 39736785,
+   "n_files": 116,
+   "code_bytes_by_lang": {
+    "py": 501108,
+    "html": 15584,
+    "sh": 245
+   },
+   "entry_points": [
+    "metastatic_cascade_model.py",
+    "papers/v4/analysis_v4.py",
+    "papers/v5/analysis_v5.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 42
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 9,
+   "assistant_marker_examples": [
+    "Operational_Update_Sequence.md",
+    "README.md",
+    "metastatic_cascade_model.py",
+    "papers/README.md",
+    "papers/v3/build_v3.py",
+    "papers/v4/build_v4.py"
+   ],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 92,
+   "data_bytes": 39219848,
+   "data_link_only": 0,
+   "sensitivity": [
+    "NOTE: medical topic; synthetic agents or public aggregate data, no personal records found by the scan."
+   ],
+   "systems": [
+    "cascade-model"
+   ],
+   "apps": []
+  },
+  {
+   "name": "O.W.L.S",
+   "url": "https://github.com/caitlynrandels-del/O.W.L.S",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-24T04:50:42Z",
+   "last_push": "2026-08-24T04:53:05Z",
+   "license": "none",
+   "language": "HTML",
+   "size_bytes": 6599,
+   "n_files": 2,
+   "code_bytes_by_lang": {
+    "html": 6586
+   },
+   "entry_points": [
+    ".html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 3
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 1,
+   "data_bytes": 13,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": [
+    ".html"
+   ]
+  },
+  {
+   "name": "OpenSourceDATASim",
+   "url": "https://github.com/caitlynrandels-del/OpenSourceDATASim",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-05T21:03:47Z",
+   "last_push": "2026-08-05T21:06:56Z",
+   "license": "MIT",
+   "language": null,
+   "size_bytes": 710923,
+   "n_files": 3,
+   "code_bytes_by_lang": {
+    "html": 702541
+   },
+   "entry_points": [
+    "DataSim"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 3
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [
+    {
+     "what": "bundled React",
+     "files": [
+      "DataSim"
+     ]
+    },
+    {
+     "what": "Tailwind CSS",
+     "files": [
+      "DataSim"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 8382,
+   "data_link_only": 0,
+   "sensitivity": [
+    "NOTE: medical topic; synthetic agents or public aggregate data, no personal records found by the scan."
+   ],
+   "systems": [],
+   "apps": [
+    "DataSim"
+   ]
+  },
+  {
+   "name": "ORB",
+   "url": "https://github.com/caitlynrandels-del/ORB",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-07-31T21:52:05Z",
+   "last_push": "2026-07-31T22:44:13Z",
+   "license": "none",
+   "language": "HTML",
+   "size_bytes": 1789813,
+   "n_files": 75,
+   "code_bytes_by_lang": {
+    "html": 237027,
+    "py": 54602,
+    "js": 11542,
+    "css": 1537,
+    "ps1": 1500,
+    "bat": 540
+   },
+   "entry_points": [
+    "ORB/Index.html",
+    "ORB/oroboro/CoreLoopEngine.py",
+    "api_server.py",
+    "archive/legacy/Oroboro/index.html",
+    "archive/snapshots/2026-07-31-phase1-lite/ORB/main.py",
+    "archive/snapshots/2026-07-31-phase1-lite/ORB/verify_import.py",
+    "archive/snapshots/2026-07-31-phase1-lite/Oroboro/UpgradeModule.py",
+    "docs/experiments/Index.html",
+    "main.py",
+    "verify_import.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "Caitl",
+     "type": "Anonymous",
+     "commits": 10
+    }
+   ],
+   "authorship": "all commits by local identity \"Caitl\" (her machine, not linked to the GitHub account)",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [
+    {
+     "what": "Google Fonts (CDN)",
+     "files": [
+      "ORB/AIO.html",
+      "ORB/App.html",
+      "ORB/CreativeStudio.html",
+      "ORB/Index.html",
+      "ORB/SproutLab.html"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 17,
+   "data_bytes": 1482790,
+   "data_link_only": 1,
+   "sensitivity": [
+    "LOW: 1 file(s) contain email/phone/address patterns (mostly public paper or dataset-page contact lines). Link only."
+   ],
+   "systems": [
+    "orb-mind",
+    "orb-core"
+   ],
+   "apps": [
+    "ORB/Index.html",
+    "ORB/SproutLab.html",
+    "ORB/CreativeStudio.html"
+   ]
+  },
+  {
+   "name": "Oroboro",
+   "url": "https://github.com/caitlynrandels-del/Oroboro",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-07-26T16:08:56Z",
+   "last_push": "2026-11-30T23:19:09Z",
+   "license": "MIT",
+   "language": "Python",
+   "size_bytes": 80996581,
+   "n_files": 350,
+   "code_bytes_by_lang": {
+    "py": 726068,
+    "html": 606266,
+    "css": 3794,
+    "js": 1410
+   },
+   "entry_points": [
+    "consciousness-mapping/metastasis_data_informed_sim.py",
+    "consciousness-mapping/metastasis_extended_sim.py",
+    "consciousness-mapping/nacl_polarity_mesh.py",
+    "index.html.txt",
+    "research/cross-domain/scripts/run_conjunctive_check.py",
+    "research/magnetic-launch/scripts/run_dreamcatcher_weave.py",
+    "research/magnetic-launch/scripts/run_fur_fabric_adaptive.py",
+    "research/magnetic-launch/scripts/run_geography_addendum.py",
+    "research/magnetic-launch/scripts/run_goal_seek_recycle.py",
+    "research/magnetic-launch/scripts/run_guidance_kite_line_straw.py",
+    "research/magnetic-launch/scripts/run_light_sail_push.py",
+    "research/magnetic-launch/scripts/run_magnetic_launch_case_study.py",
+    "research/magnetic-launch/scripts/run_ondulatory_addendum.py",
+    "research/magnetic-launch/scripts/run_plumbing_dynamics.py",
+    "research/magnetic-launch/scripts/run_redstone_repeater_comparator.py",
+    "research/magnetic-launch/scripts/run_tilt_torque.py",
+    "research/metastasis-native/run_integrated.py",
+    "research/metastasis-native/run_light_transport.py",
+    "research/metastasis-native/run_priority.py",
+    "⬇️-Download-Oroboro_For_My_Daughters.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 141
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 65,
+   "assistant_marker_examples": [
+    "README.md",
+    "SYSTEMS.md",
+    "consciousness-mapping/Matthew_Full_Derivation.md",
+    "consciousness-mapping/Oroboro_Metastasis_Architecture_Testbed.md",
+    "consciousness-mapping/Oroboro_Metastasis_Relational_Simulation_Paper.md",
+    "consciousness-mapping/README.md"
+   ],
+   "third_party": [
+    {
+     "what": "bundled React",
+     "files": [
+      "⬇️-Download-Oroboro_For_My_Daughters.html"
+     ]
+    },
+    {
+     "what": "Tailwind CSS",
+     "files": [
+      "⬇️-Download-Oroboro_For_My_Daughters.html"
+     ]
+    },
+    {
+     "what": "Google Fonts (CDN)",
+     "files": [
+      "⬇️-Download-Oroboro_For_My_Daughters.html"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 278,
+   "data_bytes": 79544688,
+   "data_link_only": 2,
+   "sensitivity": [
+    "MEDIUM: 1 file(s) mention the public criminal cases. Link only.",
+    "LOW: 1 file(s) contain email/phone/address patterns (mostly public paper or dataset-page contact lines). Link only."
+   ],
+   "systems": [
+    "oroboro-research"
+   ],
+   "apps": [
+    "⬇️-Download-Oroboro_For_My_Daughters.html"
+   ]
+  },
+  {
+   "name": "oroboro-case-analysis",
+   "url": "https://github.com/caitlynrandels-del/oroboro-case-analysis",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-28T18:59:29Z",
+   "last_push": "2026-12-01T03:49:23Z",
+   "license": "none",
+   "language": "Python",
+   "size_bytes": 982905565,
+   "n_files": 434,
+   "code_bytes_by_lang": {
+    "py": 690169,
+    "css": 5738,
+    "js": 4287,
+    "sh": 1858,
+    "mjs": 791,
+    "c": 247
+   },
+   "entry_points": [
+    "ecosystem/analyze.py",
+    "ecosystem/figs.py",
+    "ecosystem/runner.py",
+    "peterson/pass_v1_v3/mesh3d.py",
+    "peterson/pass_v1_v3/peterson_pass.py",
+    "peterson/pass_v1_v3/topo_dem.py",
+    "peterson/pass_v1_v3/topo_pass.py",
+    "peterson/sandbox_v4/relations.py",
+    "peterson/sandbox_v4/sandbox.py",
+    "setup_workspace.sh",
+    "tools/unpack_weather.py",
+    "weather/code/analyze_weather.py",
+    "weather/code/analyze_wx_data.py",
+    "weather/code/analyze_wx_tank.py",
+    "weather/code/build_cases.py",
+    "weather/code/build_data.py",
+    "weather/code/build_wx_cases.py",
+    "weather/code/build_wx_data.py",
+    "weather/code/fetch_events.py",
+    "weather/code/fetch_hrrr.py",
+    "weather/code/hrrr_extract.py",
+    "weather/code/run_ensemble.py",
+    "weather/code/run_wx_ensemble.py",
+    "weather/code/wx_manifest.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 276
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 27,
+   "assistant_marker_examples": [
+    "ecosystem/midi_eval.py",
+    "peterson/SOURCES.md",
+    "peterson/pass_v1_v3/make_hub_map.py",
+    "peterson/pass_v1_v3/mesh3d.py",
+    "peterson/pass_v1_v3/nodes_p.py",
+    "peterson/pass_v1_v3/peterson_pass.py"
+   ],
+   "third_party": [
+    {
+     "what": "Wikipedia text",
+     "files": [
+      "README.md",
+      "ramsey/ECOSYSTEM_RESULT.md",
+      "ramsey/README.md",
+      "ramsey/SEQUENTIAL_APPENDIX.md",
+      "ramsey/SOURCES.md",
+      "ramsey/data/wiki.txt",
+      "ramsey/oro/nodes.py"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 123,
+   "data_bytes": 980457307,
+   "data_link_only": 119,
+   "sensitivity": [
+    "HIGH: real public criminal cases (homicides; one victim was a child). Link/lookup only; no content embedded; logic chain is structure-only."
+   ],
+   "systems": [
+    "case-analysis"
+   ],
+   "apps": []
+  },
+  {
+   "name": "oroboro-dejavu-hivemind-epilepsy",
+   "url": "https://github.com/caitlynrandels-del/oroboro-dejavu-hivemind-epilepsy",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-28T22:22:51Z",
+   "last_push": "2026-11-29T02:11:58Z",
+   "license": "none",
+   "language": "HTML",
+   "size_bytes": 8645231,
+   "n_files": 1292,
+   "code_bytes_by_lang": {
+    "js": 564825,
+    "html": 435102,
+    "py": 106470,
+    "sh": 1419
+   },
+   "entry_points": [
+    "launcher/Makefile",
+    "launcher/jobs/dejavu/main.py",
+    "launcher/lib/gen_xcode.py",
+    "launcher/oro",
+    "launcher/previous/Makefile",
+    "launcher/previous/oro",
+    "model/params.py",
+    "model/substances.py",
+    "sim/analyze_sweep.py",
+    "sim/figures.py",
+    "sim/full_sweep.py",
+    "sim/ground_chbmit.py",
+    "sim/run_v1.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 8
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 4,
+   "assistant_marker_examples": [
+    "README.md",
+    "README_PLAIN.md",
+    "launcher/ORO_README.md",
+    "launcher/jobs/dejavu/main.py"
+   ],
+   "third_party": [
+    {
+     "what": "Wikipedia text",
+     "files": [
+      "ATTRIBUTION.md",
+      "README.md",
+      "README_PLAIN.md",
+      "model/substances.py",
+      "sources/SOURCES.md",
+      "sources/wikipedia/5-HT1A_receptor.txt",
+      "sources/wikipedia/5-HT2A_receptor.txt",
+      "sources/wikipedia/AMPA_receptor.txt",
+      "sources/wikipedia/Acetylcholine.txt",
+      "sources/wikipedia/Anticonvulsant.txt",
+      "sources/wikipedia/Aura_symptom.txt",
+      "sources/wikipedia/Barotrauma.txt"
+     ]
+    },
+    {
+     "what": "CDN script",
+     "files": [
+      "sources/datasets/nemar_home.html"
+     ]
+    },
+    {
+     "what": "copied public reference material (web pages, Wikipedia/OCW/PubMed text, dataset pages) under sources/",
+     "files": [
+      "sources/"
+     ]
+    },
+    {
+     "what": "ATTRIBUTION.md lists third-party licences (PhysioNet ODC-By / CC BY 4.0, Wikipedia CC BY-SA 4.0, MIT OCW)",
+     "files": [
+      "ATTRIBUTION.md"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 1244,
+   "data_bytes": 7536942,
+   "data_link_only": 45,
+   "sensitivity": [
+    "MEDIUM: 7 file(s) mention the public criminal cases. Link only.",
+    "MEDIUM: 35 file(s) of de-identified public patient-level EEG metadata (CHB-MIT subjects are children). Link only.",
+    "LOW: 3 file(s) contain email/phone/address patterns (mostly public paper or dataset-page contact lines). Link only.",
+    "NOTE: medical topic; synthetic agents or public aggregate data, no personal records found by the scan."
+   ],
+   "systems": [
+    "dejavu"
+   ],
+   "apps": []
+  },
+  {
+   "name": "oroboro-launcher",
+   "url": "https://github.com/caitlynrandels-del/oroboro-launcher",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-17T23:49:38Z",
+   "last_push": "2026-12-01T03:21:12Z",
+   "license": "none",
+   "language": "Python",
+   "size_bytes": 192679,
+   "n_files": 42,
+   "code_bytes_by_lang": {
+    "py": 40013,
+    "swift": 33216,
+    "js": 33111
+   },
+   "entry_points": [
+    "Makefile",
+    "oro",
+    "oro-v1/oro",
+    "oro-v2/Makefile",
+    "oro-v2/lib/gen_xcode.py",
+    "oro-v2/oro"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 7
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 3,
+   "assistant_marker_examples": [
+    "apps/VisionRxGuesstimate/OPEN-ON-MAC.md",
+    "oro-v2/README.md",
+    "oro-v2/apps/VisionRxGuesstimate/OPEN-ON-MAC.md"
+   ],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 19,
+   "data_bytes": 56519,
+   "data_link_only": 4,
+   "sensitivity": [
+    "MEDIUM: 4 personal chat transcript / family file(s). Link only."
+   ],
+   "systems": [
+    "oro-cli"
+   ],
+   "apps": []
+  },
+  {
+   "name": "oroboro-metastasis-ecosystem",
+   "url": "https://github.com/caitlynrandels-del/oroboro-metastasis-ecosystem",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-28T23:00:20Z",
+   "last_push": "2026-11-29T17:30:01Z",
+   "license": "none",
+   "language": "Python",
+   "size_bytes": 16011866,
+   "n_files": 232,
+   "code_bytes_by_lang": {
+    "py": 453558,
+    "html": 83400,
+    "js": 74719
+   },
+   "entry_points": [
+    "bio/code/run_eco.py",
+    "bio/code/tune_bio.py",
+    "bio/code/update_sequence_eco.py",
+    "bio/launcher/Makefile",
+    "bio/launcher/jobs/eco-bio/main.py",
+    "bio/launcher/lib/gen_xcode.py",
+    "bio/launcher/oro",
+    "bio/viewer/index.html",
+    "launcher-only-rerun/job/lorun.py",
+    "launcher-only-rerun/respond/inquire.py",
+    "launcher-only-rerun/respond/inquire_v2.py",
+    "schematic/code/run_eco.py",
+    "schematic/code/update_sequence_eco.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 29
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 30,
+   "assistant_marker_examples": [
+    "README.md",
+    "bio/CELL_SHADING.md",
+    "bio/README_PLAIN.md",
+    "bio/code/analyze_eco.py",
+    "bio/code/charts_bio.py",
+    "bio/code/compare_bio.py"
+   ],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 177,
+   "data_bytes": 15400189,
+   "data_link_only": 0,
+   "sensitivity": [
+    "NOTE: medical topic; synthetic agents or public aggregate data, no personal records found by the scan."
+   ],
+   "systems": [
+    "metastasis-eco"
+   ],
+   "apps": []
+  },
+  {
+   "name": "oroboro-metastasis-wall",
+   "url": "https://github.com/caitlynrandels-del/oroboro-metastasis-wall",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-29T00:54:49Z",
+   "last_push": "2026-11-29T00:55:30Z",
+   "license": "none",
+   "language": "Python",
+   "size_bytes": 2633728,
+   "n_files": 143,
+   "code_bytes_by_lang": {
+    "py": 358425,
+    "js": 93337,
+    "html": 79772
+   },
+   "entry_points": [
+    "code/fixsyntax.py",
+    "code/run_eco.py",
+    "code/run_ledger.py",
+    "code/run_wall.py",
+    "code/tune_bio.py",
+    "code/update_sequence_eco.py",
+    "launcher/Makefile",
+    "launcher/jobs/eco-bio/main.py",
+    "launcher/jobs/wall/main.py",
+    "launcher/lib/gen_xcode.py",
+    "launcher/oro",
+    "viewer/index.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 5
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 22,
+   "assistant_marker_examples": [
+    "code/analyze_eco.py",
+    "code/analyze_ledger.py",
+    "code/analyze_wall.py",
+    "code/charts_bio.py",
+    "code/charts_wall.py",
+    "code/compare_bio.py"
+   ],
+   "third_party": [
+    {
+     "what": "copied public reference material (web pages, Wikipedia/OCW/PubMed text, dataset pages) under sources/",
+     "files": [
+      "sources/"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 90,
+   "data_bytes": 2088946,
+   "data_link_only": 2,
+   "sensitivity": [
+    "MEDIUM: 2 personal chat transcript / family file(s). Link only.",
+    "NOTE: medical topic; synthetic agents or public aggregate data, no personal records found by the scan."
+   ],
+   "systems": [
+    "metastasis-wall"
+   ],
+   "apps": []
+  },
+  {
+   "name": "oroboro-multidb-sim-v3",
+   "url": "https://github.com/caitlynrandels-del/oroboro-multidb-sim-v3",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-28T18:09:39Z",
+   "last_push": "2026-11-28T18:13:17Z",
+   "license": "none",
+   "language": "Python",
+   "size_bytes": 6471726,
+   "n_files": 263,
+   "code_bytes_by_lang": {
+    "py": 637756,
+    "js": 27045,
+    "sh": 2319
+   },
+   "entry_points": [
+    "archive/oroboro-datagrounded-sim/audit.py",
+    "archive/oroboro-datagrounded-sim/calibrate.py",
+    "archive/oroboro-datagrounded-sim/prior_attempt_archive/audit.py",
+    "archive/oroboro-datagrounded-sim/prior_attempt_archive/build_params.py",
+    "archive/oroboro-datagrounded-sim/prior_attempt_archive/calibrate.py",
+    "archive/oroboro-datagrounded-sim/prior_attempt_archive/run_all.py",
+    "archive/oroboro-datagrounded-sim/run_all.py",
+    "archive/oroboro-metastasis-sim/oroboro_testbed.py",
+    "archive/oroboro-metastasis-sim/robustness.py",
+    "archive/oroboro-metastasis-sim/variant_search.py",
+    "archive/oroboro-multidb-sim-v2/code/calibrate_multidb.py",
+    "archive/oroboro-multidb-sim-v2/code/run_sweep.py",
+    "archive/oroboro-multidb-sim/code/calibrate_multidb.py",
+    "archive/oroboro-multidb-sim/code/run_sweep.py",
+    "archive/oroboro-prevention-sim/audit.py",
+    "archive/oroboro-prevention-sim/run_all.py",
+    "code/analyze_v3.py",
+    "code/bk_isolation.py",
+    "code/calibrate_multidb.py",
+    "code/calibrate_v3.py",
+    "code/charts_v3.py",
+    "code/fill_gradient.py",
+    "code/run_sweep.py",
+    "code/run_sweep_v3.py",
+    "code/update_sequence.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 10
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 32,
+   "assistant_marker_examples": [
+    "README.md",
+    "archive/README.md",
+    "archive/oroboro-datagrounded-sim/README_PLAIN.md",
+    "archive/oroboro-datagrounded-sim/oro_cascade.py",
+    "archive/oroboro-datagrounded-sim/params.json",
+    "archive/oroboro-datagrounded-sim/prior_attempt_archive/build_params.py"
+   ],
+   "third_party": [
+    {
+     "what": "copied public reference material (web pages, Wikipedia/OCW/PubMed text, dataset pages) under sources/",
+     "files": [
+      "sources/"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 171,
+   "data_bytes": 5804381,
+   "data_link_only": 6,
+   "sensitivity": [
+    "MEDIUM: 5 file(s) mention the public criminal cases. Link only.",
+    "LOW: 1 file(s) contain email/phone/address patterns (mostly public paper or dataset-page contact lines). Link only.",
+    "NOTE: medical topic; synthetic agents or public aggregate data, no personal records found by the scan."
+   ],
+   "systems": [
+    "multidb-v3"
+   ],
+   "apps": []
+  },
+  {
+   "name": "oroboro-multidb-sim-v4",
+   "url": "https://github.com/caitlynrandels-del/oroboro-multidb-sim-v4",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-28T18:09:38Z",
+   "last_push": "2026-11-28T18:11:46Z",
+   "license": "none",
+   "language": "Python",
+   "size_bytes": 6444191,
+   "n_files": 205,
+   "code_bytes_by_lang": {
+    "py": 263679,
+    "js": 27045,
+    "sh": 1659
+   },
+   "entry_points": [
+    "code/analyze_v4.py",
+    "code/bk_isolation.py",
+    "code/calibrate_v4.py",
+    "code/charts_v4.py",
+    "code/fill_gradient.py",
+    "code/run_sweep_v4.py",
+    "code/update_sequence.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 10
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 7,
+   "assistant_marker_examples": [
+    "README.md",
+    "code/_prelayers.py",
+    "code/oro_cascade.py",
+    "code/oro_cascade_v2_base.py",
+    "code/params.json",
+    "code/params_handset.json"
+   ],
+   "third_party": [
+    {
+     "what": "copied public reference material (web pages, Wikipedia/OCW/PubMed text, dataset pages) under sources/",
+     "files": [
+      "sources/"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 171,
+   "data_bytes": 6151583,
+   "data_link_only": 4,
+   "sensitivity": [
+    "MEDIUM: 3 file(s) mention the public criminal cases. Link only.",
+    "LOW: 1 file(s) contain email/phone/address patterns (mostly public paper or dataset-page contact lines). Link only.",
+    "NOTE: medical topic; synthetic agents or public aggregate data, no personal records found by the scan."
+   ],
+   "systems": [
+    "multidb-v4"
+   ],
+   "apps": []
+  },
+  {
+   "name": "oroboro-os",
+   "url": "https://github.com/caitlynrandels-del/oroboro-os",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-18T00:44:33Z",
+   "last_push": "2026-11-23T21:28:32Z",
+   "license": "none",
+   "language": "TypeScript",
+   "size_bytes": 14210,
+   "n_files": 6,
+   "code_bytes_by_lang": {
+    "js": 3839,
+    "html": 339
+   },
+   "entry_points": [
+    "oroboro-os.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 12
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 4,
+   "data_bytes": 10032,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [
+    "oroboro-os"
+   ],
+   "apps": []
+  },
+  {
+   "name": "oroboro-peterson-sandbox",
+   "url": "https://github.com/caitlynrandels-del/oroboro-peterson-sandbox",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-28T17:50:36Z",
+   "last_push": "2026-11-28T18:05:17Z",
+   "license": "none",
+   "language": "HTML",
+   "size_bytes": 92361631,
+   "n_files": 222,
+   "code_bytes_by_lang": {
+    "html": 582413,
+    "py": 375145,
+    "css": 5738,
+    "js": 1410
+   },
+   "entry_points": [
+    "v1-consolidation/scripts/peterson_pass.py",
+    "v2-3d-mesh/scripts/mesh3d.py",
+    "v3-path-trace-3d-topo-INCOMPLETE/scripts/topo_dem.py",
+    "v3-path-trace-3d-topo-INCOMPLETE/scripts/topo_pass.py",
+    "v4-sandbox-current/scripts/relations.py",
+    "v4-sandbox-current/scripts/sandbox.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 94
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 36,
+   "assistant_marker_examples": [
+    "README.md",
+    "SOURCES.md",
+    "v1-consolidation/Oroboro_State_Summary_2026-11-28.html",
+    "v1-consolidation/Oroboro_State_Summary_2026-11-28.md",
+    "v1-consolidation/README.md",
+    "v1-consolidation/build_report.py"
+   ],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 37,
+   "data_bytes": 8775395,
+   "data_link_only": 37,
+   "sensitivity": [
+    "HIGH: real public criminal cases (homicides; one victim was a child). Link/lookup only; no content embedded; logic chain is structure-only."
+   ],
+   "systems": [
+    "peterson-sandbox"
+   ],
+   "apps": []
+  },
+  {
+   "name": "oroboro-prevention-paper",
+   "url": "https://github.com/caitlynrandels-del/oroboro-prevention-paper",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-29T00:59:34Z",
+   "last_push": "2026-11-29T00:59:46Z",
+   "license": "none",
+   "language": null,
+   "size_bytes": 97735,
+   "n_files": 5,
+   "code_bytes_by_lang": {
+    "py": 5973
+   },
+   "entry_points": [],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 2
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 4,
+   "data_bytes": 91762,
+   "data_link_only": 0,
+   "sensitivity": [
+    "NOTE: medical topic; synthetic agents or public aggregate data, no personal records found by the scan."
+   ],
+   "systems": [
+    "prevention"
+   ],
+   "apps": []
+  },
+  {
+   "name": "oroboro-redstone-unified",
+   "url": "https://github.com/caitlynrandels-del/oroboro-redstone-unified",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-29T03:17:47Z",
+   "last_push": "2026-11-29T17:29:55Z",
+   "license": "none",
+   "language": "Python",
+   "size_bytes": 1021308,
+   "n_files": 23,
+   "code_bytes_by_lang": {
+    "py": 54514
+   },
+   "entry_points": [
+    "review/review.py",
+    "run.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 11
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 10,
+   "assistant_marker_examples": [
+    "MAPPING.md",
+    "README.md",
+    "life_chance.json",
+    "life_chance.py",
+    "out/life_chance_tracks_20261129T040333Z-d39d19.json",
+    "out/life_chance_tracks_20261129T040512Z-66aaee.json"
+   ],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 17,
+   "data_bytes": 966794,
+   "data_link_only": 1,
+   "sensitivity": [
+    "LOW: 1 file(s) contain email/phone/address patterns (mostly public paper or dataset-page contact lines). Link only."
+   ],
+   "systems": [
+    "redstone-unified"
+   ],
+   "apps": []
+  },
+  {
+   "name": "oroboro-relay",
+   "url": "https://github.com/caitlynrandels-del/oroboro-relay",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-14T20:15:42Z",
+   "last_push": "2026-11-27T23:02:51Z",
+   "license": "none",
+   "language": "Swift",
+   "size_bytes": 56152,
+   "n_files": 13,
+   "code_bytes_by_lang": {
+    "swift": 19524,
+    "html": 17344,
+    "js": 9671,
+    "py": 2081
+   },
+   "entry_points": [
+    "index.html",
+    "metastasis-sim/index.html",
+    "nacl_polarity_mesh.py",
+    "swift/Package.swift"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 15
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 2,
+   "assistant_marker_examples": [
+    "README.md",
+    "metastasis-sim/index.html"
+   ],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 4,
+   "data_bytes": 7532,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [
+    "relay-core",
+    "nacl-mesh",
+    "nacl-mesh-py",
+    "relay-visionos"
+   ],
+   "apps": [
+    "index.html",
+    "metastasis-sim/index.html"
+   ]
+  },
+  {
+   "name": "oroboro-repo-log",
+   "url": "https://github.com/caitlynrandels-del/oroboro-repo-log",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-29T19:12:44Z",
+   "last_push": "2026-11-30T23:08:17Z",
+   "license": "none",
+   "language": null,
+   "size_bytes": 1673748,
+   "n_files": 11,
+   "code_bytes_by_lang": {
+    "js": 3132
+   },
+   "entry_points": [],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 8
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 6,
+   "assistant_marker_examples": [
+    "GitHub_Additions_2026-11-28.txt",
+    "GitHub_Additions_2026-11-28/Commits.csv",
+    "GitHub_Additions_2026-11-28/Files.csv",
+    "Oroboro_Repositories_Master/Activity.csv",
+    "README.md",
+    "chat-exports/Pip_Window_Full_Chat.txt"
+   ],
+   "third_party": [
+    {
+     "what": "Wikipedia text",
+     "files": [
+      "GitHub_Additions_2026-11-28.txt"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 10,
+   "data_bytes": 1670616,
+   "data_link_only": 9,
+   "sensitivity": [
+    "MEDIUM: 8 file(s) mention the public criminal cases. Link only.",
+    "MEDIUM: 1 personal chat transcript / family file(s). Link only."
+   ],
+   "systems": [],
+   "apps": []
+  },
+  {
+   "name": "oroboro-skeletal",
+   "url": "https://github.com/caitlynrandels-del/oroboro-skeletal",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-29T00:59:50Z",
+   "last_push": "2026-11-29T01:00:01Z",
+   "license": "none",
+   "language": null,
+   "size_bytes": 187459,
+   "n_files": 17,
+   "code_bytes_by_lang": {
+    "py": 168062
+   },
+   "entry_points": [
+    "compute_full_history.py",
+    "convert_spotify.py",
+    "overlay_full_history.py",
+    "overlay_rhythms.py",
+    "skeletal.py",
+    "tempo_mood.py",
+    "test_diffusion.py",
+    "test_overlay_rhythms.py",
+    "test_skeletal.py",
+    "test_spotify.py",
+    "test_tempo_mood.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 2
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 5,
+   "assistant_marker_examples": [
+    "README.md",
+    "convert_spotify.py",
+    "diffusion.py",
+    "skeletal.py",
+    "tempo_mood.py"
+   ],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 4,
+   "data_bytes": 11336,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [
+    "sports-engine",
+    "skeletal-pipeline",
+    "rhythm-overlay"
+   ],
+   "apps": []
+  },
+  {
+   "name": "Oroboro-Unified-System",
+   "url": "https://github.com/caitlynrandels-del/Oroboro-Unified-System",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-28T03:16:12Z",
+   "last_push": "2026-12-02T04:49:17Z",
+   "license": "none",
+   "language": "HTML",
+   "size_bytes": 157667,
+   "n_files": 23,
+   "code_bytes_by_lang": {
+    "html": 3040
+   },
+   "entry_points": [
+    "index.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 18
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 18,
+   "assistant_marker_examples": [
+    "ALL_REPOSITORIES.md",
+    "FIREWALL_RESTRICTION.md",
+    "README.md",
+    "chats/2026-11-29_Full_Conversation.txt",
+    "chats/2026-11-29_Prismatic_Roquela_Launcher_and_Firewall.md",
+    "chats/2026-11-30_Plain_Comparison_Traditional_Math_and_Oroboro.md"
+   ],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 22,
+   "data_bytes": 154627,
+   "data_link_only": 8,
+   "sensitivity": [
+    "MEDIUM: 3 file(s) mention the public criminal cases. Link only.",
+    "MEDIUM: 5 personal chat transcript / family file(s). Link only."
+   ],
+   "systems": [
+    "unified-index"
+   ],
+   "apps": [
+    "index.html"
+   ]
+  },
+  {
+   "name": "Oroboro-Widgets-KISS-Style-...",
+   "url": "https://github.com/caitlynrandels-del/Oroboro-Widgets-KISS-Style-...",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-23T22:34:29Z",
+   "last_push": "2026-08-23T23:58:26Z",
+   "license": "MIT",
+   "language": "HTML",
+   "size_bytes": 6245,
+   "n_files": 5,
+   "code_bytes_by_lang": {
+    "html": 5115
+   },
+   "entry_points": [
+    "Fey",
+    "Index.html",
+    "MetaWidget.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 4
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 1130,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": [
+    "MetaWidget.html",
+    "Index.html"
+   ]
+  },
+  {
+   "name": "Oroboro_Auto",
+   "url": "https://github.com/caitlynrandels-del/Oroboro_Auto",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-06T02:33:46Z",
+   "last_push": "2026-08-06T02:36:14Z",
+   "license": "MIT",
+   "language": "HTML",
+   "size_bytes": 220515,
+   "n_files": 5,
+   "code_bytes_by_lang": {
+    "html": 213498,
+    "js": 3052
+   },
+   "entry_points": [
+    "oroboro-netlify-drop/index.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 3
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [
+    {
+     "what": "bundled React",
+     "files": [
+      "oroboro-netlify-drop/index.html"
+     ]
+    },
+    {
+     "what": "Tailwind CSS",
+     "files": [
+      "oroboro-netlify-drop/index.html"
+     ]
+    },
+    {
+     "what": "Google Fonts (CDN)",
+     "files": [
+      "oroboro-netlify-drop/index.html"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 3815,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": [
+    "oroboro-netlify-drop/index.html"
+   ]
+  },
+  {
+   "name": "Orroboro-Wildfire-Sim-3D-Spatial-",
+   "url": "https://github.com/caitlynrandels-del/Orroboro-Wildfire-Sim-3D-Spatial-",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-04T19:50:11Z",
+   "last_push": "2026-08-04T19:54:42Z",
+   "license": "MIT",
+   "language": "HTML",
+   "size_bytes": 728744,
+   "n_files": 3,
+   "code_bytes_by_lang": {
+    "html": 725390
+   },
+   "entry_points": [
+    "Oroboro-Wildfire-3D-Spatial.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 3
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [
+    {
+     "what": "bundled React",
+     "files": [
+      "Oroboro-Wildfire-3D-Spatial.html"
+     ]
+    },
+    {
+     "what": "Tailwind CSS",
+     "files": [
+      "Oroboro-Wildfire-3D-Spatial.html"
+     ]
+    },
+    {
+     "what": "Google Fonts (CDN)",
+     "files": [
+      "Oroboro-Wildfire-3D-Spatial.html"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 3354,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": [
+    "Oroboro-Wildfire-3D-Spatial.html"
+   ]
+  },
+  {
+   "name": "Paradox-Engine-via-Oroboro",
+   "url": "https://github.com/caitlynrandels-del/Paradox-Engine-via-Oroboro",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-05T22:55:02Z",
+   "last_push": "2026-08-05T22:57:22Z",
+   "license": "MIT",
+   "language": null,
+   "size_bytes": 13082,
+   "n_files": 3,
+   "code_bytes_by_lang": {
+    "py": 9753
+   },
+   "entry_points": [],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 3
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 3329,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [
+    "paradox-engine"
+   ],
+   "apps": []
+  },
+  {
+   "name": "Simulation-Platform-ORO-",
+   "url": "https://github.com/caitlynrandels-del/Simulation-Platform-ORO-",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-05T20:20:56Z",
+   "last_push": "2026-08-05T20:28:57Z",
+   "license": "MIT",
+   "language": null,
+   "size_bytes": 25196,
+   "n_files": 4,
+   "code_bytes_by_lang": {
+    "py": 10375,
+    "html": 8474
+   },
+   "entry_points": [
+    "Clinical Platform",
+    "Oro Clinical Interface"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 5
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [
+    {
+     "what": "three.js",
+     "files": [
+      "Oro Clinical Interface"
+     ]
+    },
+    {
+     "what": "CDN script",
+     "files": [
+      "Oro Clinical Interface"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 6347,
+   "data_link_only": 0,
+   "sensitivity": [
+    "NOTE: medical topic; synthetic agents or public aggregate data, no personal records found by the scan."
+   ],
+   "systems": [
+    "clinical-platform"
+   ],
+   "apps": [
+    "Oro Clinical Interface"
+   ]
+  },
+  {
+   "name": "SimulationEngine---Template---Stateful-Particle-Engine",
+   "url": "https://github.com/caitlynrandels-del/SimulationEngine---Template---Stateful-Particle-Engine",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-04T20:08:23Z",
+   "last_push": "2026-08-04T22:32:14Z",
+   "license": "MIT",
+   "language": "JavaScript",
+   "size_bytes": 54277,
+   "n_files": 12,
+   "code_bytes_by_lang": {
+    "py": 14170,
+    "html": 12164,
+    "js": 4629
+   },
+   "entry_points": [],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 19
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 8,
+   "data_bytes": 23314,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [
+    "particle-engine",
+    "signalfield"
+   ],
+   "apps": []
+  },
+  {
+   "name": "sky-ari-ai",
+   "url": "https://github.com/caitlynrandels-del/sky-ari-ai",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-02T03:17:24Z",
+   "last_push": "2026-11-18T23:45:18Z",
+   "license": "none",
+   "language": "HTML",
+   "size_bytes": 514438,
+   "n_files": 76,
+   "code_bytes_by_lang": {
+    "html": 205193,
+    "cs": 102343,
+    "py": 32557,
+    "js": 31078,
+    "swift": 13738,
+    "css": 8727
+   },
+   "entry_points": [
+    "Oroai2",
+    "Oroboro AI Companion",
+    "Sky-Ari-Oasis-Roadmap.html",
+    "bridge.py",
+    "sky-ari-OASIS-ULTIMATE/bridge_server.py",
+    "sky-ari-OASIS-ULTIMATE/web/index.html",
+    "sky-logistics-mesh-v2/index.html",
+    "sky-logistics-mesh/index.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 17
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 9,
+   "assistant_marker_examples": [
+    "Oroboro AI Companion",
+    "sky-ari-OASIS-ULTIMATE/MetaToolsAndHomeostasis.cs",
+    "sky-ari-OASIS-ULTIMATE/MetaToolsAndHomeostasis_1.cs",
+    "sky-ari-OASIS-ULTIMATE/MetaToolsAndHomeostasis_1_1.cs",
+    "sky-ari-OASIS-ULTIMATE/MetaToolsAndHomeostasis_1_1_1.cs",
+    "sky-ari-OASIS-ULTIMATE/MetaToolsAndHomeostasis_1_2.cs"
+   ],
+   "third_party": [
+    {
+     "what": "bundled React",
+     "files": [
+      "Sky-Ari-Oasis-Roadmap.html"
+     ]
+    },
+    {
+     "what": "Tailwind CSS",
+     "files": [
+      "Sky-Ari-Oasis-Roadmap.html"
+     ]
+    },
+    {
+     "what": "Google Fonts (CDN)",
+     "files": [
+      "Sky-Ari-Oasis-Roadmap.html"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 33,
+   "data_bytes": 120793,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [
+    "sky-bridge",
+    "sky-oasis-unity"
+   ],
+   "apps": [
+    "Sky-Ari-Oasis-Roadmap.html"
+   ]
+  },
+  {
+   "name": "State-Engine-Interface",
+   "url": "https://github.com/caitlynrandels-del/State-Engine-Interface",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-04T23:22:31Z",
+   "last_push": "2026-08-04T23:43:24Z",
+   "license": "MIT",
+   "language": "Python",
+   "size_bytes": 14641,
+   "n_files": 9,
+   "code_bytes_by_lang": {
+    "py": 12141
+   },
+   "entry_points": [
+    "Open Native App",
+    "run_desktop.py"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 9
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 2500,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [
+    "state-engine"
+   ],
+   "apps": []
+  },
+  {
+   "name": "The-Live-Rig-Power-Play",
+   "url": "https://github.com/caitlynrandels-del/The-Live-Rig-Power-Play",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-05T02:09:36Z",
+   "last_push": "2026-08-05T02:10:13Z",
+   "license": "MIT",
+   "language": "HTML",
+   "size_bytes": 203976,
+   "n_files": 3,
+   "code_bytes_by_lang": {
+    "html": 202594
+   },
+   "entry_points": [
+    "Etulosba-Supreme-Midi-Visualizer.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 2
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [
+    {
+     "what": "bundled React",
+     "files": [
+      "Etulosba-Supreme-Midi-Visualizer.html"
+     ]
+    },
+    {
+     "what": "Tailwind CSS",
+     "files": [
+      "Etulosba-Supreme-Midi-Visualizer.html"
+     ]
+    },
+    {
+     "what": "Google Fonts (CDN)",
+     "files": [
+      "Etulosba-Supreme-Midi-Visualizer.html"
+     ]
+    }
+   ],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 1382,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": [
+    "Etulosba-Supreme-Midi-Visualizer.html"
+   ]
+  },
+  {
+   "name": "Track-Generator",
+   "url": "https://github.com/caitlynrandels-del/Track-Generator",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-05T21:47:33Z",
+   "last_push": "2026-08-05T21:59:17Z",
+   "license": "MIT",
+   "language": null,
+   "size_bytes": 6702,
+   "n_files": 3,
+   "code_bytes_by_lang": {
+    "js": 2250
+   },
+   "entry_points": [],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 4
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 4452,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [
+    "track-generator"
+   ],
+   "apps": []
+  },
+  {
+   "name": "VisionRxGuesstimate",
+   "url": "https://github.com/caitlynrandels-del/VisionRxGuesstimate",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-11-17T22:17:54Z",
+   "last_push": "2026-11-17T22:18:51Z",
+   "license": "none",
+   "language": "Swift",
+   "size_bytes": 18285,
+   "n_files": 8,
+   "code_bytes_by_lang": {
+    "swift": 16608
+   },
+   "entry_points": [],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 2
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 1,
+   "data_bytes": 1677,
+   "data_link_only": 0,
+   "sensitivity": [
+    "NOTE: medical topic; synthetic agents or public aggregate data, no personal records found by the scan."
+   ],
+   "systems": [
+    "visionrx"
+   ],
+   "apps": []
+  },
+  {
+   "name": "Wattson-Widget",
+   "url": "https://github.com/caitlynrandels-del/Wattson-Widget",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-26T16:44:55Z",
+   "last_push": "2026-08-26T16:52:50Z",
+   "license": "MIT",
+   "language": "HTML",
+   "size_bytes": 9443,
+   "n_files": 3,
+   "code_bytes_by_lang": {
+    "html": 8342
+   },
+   "entry_points": [
+    "index.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 3
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 1101,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": [
+    "index.html"
+   ]
+  },
+  {
+   "name": "wii",
+   "url": "https://github.com/caitlynrandels-del/wii",
+   "visibility": "public",
+   "fork": false,
+   "created": "2026-08-24T00:09:17Z",
+   "last_push": "2026-08-24T00:19:02Z",
+   "license": "MIT",
+   "language": "HTML",
+   "size_bytes": 3693,
+   "n_files": 3,
+   "code_bytes_by_lang": {
+    "html": 2606
+   },
+   "entry_points": [
+    "index.html"
+   ],
+   "commit_authors": [
+    {
+     "login": "caitlynrandels-del",
+     "type": "User",
+     "commits": 4
+    }
+   ],
+   "authorship": "all commits by her GitHub account",
+   "assistant_text_markers": 0,
+   "assistant_marker_examples": [],
+   "third_party": [],
+   "vendored_paths": [],
+   "data_files": 2,
+   "data_bytes": 1087,
+   "data_link_only": 0,
+   "sensitivity": [],
+   "systems": [],
+   "apps": [
+    "index.html"
+   ]
+  }
+ ],
+ "systems": [
+  {
+   "id": "relay-core",
+   "name": "Oroboro Relay core pipeline",
+   "repo": "oroboro-relay",
+   "mode": "live-verbatim",
+   "sources": [
+    {
+     "repo": "oroboro-relay",
+     "path": "oroboro-core.js",
+     "lines": "1-215",
+     "url": "https://github.com/caitlynrandels-del/oroboro-relay/blob/main/oroboro-core.js#L1-L215"
+    }
+   ],
+   "what": "Dictator → Transcriber → Levy → damped pressure → per-sector delta vs Nexus → mesh consensus isolate → recombine → Genesis mirror. Her OroboroPipeline class, embedded byte-for-byte.",
+   "params": {
+    "alpha": 0.35,
+    "gain": 1.0,
+    "restLevy": 10,
+    "pressureLimit": 0.5,
+    "ticks": 6
+   },
+   "glue": "Scenario feed (3 ATC sectors, radio lines, drifted local copies) written by the executor.",
+   "cmd": "node -e \"const m=require('./oroboro-core.js');const p=new m.OroboroPipeline();console.log(p.tick(['mayday'],{}))\"",
+   "box": "relay_core_node"
+  },
+  {
+   "id": "orb-mind",
+   "name": "ORB OroboroMind",
+   "repo": "ORB",
+   "mode": "live-verbatim",
+   "sources": [
+    {
+     "repo": "ORB",
+     "path": "ORB/oroboro/brain.js",
+     "lines": "1-84",
+     "url": "https://github.com/caitlynrandels-del/ORB/blob/main/ORB/oroboro/brain.js#L1-L84"
+    }
+   ],
+   "what": "perceive → interpret (intent/mood) → connect → remember → updateState → act → reflect. Her class, embedded verbatim (the final window.OroboroMind line is replaced by a local binding).",
+   "params": {
+    "events": 6
+   },
+   "glue": "Event script (move / interaction / discovery) written by the executor."
+  },
+  {
+   "id": "particle-engine",
+   "name": "Stateful Particle Engine",
+   "repo": "SimulationEngine---Template---Stateful-Particle-Engine",
+   "mode": "live-verbatim",
+   "sources": [
+    {
+     "repo": "SimulationEngine---Template---Stateful-Particle-Engine",
+     "path": "src/Reusable Simulation Architecture.js",
+     "lines": "1-133",
+     "url": "https://github.com/caitlynrandels-del/SimulationEngine---Template---Stateful-Particle-Engine/blob/main/src/Reusable%20Simulation%20Architecture.js#L1-L133"
+    }
+   ],
+   "what": "idle → pulling → exploding state machine with ember particles (prey/predator), drag, gravity, ground bounce. Her SimulationEngine class verbatim.",
+   "params": {
+    "maxIdleDuration": 2,
+    "pullingDuration": 1,
+    "explodingDuration": 1.5,
+    "particleCount": 40,
+    "seconds": 8
+   },
+   "glue": "Tick loop at 60 Hz and the summary counters are executor glue."
+  },
+  {
+   "id": "oroboro-os",
+   "name": "Oroboro OS runtime",
+   "repo": "oroboro-os",
+   "mode": "live-verbatim",
+   "sources": [
+    {
+     "repo": "oroboro-os",
+     "path": "oroboro",
+     "lines": "1-125",
+     "url": "https://github.com/caitlynrandels-del/oroboro-os/blob/main/oroboro#L1-L125"
+    }
+   ],
+   "what": "Genesis → Nexus register programs → Transcriber ingest speech → Levy assess → prediction model + Avalanche 10/28 experience → memory → blender recombines chronicle lines. Her Node runtime verbatim.",
+   "params": {
+    "speed": 10
+   },
+   "glue": "console.log capture and a setTimeout speed-up shim (speed × faster) are executor glue.",
+   "cmd": "node oroboro",
+   "box": "oroboro_os_runtime"
+  },
+  {
+   "id": "track-generator",
+   "name": "Dynamic Track Generator",
+   "repo": "Track-Generator",
+   "mode": "live-verbatim",
+   "sources": [
+    {
+     "repo": "Track-Generator",
+     "path": "ORO DYNAMIC TRACK GENERATOR ENGINE",
+     "lines": "1-65",
+     "url": "https://github.com/caitlynrandels-del/Track-Generator/blob/main/ORO%20DYNAMIC%20TRACK%20GENERATOR%20ENGINE#L1-L65"
+    }
+   ],
+   "what": "Bounded random control points → closed loop back to origin sector (CatmullRom track). Her class verbatim.",
+   "params": {
+    "nodes": 9
+   },
+   "glue": "A 6-line THREE.Vector3 stand-in (x, y, z, clone) replaces three.js, written by the executor; the scene/TubeGeometry method is not called."
+  },
+  {
+   "id": "sports-engine",
+   "name": "Oroboro Sports engine (NHL/NBA/NFL/MLB/Soccer)",
+   "repo": "oroboro-skeletal",
+   "mode": "live-port",
+   "sources": [
+    {
+     "repo": "oroboro-skeletal",
+     "path": "skeletal.py",
+     "lines": "132-180",
+     "url": "https://github.com/caitlynrandels-del/oroboro-skeletal/blob/main/skeletal.py#L132-L180"
+    },
+    {
+     "repo": "oroboro-skeletal",
+     "path": "diffusion.py",
+     "lines": "60-75",
+     "url": "https://github.com/caitlynrandels-del/oroboro-skeletal/blob/main/diffusion.py#L60-L75"
+    },
+    {
+     "repo": "oroboro-relay",
+     "path": "oroboro-core.js",
+     "lines": "150-205",
+     "url": "https://github.com/caitlynrandels-del/oroboro-relay/blob/main/oroboro-core.js#L150-L205"
+    },
+    {
+     "repo": "oroboro-sports-launcher",
+     "path": "sim/oroboro_engine.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-sports-launcher/blob/main/sim/oroboro_engine.py"
+    }
+   ],
+   "what": "ChunkGrid.locate → Oasis gate (commit/buffer/recycle) → 2-D diffuse_step → R0 full field vs R1 reduced → Relay damper limit → coherence verdict.",
+   "params": {
+    "sport": "NHL",
+    "game": "AVALANCHE_1028"
+   },
+   "glue": "JS port and sport adapters by the executor. Parity vs the Python reference: 40 of 40 embedded games, largest peak difference 1.4e-9.",
+   "cmd": "./run.sh  (in oroboro-sports-launcher)",
+   "box": "sports"
+  },
+  {
+   "id": "signalfield",
+   "name": "SignalField diffusion (Gene Expression engine)",
+   "repo": "SimulationEngine---Template---Stateful-Particle-Engine",
+   "mode": "live-port",
+   "sources": [
+    {
+     "repo": "SimulationEngine---Template---Stateful-Particle-Engine",
+     "path": "Gene Expression Particle Engine",
+     "lines": "3-30",
+     "url": "https://github.com/caitlynrandels-del/SimulationEngine---Template---Stateful-Particle-Engine/blob/main/Gene%20Expression%20Particle%20Engine#L3-L30"
+    }
+   ],
+   "what": "emit activator/repressor at (x, y) → periodic 4-neighbour average → field*(1−decay−diff) + avg*diff, activator D=0.15 decay=0.02, repressor D=0.25 decay=0.015.",
+   "params": {
+    "res": 40,
+    "steps": 30,
+    "amount": 100
+   },
+   "glue": "Line-for-line JS port of emit() and diffuse() step (lines 13-30); the boundary-kill lines after 30 are not ported."
+  },
+  {
+   "id": "nacl-mesh",
+   "name": "NaCl polarity mesh",
+   "repo": "oroboro-relay",
+   "mode": "live-port",
+   "sources": [
+    {
+     "repo": "oroboro-relay",
+     "path": "nacl_polarity_mesh.py",
+     "lines": "1-85",
+     "url": "https://github.com/caitlynrandels-del/oroboro-relay/blob/main/nacl_polarity_mesh.py#L1-L85"
+    }
+   ],
+   "what": "IonicOrigin(Na+1, Cl−1) → edges → opposite charge locks (membrane_lock) → Levy weight 0.999 → consensus → optional flip_all + re_stabilize.",
+   "params": {
+    "invert": true
+   },
+   "glue": "Line-for-line JS port. Box run of her Python prints \"[Transcriber] [Nexus] 2 locked edges\"; the port must print the same.",
+   "cmd": "python3 nacl_polarity_mesh.py",
+   "box": "nacl_polarity_mesh"
+  },
+  {
+   "id": "state-engine",
+   "name": "State-Engine World / Particle / FSM",
+   "repo": "State-Engine-Interface",
+   "mode": "live-port",
+   "sources": [
+    {
+     "repo": "State-Engine-Interface",
+     "path": "engine/World.py",
+     "lines": "8-46",
+     "url": "https://github.com/caitlynrandels-del/State-Engine-Interface/blob/main/engine/World.py#L8-L46"
+    },
+    {
+     "repo": "State-Engine-Interface",
+     "path": "engine/particle.py",
+     "lines": "10-71",
+     "url": "https://github.com/caitlynrandels-del/State-Engine-Interface/blob/main/engine/particle.py#L10-L71"
+    },
+    {
+     "repo": "State-Engine-Interface",
+     "path": "engine/state.py",
+     "lines": "8-31",
+     "url": "https://github.com/caitlynrandels-del/State-Engine-Interface/blob/main/engine/state.py#L8-L31"
+    }
+   ],
+   "what": "World.step: every particle observes neighbours within radius 15 → evaluate (memory trace, FSM transition) → update position with wall reflection → tick.",
+   "params": {
+    "particles": 30,
+    "steps": 50
+   },
+   "glue": "Faithful JS port. Her template defines no transitions; the demo IDLE→NEAR (nearby>0) and NEAR→IDLE rules are executor glue."
+  },
+  {
+   "id": "redstone-unified",
+   "name": "Redstone unified circuit",
+   "repo": "oroboro-redstone-unified",
+   "mode": "live-pyodide",
+   "sources": [
+    {
+     "repo": "oroboro-redstone-unified",
+     "path": "run.py",
+     "lines": "1-92",
+     "url": "https://github.com/caitlynrandels-del/oroboro-redstone-unified/blob/main/run.py#L1-L92"
+    },
+    {
+     "repo": "oroboro-redstone-unified",
+     "path": "unified.py",
+     "lines": "1-306",
+     "url": "https://github.com/caitlynrandels-del/oroboro-redstone-unified/blob/main/unified.py#L1-L306"
+    },
+    {
+     "repo": "oroboro-redstone-unified",
+     "path": "redstone.py",
+     "lines": "1-342",
+     "url": "https://github.com/caitlynrandels-del/oroboro-redstone-unified/blob/main/redstone.py#L1-L342"
+    },
+    {
+     "repo": "oroboro-redstone-unified",
+     "path": "life_chance.py",
+     "lines": "1-197",
+     "url": "https://github.com/caitlynrandels-del/oroboro-redstone-unified/blob/main/life_chance.py#L1-L197"
+    }
+   ],
+   "what": "Only redstone primitives (lever, dust, torch, repeater, comparator, observer, fuzzy gate, fixSyntax channel) wired into one circuit of the Oroboro hub; run.py prints a <120-char nonsense stream.",
+   "params": {
+    "seed": 7
+   },
+   "files": [
+    "run.py",
+    "unified.py",
+    "redstone.py",
+    "life_chance.py",
+    "life_chance.json"
+   ],
+   "entry": "run.py",
+   "argv": [
+    "--seed",
+    "{seed}"
+   ],
+   "cmd": "python3 run.py --seed 7",
+   "box": "redstone_unified"
+  },
+  {
+   "id": "sky-bridge",
+   "name": "Sky (Ari AI) bridge demo cycle",
+   "repo": "sky-ari-ai",
+   "mode": "live-pyodide",
+   "sources": [
+    {
+     "repo": "sky-ari-ai",
+     "path": "bridge.py",
+     "lines": "1-90",
+     "url": "https://github.com/caitlynrandels-del/sky-ari-ai/blob/main/bridge.py#L1-L90"
+    }
+   ],
+   "what": "Node → Event → Decision (options, predicted outcomes, selected action) → Memory (result, lesson learned).",
+   "params": {},
+   "files": [
+    "bridge.py"
+   ],
+   "entry": "bridge.py",
+   "argv": [],
+   "cmd": "python3 bridge.py",
+   "box": "sky_ari_bridge"
+  },
+  {
+   "id": "cascade-model",
+   "name": "Metastatic cascade model (sponge on/off)",
+   "repo": "metastatic-cascade-analysis",
+   "mode": "live-pyodide",
+   "sources": [
+    {
+     "repo": "metastatic-cascade-analysis",
+     "path": "metastatic_cascade_model.py",
+     "lines": "1-190",
+     "url": "https://github.com/caitlynrandels-del/metastatic-cascade-analysis/blob/main/metastatic_cascade_model.py#L1-L190"
+    }
+   ],
+   "what": "Cells disseminate → SpongeCompartment absorbs → dormancy/colonisation per cancer type → matched sponge-on vs sponge-off comparison (demo scale).",
+   "params": {},
+   "files": [
+    "metastatic_cascade_model.py"
+   ],
+   "entry": "metastatic_cascade_model.py",
+   "argv": [],
+   "packages": [
+    "numpy"
+   ],
+   "cmd": "python3 metastatic_cascade_model.py",
+   "box": "metastatic_cascade",
+   "note": "Demo scale prints 0.000 eliminations for all 5 types on the box; that is what her script outputs at that scale."
+  },
+  {
+   "id": "nacl-mesh-py",
+   "name": "NaCl polarity mesh (her Python)",
+   "repo": "oroboro-relay",
+   "mode": "live-pyodide",
+   "sources": [
+    {
+     "repo": "oroboro-relay",
+     "path": "nacl_polarity_mesh.py",
+     "lines": "1-85",
+     "url": "https://github.com/caitlynrandels-del/oroboro-relay/blob/main/nacl_polarity_mesh.py#L1-L85"
+    }
+   ],
+   "what": "Same as the NaCl port, but her own Python file run unmodified.",
+   "params": {},
+   "files": [
+    "nacl_polarity_mesh.py"
+   ],
+   "entry": "nacl_polarity_mesh.py",
+   "argv": [],
+   "cmd": "python3 nacl_polarity_mesh.py",
+   "box": "nacl_polarity_mesh"
+  },
+  {
+   "id": "skeletal-pipeline",
+   "name": "Skeletal chunking pipeline",
+   "repo": "oroboro-skeletal",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "oroboro-skeletal",
+     "path": "skeletal.py",
+     "lines": "397-573",
+     "url": "https://github.com/caitlynrandels-del/oroboro-skeletal/blob/main/skeletal.py#L397-L573"
+    }
+   ],
+   "why": "Python + SVG writer; core pieces (ChunkGrid, diffusion) are already live in the Sports engine.",
+   "cmd": "python3 skeletal.py && python3 -m unittest test_skeletal test_diffusion test_tempo_mood",
+   "box": "skeletal",
+   "chain": [
+    "frame ← load_example(joints)",
+    "grid ← ChunkGrid(4×4 over x,z)",
+    "whole ← whole_system_metrics(frame)",
+    "for chunk in grid: part[chunk] ← process_independent(joints in chunk)",
+    "remainder ← crossing_bone_lengths(bones that cross chunks)",
+    "obs ← recombine(parts, remainder); assert obs == whole",
+    "mesh_consensus: isolate empty/degraded chunks",
+    "movement_layer(prev_frame) → mean joint travel",
+    "render_svg(top-down wireframe)"
+   ]
+  },
+  {
+   "id": "rhythm-overlay",
+   "name": "Ice-motion × soundtrack rhythm overlay",
+   "repo": "oroboro-skeletal",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "oroboro-skeletal",
+     "path": "overlay_rhythms.py",
+     "lines": "783-1060",
+     "url": "https://github.com/caitlynrandels-del/oroboro-skeletal/blob/main/overlay_rhythms.py#L783-L1060"
+    },
+    {
+     "repo": "oroboro-skeletal",
+     "path": "tempo_mood.py",
+     "lines": "1-439",
+     "url": "https://github.com/caitlynrandels-del/oroboro-skeletal/blob/main/tempo_mood.py#L1-L439"
+    }
+   ],
+   "why": "Needs ffmpeg, a highlight video and audio files on disk.",
+   "cmd": "python3 overlay_rhythms.py",
+   "chain": [
+    "video → motion_from_video (frame differencing, 4×4 tile grid)",
+    "detect_cuts (spikes over rolling median) → mask_and_smooth",
+    "audio → onset envelope → bpm_from_onset",
+    "zscore both → xcorr_at_lags; block_shuffle null",
+    "windowed_matches → merge spans → plots",
+    "label every result as correlation only, no song-to-play claim"
+   ]
+  },
+  {
+   "id": "oro-cli",
+   "name": "oro launcher CLI",
+   "repo": "oroboro-launcher",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "oroboro-launcher",
+     "path": "oro",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-launcher/blob/main/oro"
+    },
+    {
+     "repo": "oroboro-launcher",
+     "path": "PROCESS.md",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-launcher/blob/main/PROCESS.md"
+    }
+   ],
+   "why": "Bash CLI; serves pages and builds visionOS apps on a Mac with Xcode.",
+   "cmd": "./oro doctor && ./oro serve <file.html>",
+   "box": "sports",
+   "chain": [
+    "oro doctor → check python3, node, xcodebuild",
+    "oro fix <file> → give HTML a .html name",
+    "oro serve <file> → local http server",
+    "oro xcode <swift folder> → lib/gen_xcode.py → .xcodeproj",
+    "oro run → build + launch in visionOS simulator (Mac only)"
+   ]
+  },
+  {
+   "id": "epilepsy-sim",
+   "name": "Epilepsy relational simulation",
+   "repo": "epilepsy-sim",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "epilepsy-sim",
+     "path": "code/run_all.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/epilepsy-sim/blob/main/code/run_all.py"
+    },
+    {
+     "repo": "epilepsy-sim",
+     "path": "code/epi_core.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/epilepsy-sim/blob/main/code/epi_core.py"
+    }
+   ],
+   "why": "1.13 M person-runs; Python/NumPy batch study.",
+   "cmd": "python3 code/preflight.py && python3 code/run_all.py",
+   "chain": [
+    "person ← 1–4 foci; medication damps foci",
+    "for day in 730: triggers (missed dose, stress, sleep, alcohol, weather, music) raise firing",
+    "discharge escapes? → recruit → seizure",
+    "sponge absorbs escaped activity and re-wake attempts",
+    "whole-brain run == sum of parts (delta reconciliation), checked every run",
+    "cell shading bands dark/blue/amber/red; whole = Σ parts",
+    "117 conditions, stop at Wilson half-width ≤ 0.01"
+   ],
+   "last": "Recorded in repo RESULTS_SUMMARY.md: 117 conditions, 1.13 M person-runs, preflight 50/50 PASS; missed medication was the largest driver (about +7 points seizure-free when removed)."
+  },
+  {
+   "id": "dejavu",
+   "name": "Déjà vu × hive mind × epilepsy tank",
+   "repo": "oroboro-dejavu-hivemind-epilepsy",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "oroboro-dejavu-hivemind-epilepsy",
+     "path": "sim/engine.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-dejavu-hivemind-epilepsy/blob/main/sim/engine.py"
+    },
+    {
+     "repo": "oroboro-dejavu-hivemind-epilepsy",
+     "path": "sim/full_sweep.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-dejavu-hivemind-epilepsy/blob/main/sim/full_sweep.py"
+    }
+   ],
+   "why": "Python sweep over 3-D coupled oscillator regions.",
+   "cmd": "python3 sim/run_v1.py && python3 sim/full_sweep.py",
+   "chain": [
+    "regions ← 3-D coupled Kuramoto oscillators",
+    "snapshot ← freeze tank; all agents decide from snapshot; apply together",
+    "strings stretch / snap / lock (Hebbian)",
+    "cilia carpets sweep or trap packets",
+    "familiarity high & recollection low → déjà-vu event",
+    "ictal tipping in mesial temporal regions",
+    "shade bands: whole == Σ regions every step"
+   ],
+   "last": "Recorded in repo RESULTS_SUMMARY.md: 198 public CHB-MIT seizures parsed (median 45.5 s); ictal theta R 0.54 vs interictal 0.44."
+  },
+  {
+   "id": "metastasis-eco",
+   "name": "Concurrent 3-D metastasis ecosystem",
+   "repo": "oroboro-metastasis-ecosystem",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "oroboro-metastasis-ecosystem",
+     "path": "bio/code/run_eco.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-metastasis-ecosystem/blob/main/bio/code/run_eco.py"
+    },
+    {
+     "repo": "oroboro-metastasis-ecosystem",
+     "path": "bio/code/eco.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-metastasis-ecosystem/blob/main/bio/code/eco.py"
+    }
+   ],
+   "why": "Python batch: 242,000 tanks.",
+   "cmd": "python3 bio/code/preflight.py && python3 bio/code/run_eco.py",
+   "chain": [
+    "tank ← organs with physiological niches + ciliated lining",
+    "cells disseminate concurrently in 3-D",
+    "sponge compartment absorbs; dormancy vs colonise",
+    "redstone torch clamps out-of-range params",
+    "monthly delta reconciliation + shade reconciliation",
+    "34 arms, adaptive seeds to half-width 0.01"
+   ],
+   "last": "Recorded in repo bio/RESULTS_SUMMARY.md: 34 arms, 242,000 tanks, 29.04 M shade checks, 0 reconciliation failures; tuned held-out loss 10.98 (from 14.63)."
+  },
+  {
+   "id": "metastasis-wall",
+   "name": "Metastasis wall + ledger",
+   "repo": "oroboro-metastasis-wall",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "oroboro-metastasis-wall",
+     "path": "code/analyze_wall.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-metastasis-wall/blob/main/code/analyze_wall.py"
+    },
+    {
+     "repo": "oroboro-metastasis-wall",
+     "path": "code/ledger.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-metastasis-wall/blob/main/code/ledger.py"
+    }
+   ],
+   "why": "Python batch: 30,000 paired tanks.",
+   "cmd": "python3 code/preflight_wall.py && python3 code/run_wall.py",
+   "chain": [
+    "pair ← (injected, baseline) tanks with same seed",
+    "sample 24 candidate inputs (p=0.5 each), act simultaneously",
+    "ledger coupling optional",
+    "monthly delta + shade reconciliation",
+    "paired difference with 95% CI"
+   ],
+   "last": "Recorded in repo RESULTS_SUMMARY.md: 15,000 pairs; overt_any 0.1896 → 0.1352 (−0.0544 [−0.0583, −0.0505]); 3.6 M reconciliation checks, 0 failures."
+  },
+  {
+   "id": "multidb-v4",
+   "name": "Multi-database cascade v4",
+   "repo": "oroboro-multidb-sim-v4",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "oroboro-multidb-sim-v4",
+     "path": "code/harness_v4.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-multidb-sim-v4/blob/main/code/harness_v4.py"
+    },
+    {
+     "repo": "oroboro-multidb-sim-v4",
+     "path": "code/run_sweep_v4.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-multidb-sim-v4/blob/main/code/run_sweep_v4.py"
+    }
+   ],
+   "why": "Python calibration + sweep chains.",
+   "cmd": "bash code/run_calib_chain_v4.sh && bash code/run_sweep_chain_v4.sh",
+   "chain": [
+    "targets ← MSK-MET, MetMap 500, metsDB, TCGA, SEER aggregates",
+    "calibrate 16 scenarios from raw public files",
+    "update sequence on every parameter path; torch validates",
+    "sponge ON/OFF at equal precision (half-width ≤ 0.01)",
+    "determinism + v3 reproducibility checks"
+   ],
+   "last": "Recorded in repo RESULTS_SUMMARY.md: determinism 0/200 mismatches; sponge disabled equals absent 0/100."
+  },
+  {
+   "id": "multidb-v3",
+   "name": "Multi-database cascade v3",
+   "repo": "oroboro-multidb-sim-v3",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "oroboro-multidb-sim-v3",
+     "path": "code/harness_v3.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-multidb-sim-v3/blob/main/code/harness_v3.py"
+    }
+   ],
+   "why": "Python calibration chain (v4 predecessor).",
+   "cmd": "bash code/run_calib_chain.sh",
+   "chain": [
+    "same as v4 without the rebuilt targets",
+    "Wilson CIs; paired same-seed bootstraps (1,000 resamples)"
+   ],
+   "last": "See repo RESULTS_SUMMARY.md."
+  },
+  {
+   "id": "prevention",
+   "name": "Prevention paper analysis",
+   "repo": "oroboro-prevention-paper",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "oroboro-prevention-paper",
+     "path": "scripts/analysis.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-prevention-paper/blob/main/scripts/analysis.py"
+    }
+   ],
+   "why": "Python analysis script over recorded sim outputs.",
+   "cmd": "python3 scripts/analysis.py",
+   "chain": [
+    "load recorded prevention-sim outputs",
+    "compare arms",
+    "write analysis/ tables"
+   ]
+  },
+  {
+   "id": "oroboro-research",
+   "name": "Oroboro research passes (launch, integrated, consciousness mapping)",
+   "repo": "Oroboro",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "Oroboro",
+     "path": "research/PIPELINE.md",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/Oroboro/blob/main/research/PIPELINE.md"
+    },
+    {
+     "repo": "Oroboro",
+     "path": "research/combined-report/integrated-pass/integrated_pass.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/Oroboro/blob/main/research/combined-report/integrated-pass/integrated_pass.py"
+    },
+    {
+     "repo": "Oroboro",
+     "path": "research/magnetic-launch/scripts/run_magnetic_launch_case_study.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/Oroboro/blob/main/research/magnetic-launch/scripts/run_magnetic_launch_case_study.py"
+    }
+   ],
+   "why": "29 Python scripts and one JS relay driver; batch studies.",
+   "cmd": "python3 research/combined-report/integrated-pass/integrated_pass.py",
+   "chain": [
+    "Genesis → parts (state reduction)",
+    "Oasis salience gate (commit 0.65 / buffer / recycle)",
+    "PrinciplesGate",
+    "NaCl polarity seat → mesh consensus",
+    "Dictator → Transcriber → Levy",
+    "Nexus register + recombine",
+    "damped delta reconciliation → homeostasis → next Oasis threshold",
+    "checks: whole == decomposed, census, Levy, consensus, Genesis closure"
+   ]
+  },
+  {
+   "id": "orb-core",
+   "name": "ORB Python core loop + API",
+   "repo": "ORB",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "ORB",
+     "path": "core/oroboro_mind.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/ORB/blob/main/core/oroboro_mind.py"
+    },
+    {
+     "repo": "ORB",
+     "path": "ORB/oroboro/core_loop.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/ORB/blob/main/ORB/oroboro/core_loop.py"
+    },
+    {
+     "repo": "ORB",
+     "path": "api_server.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/ORB/blob/main/api_server.py"
+    }
+   ],
+   "why": "Python + pygame/MIDI bridges; the JS mind is live separately.",
+   "cmd": "python3 api_server.py",
+   "chain": [
+    "input (keyboard / MIDI) → events",
+    "mind loop: perceive → interpret → remember → act",
+    "entity system + memory",
+    "game world/UI update"
+   ]
+  },
+  {
+   "id": "case-analysis",
+   "name": "Case analysis ecosystem tank",
+   "repo": "oroboro-case-analysis",
+   "mode": "logic-chain",
+   "sensitive": true,
+   "sources": [
+    {
+     "repo": "oroboro-case-analysis",
+     "path": "ecosystem/tank.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-case-analysis/blob/main/ecosystem/tank.py"
+    },
+    {
+     "repo": "oroboro-case-analysis",
+     "path": "ecosystem/runner.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-case-analysis/blob/main/ecosystem/runner.py"
+    }
+   ],
+   "why": "Sensitive: real public criminal cases. Shown as structure and flow only; no case content is copied here.",
+   "cmd": "bash setup_workspace.sh && python3 ecosystem/runner.py",
+   "chain": [
+    "observables ← public-record items (structure only, kept in her repo)",
+    "all observables enter one synchronous 3-D tank",
+    "salience diffusion (water); NaCl mesh on typed edges (plants)",
+    "Oasis foragers + Transcriber (fish); relay isolate/recombine (cleaner fish)",
+    "Levy / load / temperature bookkeeping (sponge, homeostasis)",
+    "run until window partitions agree (Rand ≥ 0.97 three windows)",
+    "output: partitions and bond locks only; no conclusion about any person"
+   ]
+  },
+  {
+   "id": "peterson-sandbox",
+   "name": "Public-record sandbox (v1–v4)",
+   "repo": "oroboro-peterson-sandbox",
+   "mode": "logic-chain",
+   "sensitive": true,
+   "sources": [
+    {
+     "repo": "oroboro-peterson-sandbox",
+     "path": "v4-sandbox-current/scripts/analyze.py",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-peterson-sandbox/blob/main/v4-sandbox-current/scripts/analyze.py"
+    }
+   ],
+   "why": "Sensitive: real public criminal case. Structure and flow only.",
+   "cmd": "python3 v4-sandbox-current/scripts/analyze.py",
+   "chain": [
+    "variables ← quoted public-record items (kept in her repo)",
+    "verify each quote against saved source",
+    "all variables in one sandbox; concurrent Oroboro pipeline on shared state",
+    "mesh locks / frustrated bonds reported",
+    "no finding about guilt, innocence or any person"
+   ]
+  },
+  {
+   "id": "water-rights",
+   "name": "Colorado water-rights assistant",
+   "repo": "colorado-water-rights-assistant",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "colorado-water-rights-assistant",
+     "path": "server.py",
+     "lines": "1-40",
+     "url": "https://github.com/caitlynrandels-del/colorado-water-rights-assistant/blob/main/server.py#L1-L40"
+    },
+    {
+     "repo": "colorado-water-rights-assistant",
+     "path": "index.html",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/colorado-water-rights-assistant/blob/main/index.html"
+    }
+   ],
+   "why": "Needs her local Python proxy to reach the state DWR API (CORS).",
+   "cmd": "python3 server.py  then open http://localhost:8000",
+   "chain": [
+    "index.html form → /api/<path>",
+    "server.py proxy → Colorado DWR REST API",
+    "JSON → result table in page"
+   ]
+  },
+  {
+   "id": "visionrx",
+   "name": "VisionRx Guesstimate (visionOS)",
+   "repo": "VisionRxGuesstimate",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "VisionRxGuesstimate",
+     "path": "VisionRxGuesstimate/Models/PrescriptionModels.swift",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/VisionRxGuesstimate/blob/main/VisionRxGuesstimate/Models/PrescriptionModels.swift"
+    }
+   ],
+   "why": "Swift / visionOS; builds on a Mac with Xcode.",
+   "cmd": "oro xcode VisionRxGuesstimate && oro run",
+   "chain": [
+    "Landolt C acuity → threshold → Snellen / logMAR → rough sphere",
+    "blur match slider → second sphere estimate",
+    "astigmatism fan → rough axis",
+    "results stored locally per eye (demo, not medical advice)"
+   ]
+  },
+  {
+   "id": "relay-visionos",
+   "name": "Oroboro Relay visionOS + Swift",
+   "repo": "oroboro-relay",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "oroboro-relay",
+     "path": "OroboroRelayVisionOS.swift",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/oroboro-relay/blob/main/OroboroRelayVisionOS.swift"
+    }
+   ],
+   "why": "Swift / visionOS.",
+   "cmd": "oro xcode swift/ && oro run",
+   "chain": [
+    "same pipeline as oroboro-core.js, rendered as a visionOS companion"
+   ]
+  },
+  {
+   "id": "unified-index",
+   "name": "Oroboro Unified System index + lexicon",
+   "repo": "Oroboro-Unified-System",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "Oroboro-Unified-System",
+     "path": "ALL_REPOSITORIES.md",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/Oroboro-Unified-System/blob/main/ALL_REPOSITORIES.md"
+    },
+    {
+     "repo": "Oroboro-Unified-System",
+     "path": "lexicon",
+     "lines": "",
+     "url": "https://github.com/caitlynrandels-del/Oroboro-Unified-System/blob/main/lexicon"
+    }
+   ],
+   "why": "Documentation and lexicon; no runnable logic beyond its index page.",
+   "chain": [
+    "lexicon term → system → repository",
+    "chats/ and publications/ are records, not code"
+   ]
+  },
+  {
+   "id": "clinical-platform",
+   "name": "Oro Clinical Simulation Platform (agent-based infection model)",
+   "repo": "Simulation-Platform-ORO-",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "Simulation-Platform-ORO-",
+     "path": "Clinical Platform",
+     "lines": "309-520",
+     "url": "https://github.com/caitlynrandels-del/Simulation-Platform-ORO-/blob/main/Clinical%20Platform#L309-L520"
+    }
+   ],
+   "why": "FastAPI server (Python); her 3-D interface page loads three.js from a CDN.",
+   "cmd": "pip install fastapi uvicorn && python3 \"Clinical Platform\"",
+   "chain": [
+    "OroboroEngine(size=300) → Patients (synthetic agents)",
+    "step: Patient.move → RiskEngine.evaluate → Transmission.chance → Resources.update",
+    "log events, telemetry() → visual_agents() for the 3-D view"
+   ]
+  },
+  {
+   "id": "paradox-engine",
+   "name": "Paradox Engine (OroboroSmartMatrix)",
+   "repo": "Paradox-Engine-via-Oroboro",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "Paradox-Engine-via-Oroboro",
+     "path": "Paradox Engine CellCELL",
+     "lines": "1-60",
+     "url": "https://github.com/caitlynrandels-del/Paradox-Engine-via-Oroboro/blob/main/Paradox%20Engine%20CellCELL#L1-L60"
+    }
+   ],
+   "why": "React component source (JSX) with no build setup in the repo.",
+   "chain": [
+    "OroboroSmartMatrix state → React artifact renders matrix cells",
+    "user paradox input → matrix update → render"
+   ]
+  },
+  {
+   "id": "sky-oasis-unity",
+   "name": "Sky OASIS ULTIMATE (C# reasoning core)",
+   "repo": "sky-ari-ai",
+   "mode": "logic-chain",
+   "sources": [
+    {
+     "repo": "sky-ari-ai",
+     "path": "sky-ari-OASIS-ULTIMATE/CognitiveReasoningCore_REAL.cs",
+     "lines": "1-200",
+     "url": "https://github.com/caitlynrandels-del/sky-ari-ai/blob/main/sky-ari-OASIS-ULTIMATE/CognitiveReasoningCore_REAL.cs#L1-L200"
+    }
+   ],
+   "why": "C# for Unity / .NET; calls an external LLM client.",
+   "chain": [
+    "Initialize(model, instructions)",
+    "salience (Oasis) map → CognitiveReasoningCore decides",
+    "MetaToolsAndHomeostasis regulates threshold",
+    "OroboroDecisionEngineLLM → action"
+   ]
+  }
+ ],
+ "apps": [
+  {
+   "repo": "AegisMesh",
+   "path": "sky-logistics-app/index.html",
+   "name": "Sky Logistics mesh (AegisMesh)",
+   "extra": [
+    "sky-logistics-app/app.js",
+    "sky-logistics-app/styles.css"
+   ],
+   "blob": "https://github.com/caitlynrandels-del/AegisMesh/blob/main/sky-logistics-app/index.html"
+  },
+  {
+   "repo": "Orroboro-Wildfire-Sim-3D-Spatial-",
+   "path": "Oroboro-Wildfire-3D-Spatial.html",
+   "name": "Wildfire 3D ember ecology",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/Orroboro-Wildfire-Sim-3D-Spatial-/blob/main/Oroboro-Wildfire-3D-Spatial.html"
+  },
+  {
+   "repo": "BROADWAY-PROJECTION-MASTER",
+   "path": "Broadway Projection Master",
+   "name": "Broadway Projection Master",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/BROADWAY-PROJECTION-MASTER/blob/main/Broadway Projection Master"
+  },
+  {
+   "repo": "Full-Interactive-React-App-Firefly-Edition-",
+   "path": "Firefly ORB React Mini",
+   "name": "Firefly ORB React Mini",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/Full-Interactive-React-App-Firefly-Edition-/blob/main/Firefly ORB React Mini"
+  },
+  {
+   "repo": "OpenSourceDATASim",
+   "path": "DataSim",
+   "name": "DataSim (clinical sim visual demo)",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/OpenSourceDATASim/blob/main/DataSim"
+  },
+  {
+   "repo": "The-Live-Rig-Power-Play",
+   "path": "Etulosba-Supreme-Midi-Visualizer.html",
+   "name": "Live Rig MIDI visualizer",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/The-Live-Rig-Power-Play/blob/main/Etulosba-Supreme-Midi-Visualizer.html"
+  },
+  {
+   "repo": "Oroboro_Auto",
+   "path": "oroboro-netlify-drop/index.html",
+   "name": "Oroboro Auto service lane",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/Oroboro_Auto/blob/main/oroboro-netlify-drop/index.html"
+  },
+  {
+   "repo": "Wattson-Widget",
+   "path": "index.html",
+   "name": "Wattson widget",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/Wattson-Widget/blob/main/index.html"
+  },
+  {
+   "repo": "wii",
+   "path": "index.html",
+   "name": "wii",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/wii/blob/main/index.html"
+  },
+  {
+   "repo": "O.W.L.S",
+   "path": ".html",
+   "name": "O.W.L.S",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/O.W.L.S/blob/main/.html"
+  },
+  {
+   "repo": "DnD_Widget_ChatGPT",
+   "path": "indelx.html",
+   "name": "DnD widget",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/DnD_Widget_ChatGPT/blob/main/indelx.html"
+  },
+  {
+   "repo": "dnd_ar_widget",
+   "path": "Hedwig.html",
+   "name": "Hedwig (DnD AR widget)",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/dnd_ar_widget/blob/main/Hedwig.html"
+  },
+  {
+   "repo": "Oroboro-Widgets-KISS-Style-...",
+   "path": "MetaWidget.html",
+   "name": "KISS MetaWidget",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/Oroboro-Widgets-KISS-Style-.../blob/main/MetaWidget.html"
+  },
+  {
+   "repo": "Oroboro-Widgets-KISS-Style-...",
+   "path": "Index.html",
+   "name": "KISS widget",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/Oroboro-Widgets-KISS-Style-.../blob/main/Index.html"
+  },
+  {
+   "repo": "ORB",
+   "path": "ORB/Index.html",
+   "name": "ORB Logico",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/ORB/blob/main/ORB/Index.html"
+  },
+  {
+   "repo": "ORB",
+   "path": "ORB/SproutLab.html",
+   "name": "ORB SproutLab",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/ORB/blob/main/ORB/SproutLab.html"
+  },
+  {
+   "repo": "ORB",
+   "path": "ORB/CreativeStudio.html",
+   "name": "ORB Creative Studio",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/ORB/blob/main/ORB/CreativeStudio.html"
+  },
+  {
+   "repo": "sky-ari-ai",
+   "path": "Sky-Ari-Oasis-Roadmap.html",
+   "name": "Sky-Ari Oasis roadmap",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/sky-ari-ai/blob/main/Sky-Ari-Oasis-Roadmap.html"
+  },
+  {
+   "repo": "oroboro-relay",
+   "path": "index.html",
+   "name": "Oroboro Relay page",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/oroboro-relay/blob/main/index.html"
+  },
+  {
+   "repo": "oroboro-relay",
+   "path": "metastasis-sim/index.html",
+   "name": "Relay metastasis sim page",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/oroboro-relay/blob/main/metastasis-sim/index.html"
+  },
+  {
+   "repo": "Oroboro-Unified-System",
+   "path": "index.html",
+   "name": "Unified System index",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/Oroboro-Unified-System/blob/main/index.html"
+  },
+  {
+   "repo": "Simulation-Platform-ORO-",
+   "path": "Oro Clinical Interface",
+   "name": "Oro Clinical 3-D interface (three.js CDN)",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/Simulation-Platform-ORO-/blob/main/Oro Clinical Interface"
+  },
+  {
+   "repo": "Oroboro",
+   "path": "⬇️-Download-Oroboro_For_My_Daughters.html",
+   "name": "Oroboro For My Daughters",
+   "extra": [],
+   "blob": "https://github.com/caitlynrandels-del/Oroboro/blob/main/⬇️-Download-Oroboro_For_My_Daughters.html"
+  }
+ ]
+}
