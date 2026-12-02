@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Oroboro">
+<meta name="theme-color" content="#05070b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<title>Oroboro Launcher</title>
+<style>
+:root{--bg:#05070b;--card:#0e131c;--card2:#141b27;--line:#222c3b;--tx:#e8eef7;--mut:#8b98ab;--acc:#36c5ff;--ok:#3ddc97;--warn:#ffb347;--bad:#ff6b6b;--pur:#b48cff}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;overflow-x:hidden;background:var(--bg);color:var(--tx);font:15px/1.4 -apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,sans-serif}
+body{padding:env(safe-area-inset-top) 0 calc(76px + env(safe-area-inset-bottom))}
+header{padding:12px 14px 6px;display:flex;align-items:center;gap:10px}
+.logo{width:34px;height:34px;border-radius:50%;background:radial-gradient(circle at 50% 50%,#fff 0 18%,#36c5ff 19% 32%,transparent 33%),#0b1220;box-shadow:0 0 18px #36c5ff55}
+h1{font-size:19px;margin:0;font-weight:650;letter-spacing:.2px}
+.sub{font-size:12px;color:var(--mut)}
+.chip{font-size:11px;padding:3px 8px;border-radius:99px;border:1px solid var(--line);color:var(--mut);white-space:nowrap}
+.wrap{padding:0 14px}
+#q{width:100%;padding:11px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--tx);font-size:16px;outline:none}
+#q:focus{border-color:var(--acc)}
+.foryou{margin:10px 0;padding:12px;border-radius:14px;background:linear-gradient(135deg,#0f2233,#121a2a);border:1px solid #1e3a52}
+.foryou b{font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.btn{appearance:none;border:1px solid var(--line);background:var(--card2);color:var(--tx);padding:9px 13px;border-radius:11px;font-size:14px;font-weight:550}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#001522}
+.btn.s{padding:6px 10px;font-size:12.5px}
+.btn:active{transform:scale(.97)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 8px}
+.tab{padding:7px 12px;border-radius:99px;border:1px solid var(--line);color:var(--mut);font-size:13.5px;background:transparent}
+.tab.on{background:var(--tx);color:#000;border-color:var(--tx)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:11px;min-height:118px;display:flex;flex-direction:column;gap:5px;position:relative}
+.card:active{background:var(--card2)}
+.card .nm{font-weight:600;font-size:14px;line-height:1.25}
+.card .rp{font-size:11px;color:var(--mut);word-break:break-all}
+.card .st{font-size:11.5px;color:var(--mut);margin-top:auto;display:flex;gap:6px;align-items:center}
+.dot{width:8px;height:8px;border-radius:50%;background:#4a5568;flex:none}
+.dot.run{background:var(--warn);animation:p 1s infinite}.dot.done{background:var(--ok)}.dot.err{background:var(--bad)}
+@keyframes p{50%{opacity:.3}}
+.bd{font-size:10px;font-weight:700;letter-spacing:.4px;padding:2px 6px;border-radius:6px;align-self:flex-start;text-transform:uppercase}
+.b-live-verbatim{background:#0f3d2b;color:#5ff0b0}.b-live-port{background:#10324a;color:#7fd3ff}.b-live-pyodide{background:#3a2a0e;color:#ffcf7a}.b-logic-chain{background:#2c2140;color:#cdb2ff}.b-app{background:#30202a;color:#ff9fc8}
+.fav{position:absolute;top:9px;right:10px;font-size:12px;color:var(--warn)}
+.sec{font-size:12px;color:var(--mut);text-transform:uppercase;letter-spacing:.6px;margin:14px 0 6px}
+.list .it{padding:10px 2px;border-bottom:1px solid var(--line);display:flex;gap:8px;align-items:flex-start}
+.list .it .p{flex:1;min-width:0;word-break:break-all;font-size:13.5px}
+.list .it .m{font-size:11.5px;color:var(--mut)}
+.flag{font-size:10.5px;color:var(--warn);border:1px solid #5a4320;border-radius:6px;padding:1px 5px;white-space:nowrap}
+select,input[type=number],input[type=text].f{background:var(--card);color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:8px 9px;font-size:16px;max-width:100%}
+pre{background:#03060a;border:1px solid var(--line);border-radius:12px;padding:10px;font:12px/1.45 ui-monospace,Menlo,monospace;white-space:pre-wrap;word-break:break-word;max-height:46vh;overflow:auto;margin:8px 0}
+.sheet{position:fixed;inset:0;background:#000a;display:none;z-index:20}
+.sheet.on{display:block}
+.panel{position:absolute;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;background:#0a0f17;border-top:1px solid var(--line);border-radius:18px 18px 0 0;padding:14px 14px calc(18px + env(safe-area-inset-bottom))}
+.grab{width:40px;height:4px;border-radius:4px;background:#334;margin:0 auto 10px}
+.panel h2{font-size:18px;margin:6px 0 4px}
+.kv{font-size:12.5px;color:var(--mut)}
+.kv a{color:var(--acc)}
+a{color:var(--acc)}
+.chain li{margin:3px 0;font:12.5px/1.4 ui-monospace,Menlo,monospace;color:#cdd6e4}
+.chain li.on{color:var(--warn)}
+.note{font-size:12px;color:var(--mut);border-left:3px solid var(--pur);padding:4px 8px;margin:8px 0}
+.warnnote{border-left-color:var(--warn)}
+.drawer{position:fixed;left:0;right:0;bottom:0;z-index:15;background:#0a0f17ee;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:9px 14px calc(9px + env(safe-area-inset-bottom))}
+.drawer .hd{display:flex;align-items:center;gap:8px;font-size:13.5px}
+.drawer .hd .t{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.drawer .body{display:none;max-height:52vh;overflow:auto;margin-top:8px}
+.drawer.open .body{display:block}
+.met{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:8px 0}
+.met div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:7px 9px;font-size:11.5px;color:var(--mut)}
+.met b{display:block;font-size:15px;color:var(--tx);font-weight:600}
+.frame{position:fixed;inset:0;z-index:30;background:#000;display:none;flex-direction:column}
+.frame.on{display:flex}
+.frame .bar{display:flex;gap:8px;align-items:center;padding:calc(8px + env(safe-area-inset-top)) 10px 8px;background:#0a0f17;border-bottom:1px solid var(--line);font-size:13px}
+.frame iframe{flex:1;border:0;background:#fff;width:100%}
+mark{background:#ffb34755;color:inherit}
+.sres{background:var(--card);border:1px solid var(--line);border-radius:12px;margin:8px 0;padding:4px 10px;display:none}
+.sres.on{display:block}
+.svgbox svg{width:100%;height:auto;background:#03060a;border-radius:10px;border:1px solid var(--line)}
+.hide{display:none!important}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo"></div>
+  <div style="flex:1;min-width:0"><h1>Oroboro Launcher</h1><div class="sub" id="hsub">your systems, running in the background</div></div>
+  <span class="chip" id="lchip">learning on-device</span>
+</header>
+<div class="wrap">
+  <input id="q" type="search" placeholder="Search systems, apps, study files…" autocomplete="off">
+  <div class="sres" id="sres"></div>
+  <div class="foryou" id="foryou"></div>
+  <div class="tabs" id="tabs"></div>
+  <div id="view"></div>
+</div>
+<div class="drawer" id="drawer"><div class="hd" id="dhd"><span class="dot" id="ddot"></span><span class="t" id="dtitle">Results</span><button class="btn s" id="dtog">Results ▲</button></div><div class="body" id="dbody"></div></div>
+<div class="sheet" id="sheet"><div class="panel" id="panel"></div></div>
+<div class="frame" id="frame"><div class="bar"><button class="btn s" id="fclose">✕ Close</button><span id="ftitle" style="flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap"></span><a id="fgh" class="btn s" target="_blank" rel="noopener">GitHub</a></div><iframe id="ifr" sandbox="allow-scripts allow-pointer-lock" referrerpolicy="no-referrer"></iframe></div>
+<script>
+"use strict";
+/* Oroboro Launcher widget v2. UI, learning, registry and glue written by Grok Bot executor (2 Dec 2026).
+   Her code: see HER_SRC (verbatim) and the ports marked PORT. Speculative modeling only. */
+const D=/*__SPORTS__*/null;
+const REG=/*__REG__*/null;
+const DATA=/*__DATA__*/null;
+const HER_SRC=/*__HER__*/null;
+const SPORTS=["NHL","NBA","NFL","MLB","Soccer"];
+const GH="https://github.com/caitlynrandels-del/", RAW="https://raw.githubusercontent.com/caitlynrandels-del/";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const enc=p=>p.split("/").map(encodeURIComponent).join("/");
+const fmtB=b=>b>1048576?(b/1048576).toFixed(1)+" MB":b>1024?(b/1024).toFixed(0)+" KB":b+" B";
+const sleep=ms=>new Promise(r=>setTimeout(r,ms));
+/* ===== sports engine: JS port (executor) of her ChunkGrid.locate, diffuse_step, Oasis gate, Relay damper ===== */
+/*__ENGINE__*/
+const f6=x=>x.toFixed(6);
+/* ===== HER CODE, verbatim (loaded from HER_SRC strings, see build_widget.py) ===== */
+const HER={
+ relay(){return new Function(HER_SRC.relay+"\nreturn {OroboroNexus,OroboroTranscriber,OroboroDictator,OroboroLevy,OroboroGenesis,OroboroRelationalSim,OroboroPipeline};")();},
+ orb(){return new Function(HER_SRC.orb+"\nreturn OroboroMind;")();},
+ particle(){return new Function(HER_SRC.particle+"\nreturn SimulationEngine;")();},
+ track(THREE){return new Function("THREE",HER_SRC.track+"\nreturn OroboroTrackGenerator;")(THREE);},
+ os(console,setTimeout){return new Function("console","setTimeout",HER_SRC.os.replace(/^#!.*\n/,""))(console,setTimeout);}
+};
+/* ===== PORT: SignalField (Gene Expression Particle Engine, lines 3-30) ===== */
+class SignalField{constructor(res=100){this.res=res;this.activator=new Float64Array(res*res);this.repressor=new Float64Array(res*res);this.diff_a=0.15;this.diff_r=0.25;this.decay_a=0.02;this.decay_r=0.015;}
+ emit(x,y,amount,signal_type){const r=this.res,ix=Math.trunc(Math.min(Math.max(x/100*r,0),r-1)),iy=Math.trunc(Math.min(Math.max(y/100*r,0),r-1));if(signal_type==="ACTIVATOR")this.activator[ix*r+iy]+=amount;else this.repressor[ix*r+iy]+=amount;}
+ diffuse(){const r=this.res;const step=(f,diff,decay)=>{const o=new Float64Array(r*r);for(let i=0;i<r;i++)for(let j=0;j<r;j++){const avg=(f[((i-1+r)%r)*r+j]+f[((i+1)%r)*r+j]+f[i*r+(j-1+r)%r]+f[i*r+(j+1)%r])/4;o[i*r+j]=f[i*r+j]*(1-decay-diff)+avg*diff;}return o;};
+  this.activator=step(this.activator,this.diff_a,this.decay_a);this.repressor=step(this.repressor,this.diff_r,this.decay_r);}}
+/* ===== PORT: nacl_polarity_mesh.py (oroboro-relay, lines 1-85) ===== */
+const NaCl=(()=>{class IonicOrigin{constructor(){this.Na=+1;this.Cl=-1;this.weight=Infinity;}}
+ class Edge{constructor(a,b,ca,cb){this.node_a=a;this.node_b=b;this.charge_a=ca;this.charge_b=cb;this.locked=false;this.state="open";this.weight=0.0;}get opposite_charge(){return this.charge_a*this.charge_b<0;}}
+ class Mesh{constructor(nodes,edges){this.nodes=nodes;this.edges=edges;}
+  process_polarities(){for(const e of this.edges){if(e.opposite_charge){e.locked=true;e.state="membrane_lock";}else e.state="open";}}
+  apply_levy(periodic_grounded=true){const w=periodic_grounded?0.999:0.25;for(const e of this.edges)e.weight=w;}
+  consensus(){return this.edges.filter(e=>e.locked);} flip_all(){for(const e of this.edges){e.charge_a*=-1;e.charge_b*=-1;}} re_stabilize(){this.process_polarities();}}
+ const Nexus={log:edges=>`[Nexus] ${edges.length} locked edges`},Transcriber={write:msg=>`[Transcriber] ${msg}`};
+ function run(invert=false,trace){const origin=new IonicOrigin();const nodes=["Na0","Cl0","Na1","Na2"];
+  const edges=[new Edge("Na0","Cl0",origin.Na,origin.Cl),new Edge("Na0","Na1",origin.Na,origin.Na),new Edge("Cl0","Na2",origin.Cl,origin.Na)];
+  const mesh=new Mesh(nodes,edges);mesh.process_polarities();mesh.apply_levy();let cons=mesh.consensus();
+  if(invert){mesh.flip_all();mesh.re_stabilize();cons=mesh.consensus();}
+  if(trace)edges.forEach(e=>trace.push(`${e.node_a}(${e.charge_a>0?"+":"−"}) — ${e.node_b}(${e.charge_b>0?"+":"−"})  ${e.state}  weight ${e.weight}`));
+  return Transcriber.write(Nexus.log(cons));}
+ return{run};})();
+/* ===== PORT: State-Engine-Interface engine/state.py, particle.py, World.py ===== */
+const SE=(()=>{class StateMachine{constructor(s="IDLE"){this.state=s;this.timer=0;this.transitions={};}
+  add_transition(f,t,c){(this.transitions[f]=this.transitions[f]||[]).push({to:t,condition:c});}
+  update(entity,ctx){this.timer+=1;for(const t of this.transitions[this.state]||[]){if(t.condition(entity,ctx)){const o=this.state;this.state=t.to;this.timer=0;return[o,this.state];}}return[null,null];}}
+ class Particle{constructor(id,x,y,metadata){this.id=id;this.x=+x;this.y=+y;this.velocity=[0,0];this.metadata=metadata||{};this.fsm=new StateMachine("IDLE");this.timer=0;this.memory=[];this.radius=15.0;}
+  set_position(x,y){this.x=+x;this.y=+y;} set_velocity(dx,dy){this.velocity=[+dx,+dy];}
+  observe(ns){const out=[];for(const n of ns){if(n.id===this.id)continue;const d=Math.hypot(this.x-n.x,this.y-n.y);if(d<=this.radius)out.push([n,d]);}return out;}
+  evaluate(context,nearby,log){this.memory.push({time:Date.now()/1000,state:this.fsm.state,x:Math.round(this.x*100)/100,y:Math.round(this.y*100)/100,nearby_count:nearby.length});if(this.memory.length>100)this.memory.shift();
+   const [o,n]=this.fsm.update(this,{context,nearby});if(n&&log)log(`[FSM] Entity ${String(this.id).padStart(4,"0")} transitioned: ${o} -> ${n}`);}
+  update(b=[1000,1000]){this.x+=this.velocity[0];this.y+=this.velocity[1];const[mx,my]=b;if(!(0<=this.x&&this.x<=mx)){this.velocity[0]*=-1;this.x=Math.max(0,Math.min(mx,this.x));}if(!(0<=this.y&&this.y<=my)){this.velocity[1]*=-1;this.y=Math.max(0,Math.min(my,this.y));}this.timer+=1;}}
+ class World{constructor(w=1000,h=1000){this.width=w;this.height=h;this.particles=[];this.tick_count=0;this.global_metrics={};}
+  add_particle(p){this.particles.push(p);} step(context,log){const ctx=context||{};for(const p of this.particles){const nb=p.observe(this.particles);p.evaluate(ctx,nb,log);}for(const p of this.particles)p.update([this.width,this.height]);this.tick_count+=1;}
+  get_state_snapshot(){return{tick:this.tick_count,particle_count:this.particles.length,particles:this.particles.map(p=>({id:p.id,x:p.x,y:p.y,state:p.fsm.state,metadata:p.metadata}))};}}
+ return{StateMachine,Particle,World};})();
+/* ===== learning (on-device only: localStorage; no model training, nothing leaves the phone) ===== */
+const LK="oroboro.widget.learn.v2";
+const L0=()=>({runs:{},last:{},params:{},trans:{},lastId:null,sports:{},games:{},hours:{},opens:0,searches:{},history:[],taps:{}});
+let LS=(()=>{try{return Object.assign(L0(),JSON.parse(localStorage.getItem(LK)||"{}"));}catch(e){return L0();}})();
+let PERSIST=true;function save(){try{localStorage.setItem(LK,JSON.stringify(LS));}catch(e){PERSIST=false;}}
+const DAY=864e5;
+function score(id){const n=LS.runs[id]||0;if(!n)return 0;return n*Math.pow(.5,(Date.now()-(LS.last[id]||0))/(7*DAY))+(LS.taps[id]||0)*.2;}
+function learnRun(id,params,summary){LS.runs[id]=(LS.runs[id]||0)+1;LS.last[id]=Date.now();if(params)LS.params[id]=params;
+ if(LS.lastId&&LS.lastId!==id){const t=LS.trans[LS.lastId]=LS.trans[LS.lastId]||{};t[id]=(t[id]||0)+1;}LS.lastId=id;
+ const h=new Date().getHours();LS.hours[h]=(LS.hours[h]||0)+1;
+ if(id==="sports-engine"&&params){LS.sports[params.sport]=(LS.sports[params.sport]||0)+1;LS.games[params.game]=(LS.games[params.game]||0)+1;}
+ LS.history.unshift({id,ts:Date.now(),s:summary||""});LS.history=LS.history.slice(0,30);save();}
+function topKey(o){let b=null,v=-1;for(const k in o)if(o[k]>v){v=o[k];b=k;}return b;}
+const SYS=REG.systems, SYSM=Object.fromEntries(SYS.map(s=>[s.id,s]));
+const AUTO_OK=s=>s.mode==="live-verbatim"||s.mode==="live-port";
+function suggestNext(){const t=LS.lastId&&LS.trans[LS.lastId];if(t){const k=topKey(t);if(k&&SYSM[k])return{id:k,why:`you usually run this after ${SYSM[LS.lastId].name}`};}
+ const ranked=SYS.filter(s=>s.id!==LS.lastId).map(s=>[s,score(s.id)]).sort((a,b)=>b[1]-a[1]);
+ if(ranked[0]&&ranked[0][1]>0)return{id:ranked[0][0].id,why:"one of your most-run systems"};
+ const fresh=SYS.find(s=>AUTO_OK(s)&&!LS.runs[s.id]&&s.id!==LS.lastId);return fresh?{id:fresh.id,why:"you haven't tried this one yet"}:{id:"relay-core",why:"core pipeline"};}
+function autoPick(){const ranked=SYS.filter(AUTO_OK).map(s=>[s.id,score(s.id)]).sort((a,b)=>b[1]-a[1]);return ranked[0]&&ranked[0][1]>0?ranked[0][0]:"sports-engine";}
+/* ===== state ===== */
+const ST={};SYS.forEach(s=>ST[s.id]={status:"idle",last:""});
+let TAB="systems",FILTER="all",RUNS=[];
+/* ===== runners: each returns {lines, mets?, svg?} ===== */
+function PRM(s){return Object.assign({},s.params||{},LS.params[s.id]||{});}
+const R={};
+R["sports-engine"]=async(p,out)=>{const sp=D[p.sport]?p.sport:"NHL",sd=D[sp];const g=sd.g.find(x=>x.id===p.game)||sd.g[0];p.sport=sp;p.game=g.id;
+ out(`$ oro run --sport ${sp.toLowerCase()} --game ${g.id}`);out(`${g.d} · ${g.t} · final ${g.f}`);
+ const r=simulate(sd,g),pa=parity(r,g);
+ out(`[1/6] ISOLATE  ${r.ev.length} scoring events → chunk grid ${r.spec.nx}×${r.spec.nz}`);await sleep(120);
+ out(`[2/6] REDUCE   R1 centroid carry every ${P.sector} min`);await sleep(120);
+ out(`[3/6] PROCESS  Oasis gates commit/buffer/recycle = ${r.gates.join("/")}; diffusion D=.15 decay=.02`);await sleep(120);
+ out(`[4/6] RECONCILE worst R0↔R1 residual ${f6(r.worst)} at min ${r.wm}`);await sleep(120);
+ out(`[5/6] RECOMBINE peak east-cone E ${f6(r.pk)} at min ${r.pkm}`);await sleep(120);
+ out(`[6/6] OBSERVABLE ${r.coh?"COHERENT":"NOT COHERENT"} (limit ${f6(r.lim)})`);
+ out(`parity vs Python reference: ${pa.ok?"MATCH":"MISMATCH"} (Δpeak ${pa.dPk.toExponential(1)})`);
+ return{mets:[["Peak E",f6(r.pk),"min "+r.pkm],["Residual",f6(r.worst),"min "+r.wm],["Relay limit",f6(r.lim),""],["Equivalence",r.coh?"COHERENT":"NOT",""]],sum:`${sp} ${g.id}: peak ${r.pk.toFixed(4)} @${r.pkm}, ${r.coh?"coherent":"not coherent"}`,svg:spark(r.E,r.RE)};};
+function spark(a,b){const W=340,H=90,mx=Math.max(...a,...b)||1,pt=s=>s.map((v,i)=>`${(i/(s.length-1)*W).toFixed(1)},${(H-4-v/mx*(H-10)).toFixed(1)}`).join(" ");
+ return `<svg viewBox="0 0 ${W} ${H}"><polyline fill="none" stroke="#36c5ff" stroke-width="2" points="${pt(a)}"/><polyline fill="none" stroke="#ffb347" stroke-dasharray="4 3" stroke-width="1.5" points="${pt(b)}"/><text x="6" y="12" fill="#8b98ab" font-size="10">full field R0 (blue) vs reduced R1 (amber)</text></svg>`;}
+R["relay-core"]=async(p,out)=>{const M=HER.relay();const pl=new M.OroboroPipeline({alpha:+p.alpha,gain:+p.gain,restLevy:+p.restLevy,pressureLimit:+p.pressureLimit});
+ const fl={ZDV:40,ZLC:30,ZAB:25};for(const k in fl)pl.nexus.register(k,{status:"ok",flights:fl[k]});
+ const radio=[["ZDV routine handoff"],["mayday ZDV degraded","router flood alert"],["pan pan ZLC","isolate ZDV"],["ZAB routine"],["emergency ZAB","alert"],["all clear"]];
+ const drift=t=>t===1||t===2?{ZDV:{flights:31,status:"ok"}}:t===4?{ZAB:{flights:19,status:"ok"}}:{};
+ out("$ new OroboroPipeline(…) // her oroboro-core.js, verbatim");let iso=0,coh=0,last;
+ for(let t=0;t<+p.ticks;t++){const s=pl.tick(radio[t%radio.length],drift(t%radio.length));last=s;if(s.isolated)iso++;if(s.coherent)coh++;
+  out(`tick ${s.tick}  pulse ${s.pulse}  pressure ${s.pressure.toFixed(3)}  limit ${s.limit.toFixed(3)}  ${s.coherent?"COHERENT":"isolate "+s.isolated}  flights ${s.observable.totalFlights}`);await sleep(90);}
+ out(`chronicle ${pl.transcriber.chronicles.length} entries · Levy total ${pl.levy.totalWeight} · Genesis "${last.genesis}"`);
+ return{mets:[["Ticks",p.ticks,""],["Coherent",coh,"ticks"],["Isolations",iso,""],["Levy total",pl.levy.totalWeight,""]],sum:`${p.ticks} ticks, ${iso} isolations, Levy ${pl.levy.totalWeight}`};};
+R["orb-mind"]=async(p,out)=>{const OroboroMind=HER.orb();const m=new OroboroMind();
+ const ev=[{kind:"move"},{kind:"interaction",detail:"firefly"},{kind:"discovery",detail:"mason jar"},{kind:"move"},{kind:"interaction",detail:"ORB"},{kind:"discovery",detail:"lantern"},{kind:"rest"},{kind:"discovery",detail:"key"}];
+ let prev=null;for(let i=0;i<+p.events;i++){const e=ev[i%ev.length];const pe=m.perceive(e),me=m.interpret(pe);m.remember(me);m.updateState({objectId:e.detail,location:e.kind==="move"?"Path "+(i+1):undefined});if(prev)m.connect(prev,me.concept,"then");prev=me.concept;
+  out(`${e.kind}${e.detail?" ("+e.detail+")":""} → intent ${me.intent}, mood ${me.mood}, action "${me.action}"`);await sleep(80);}
+ const r=m.reflect();out(`reflect → ${r} · state "${m.state}" · links ${m.links.length} · objects ${m.discoveredObjects.size}`);
+ return{mets:[["Memories",m.memory.length,""],["Links",m.links.length,""],["Objects",m.discoveredObjects.size,""],["Thought",m.currentThought,""]],sum:`${m.memory.length} traces, thought "${m.currentThought}"`};};
+R["particle-engine"]=async(p,out)=>{const SimulationEngine=HER.particle();const e=new SimulationEngine({maxIdleDuration:+p.maxIdleDuration,pullingDuration:+p.pullingDuration,explodingDuration:+p.explodingDuration,particleCount:+p.particleCount});
+ const dt=1/60;let st=e.state,mx=0,trans=0,ser=[];out(`t=0.00s state ${st}`);
+ for(let i=0;i<+p.seconds*60;i++){e.tick(dt);mx=Math.max(mx,e.particles.length);if(i%6===0)ser.push(e.particles.length);if(e.state!==st){trans++;out(`t=${((i+1)*dt).toFixed(2)}s ${st} → ${e.state} · core scale ${e.coreScale.toFixed(3)} · particles ${e.particles.length}`);st=e.state;}}
+ const prey=e.particles.filter(q=>q.type==="prey").length;out(`end: ${e.particles.length} particles alive (${prey} prey, ${e.particles.length-prey} predator)`);
+ return{mets:[["Transitions",trans,""],["Peak particles",mx,""],["Alive at end",e.particles.length,""],["Core scale",e.coreScale.toFixed(3),""]],sum:`${trans} transitions, peak ${mx} particles`,svg:spark(ser,ser.map(()=>0))};};
+R["oroboro-os"]=(p,out)=>new Promise(res=>{const sp=Math.max(1,+p.speed||10);let n=0;const con={log:(...a)=>{n++;out(a.map(x=>typeof x==="string"?x:JSON.stringify(x)).join(" "));}};
+ const st=(fn,ms)=>setTimeout(fn,ms/sp);HER.os(con,st);setTimeout(()=>res({mets:[["Log lines",n,""],["Speed","×"+sp,""]],sum:`booted, ${n} log lines`}),22*1500/sp+300);});
+R["track-generator"]=async(p,out)=>{class Vector3{constructor(x=0,y=0,z=0){this.x=x;this.y=y;this.z=z;}clone(){return new Vector3(this.x,this.y,this.z);}}
+ const G=HER.track({Vector3});const g=new G();const pts=g.generateTrack(+p.nodes);pts.forEach((v,i)=>out(`node ${i}: (${v.x.toFixed(1)}, ${v.y.toFixed(1)}, ${v.z.toFixed(1)})`));
+ const closed=pts.length>1&&pts[0].x===pts[pts.length-1].x;out(`loop closed back to origin sector: ${closed}`);
+ const b=g.bounds,W=340,H=200,sx=x=>((x-b.xMin)/(b.xMax-b.xMin)*W).toFixed(1),sz=z=>((z-b.zMin)/(b.zMax-b.zMin)*H).toFixed(1);
+ const svg=`<svg viewBox="0 0 ${W} ${H}"><polyline fill="none" stroke="#00f3ff" stroke-width="2" points="${pts.map(v=>sx(v.x)+","+sz(v.z)).join(" ")}"/>${pts.map(v=>`<circle cx="${sx(v.x)}" cy="${sz(v.z)}" r="3" fill="#ffb347"/>`).join("")}<text x="6" y="12" fill="#8b98ab" font-size="10">top-down x/z of the control loop</text></svg>`;
+ return{mets:[["Nodes",pts.length,"incl. closing point"],["Closed",closed?"yes":"no",""]],sum:`${pts.length} control points, closed ${closed}`,svg};};
+R["signalfield"]=async(p,out)=>{const f=new SignalField(+p.res);const A=+p.amount;f.emit(30,50,A,"ACTIVATOR");f.emit(70,50,A,"REPRESSOR");
+ for(let i=0;i<+p.steps;i++){f.diffuse();if(i%10===9||i===+p.steps-1){const sa=f.activator.reduce((a,b)=>a+b,0),sr=f.repressor.reduce((a,b)=>a+b,0);out(`step ${i+1}: activator mass ${sa.toFixed(4)} (expected ${(A*Math.pow(1-f.decay_a,i+1)).toFixed(4)}) · repressor ${sr.toFixed(4)} · peak A ${Math.max(...f.activator).toFixed(3)}`);await sleep(40);}}
+ const r=f.res,mx=Math.max(...f.activator,...f.repressor)||1,c=6;let cells="";for(let i=0;i<r;i++)for(let j=0;j<r;j++){const a=f.activator[i*r+j]/mx,q=f.repressor[i*r+j]/mx;if(a<.004&&q<.004)continue;cells+=`<rect x="${i*c}" y="${j*c}" width="${c}" height="${c}" fill="rgb(${Math.min(255,Math.round(255*Math.sqrt(q)))},${Math.round(120*Math.sqrt(a))},${Math.min(255,Math.round(255*Math.sqrt(a)))})"/>`;}
+ out("mass check: periodic diffusion conserves mass except decay, so activator = amount × (1−0.02)^steps");
+ return{mets:[["Grid",r+"×"+r,""],["Steps",p.steps,""]],sum:`${p.steps} steps on ${r}×${r}`,svg:`<svg viewBox="0 0 ${r*c} ${r*c}">${cells}</svg>`};};
+R["nacl-mesh"]=async(p,out)=>{const tr=[];const o=NaCl.run(p.invert===true||p.invert==="true",tr);tr.forEach(x=>out(x));out(o);const ok=o==="[Transcriber] [Nexus] 2 locked edges";
+ out(ok?"matches the box run of her Python file":"differs from the box run");return{mets:[["Output",o.replace("[Transcriber] ",""),""],["Matches Python",ok?"yes":"no",""]],sum:o};};
+R["state-engine"]=async(p,out)=>{const w=new SE.World(200,200);for(let i=0;i<+p.particles;i++){const q=new SE.Particle(i,Math.random()*200,Math.random()*200,{kind:i%2?"prey":"forager"});q.set_velocity(Math.random()*4-2,Math.random()*4-2);
+  q.fsm.add_transition("IDLE","NEAR",(e,c)=>c.nearby.length>0);q.fsm.add_transition("NEAR","IDLE",(e,c)=>c.nearby.length===0);w.add_particle(q);}
+ let n=0;const log=m=>{n++;if(n<=25)out(m);};for(let t=0;t<+p.steps;t++)w.step({},log);if(n>25)out(`… ${n-25} more transitions`);
+ const s=w.get_state_snapshot(),near=s.particles.filter(x=>x.state==="NEAR").length;out(`snapshot: tick ${s.tick}, ${s.particle_count} particles, ${near} NEAR`);
+ return{mets:[["Ticks",s.tick,""],["Transitions",n,""],["NEAR now",near,""]],sum:`${n} FSM transitions over ${s.tick} ticks`};};
+/* ===== Pyodide: her Python files fetched from GitHub and run unmodified (third-party runtime, MPL-2.0) ===== */
+let PY=null;
+async function pyodide(out){if(PY)return PY;out("loading Pyodide runtime (~10 MB, first time only) from cdn.jsdelivr.net …");
+ await new Promise((ok,no)=>{const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/pyodide/v0.26.4/full/pyodide.js";s.onload=ok;s.onerror=()=>no(new Error("could not load Pyodide (offline?)"));document.head.appendChild(s);});
+ PY=await loadPyodide();return PY;}
+async function runPy(s,p,out){const py=await pyodide(out);if(s.packages&&s.packages.length){out("loading "+s.packages.join(", ")+" …");await py.loadPackage(s.packages);}
+ const dir="/home/pyodide/"+s.repo;py.FS.mkdirTree(dir);
+ for(const f of s.files){const r=await fetch(RAW+s.repo+"/main/"+enc(f));if(!r.ok)throw new Error(f+" HTTP "+r.status);py.FS.writeFile(dir+"/"+f,await r.text());out("fetched "+s.repo+"/"+f);}
+ let buf=[];py.setStdout({batched:x=>{buf.push(x);out(x);}});py.setStderr({batched:x=>out("! "+x)});
+ const argv=[s.entry,...(s.argv||[]).map(a=>a.replace(/\{(\w+)\}/g,(m,k)=>p[k]))];
+ py.globals.set("ARGV",py.toPy(argv));py.globals.set("DIR",dir);
+ await py.runPythonAsync(`import sys, os, runpy\nos.chdir(DIR)\nsys.path.insert(0, DIR)\nsys.argv=list(ARGV)\nfor m in [k for k in list(sys.modules) if k in ('redstone','unified','life_chance','bridge')]: del sys.modules[m]\ntry:\n    runpy.run_path(ARGV[0], run_name='__main__')\nexcept SystemExit:\n    pass`);
+ return{mets:[["Output lines",buf.length,""],["Runtime","Pyodide",""]],sum:(buf[buf.length-1]||"done").slice(0,90)};}
+/* ===== logic chains (pseudo-code; not verified code) ===== */
+async function runChain(s,out,hl){out("logic chain (pseudo-code): stepping the recorded flow of "+s.repo+". This is not her code running.");
+ for(let i=0;i<s.chain.length;i++){hl(i);out(`→ ${s.chain[i]}`);await sleep(260);}hl(-1);
+ if(s.box_out)out("last recorded box run (2 Dec 2026):\n"+s.box_out);if(s.last)out("last recorded output: "+s.last);
+ if(s.cmd)out("run it for real on your computer:\n  "+s.cmd);return{mets:[["Steps",s.chain.length,""],["Mode","logic chain",""]],sum:"logic chain stepped"+(s.last?" · "+s.last.slice(0,60):"")};}
+/* ===== run orchestration ===== */
+async function run(id,params,auto){const s=SYSM[id];if(!s)return;if(ST[id].status==="running")return;const p=Object.assign(PRM(s),params||{});
+ ST[id].status="running";paint();const rec={id,name:s.name,lines:[],ts:Date.now(),auto:!!auto,status:"running"};RUNS.unshift(rec);RUNS=RUNS.slice(0,25);
+ const out=t=>{rec.lines.push(String(t));liveOut(id,rec);};drawer(rec);
+ try{let r;if(s.mode==="logic-chain")r=await runChain(s,out,i=>hlChain(id,i));else if(s.mode==="live-pyodide")r=await runPy(s,p,out);else r=await R[id](p,out);
+  rec.status="done";rec.r=r;ST[id]={status:"done",last:r.sum||"done"};learnRun(id,s.mode==="logic-chain"?null:p,r.sum);}
+ catch(e){rec.status="err";out("error: "+e.message);ST[id]={status:"err",last:e.message};}
+ drawer(rec);liveOut(id,rec);paint();}
+/* ===== UI ===== */
+const MODE_LABEL={"live-verbatim":"live · her code","live-port":"live · port","live-pyodide":"live · python","logic-chain":"logic chain","app":"app"};
+function badge(m){return `<span class="bd b-${m}">${MODE_LABEL[m]}</span>`;}
+function sortedSystems(){const ord={"live-verbatim":0,"live-port":1,"live-pyodide":2,"logic-chain":3};return SYS.filter(s=>FILTER==="all"||(FILTER==="live"?s.mode.startsWith("live")&&s.mode!=="live-pyodide":s.mode===FILTER)).slice().sort((a,b)=>score(b.id)-score(a.id)||ord[a.mode]-ord[b.mode]||a.name.localeCompare(b.name));}
+function paint(){const tabs=[["systems","Systems "+SYS.length],["data","Study data"],["apps","Apps "+REG.apps.length],["learned","What I learned"],["about","About"]];
+ $("#tabs").innerHTML=tabs.map(([k,l])=>`<button class="tab${TAB===k?" on":""}" data-tab="${k}">${l}</button>`).join("");
+ const v=$("#view");if(TAB==="systems")v.innerHTML=viewSystems();else if(TAB==="data")viewData(v);else if(TAB==="apps")v.innerHTML=viewApps();else if(TAB==="learned")v.innerHTML=viewLearned();else v.innerHTML=viewAbout();
+ paintForYou();}
+function viewSystems(){const c=REG.counts;const favs=new Set(SYS.map(s=>[s.id,score(s.id)]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]).slice(0,3).map(x=>x[0]));
+ const fl=[["all","All"],["live","Live"],["live-pyodide","Python"],["logic-chain","Logic chains"]].map(([k,l])=>`<button class="tab${FILTER===k?" on":""}" data-filter="${k}">${l}</button>`).join("");
+ return `<div class="row" style="margin-bottom:8px">${fl}</div><div class="grid">`+sortedSystems().map(s=>{const st=ST[s.id];return `<div class="card" data-open="${s.id}">${favs.has(s.id)?'<span class="fav">★</span>':""}${badge(s.mode)}<div class="nm">${esc(s.name)}</div><div class="rp">${esc(s.repo)}</div><div class="st"><span class="dot ${st.status==="running"?"run":st.status==="done"?"done":st.status==="err"?"err":""}"></span><span>${st.status==="idle"?(LS.runs[s.id]?"ran "+LS.runs[s.id]+"×":"idle"):esc(st.status==="running"?"running…":st.last).slice(0,60)}</span></div></div>`;}).join("")+`</div>
+ <p class="kv" style="margin-top:10px">${c["live-verbatim"]} run her JavaScript as-is · ${c["live-port"]} are faithful ports · ${c["live-pyodide"]} run her Python in the browser · ${c["logic-chain"]} are logic chains (pseudo-code, not verified code).</p>`;}
+function paintForYou(){const sg=suggestNext(),s=SYSM[sg.id];const a=window.__AUTO;
+ $("#foryou").innerHTML=`<div class="row" style="justify-content:space-between"><div style="min-width:0"><div class="sub">${a?`Autorun on open: <b>${esc(SYSM[a].name)}</b> · ${ST[a].status}`:"Ready"}</div><div style="margin-top:3px">Next: <b>${esc(s.name)}</b></div><div class="sub">${esc(sg.why)}</div></div><button class="btn p" data-run="${s.id}">Run</button></div>`;}
+function openSheet(id){const s=SYSM[id];LS.taps[id]=(LS.taps[id]||0)+1;save();const p=PRM(s);let form="";
+ if(id==="sports-engine"){const sp=D[p.sport]?p.sport:"NHL";form=`<div class="row"><select id="f_sport">${SPORTS.map(x=>`<option${x===sp?" selected":""}>${x}</option>`).join("")}</select><select id="f_game">${D[sp].g.map(g=>`<option value="${g.id}"${g.id===p.game?" selected":""}>${g.d} · ${esc(g.t)} · ${g.f}</option>`).join("")}</select></div>`;}
+ else if(s.mode!=="logic-chain")form=`<div class="row">`+Object.keys(p).map(k=>`<label class="kv">${k}<br><input class="f" type="${typeof p[k]==="boolean"?"text":"number"}" step="any" data-k="${k}" value="${p[k]}" style="width:92px"></label>`).join("")+`</div>`;
+ const src=s.sources.map(x=>`<a href="${x.url}" target="_blank" rel="noopener">${esc(x.repo)}/${esc(x.path)}${x.lines?" L"+x.lines:""}</a>`).join("<br>");
+ const chain=s.chain?`<div class="note">Logic chain (pseudo-code). Written by the executor from ${esc(s.repo)}; describes her system's flow; never verified code.${s.sensitive?" Structure only: no case content is shown here.":""}</div><ol class="chain" id="chain_${id}">${s.chain.map(c=>`<li>${esc(c)}</li>`).join("")}</ol>`:"";
+ $("#panel").innerHTML=`<div class="grab"></div>${badge(s.mode)}<h2>${esc(s.name)}</h2><div class="kv">repo <a href="${GH+s.repo}" target="_blank" rel="noopener">${esc(s.repo)}</a></div>
+ <p style="font-size:14px">${esc(s.what||"")}</p>${s.why?`<div class="note warnnote">${esc(s.why)}</div>`:""}${form}
+ <div class="row" style="margin:10px 0"><button class="btn p" id="go">${s.mode==="logic-chain"?"Step logic chain":"Run"}</button><button class="btn" id="closeS">Close</button></div>
+ <div id="sout"></div>${chain}
+ <div class="sec">Source</div><div class="kv">${src}</div>
+ ${s.glue?`<div class="sec">Glue (mine)</div><div class="kv">${esc(s.glue)}</div>`:""}
+ ${s.cmd?`<div class="sec">Run on my computer</div><pre>${esc(s.cmd)}</pre>`:""}
+ ${s.box_out?`<div class="sec">Last box run (2 Dec 2026)</div><pre>${esc(s.box_out)}</pre>`:""}${s.last?`<div class="sec">Last recorded output</div><div class="kv">${esc(s.last)}</div>`:""}${s.note?`<div class="kv">${esc(s.note)}</div>`:""}`;
+ $("#sheet").classList.add("on");$("#closeS").onclick=closeSheet;
+ const fs=$("#f_sport");if(fs)fs.onchange=()=>{const sp=fs.value;$("#f_game").innerHTML=D[sp].g.map(g=>`<option value="${g.id}">${g.d} · ${esc(g.t)} · ${g.f}</option>`).join("");};
+ $("#go").onclick=()=>{const q={};if(id==="sports-engine"){q.sport=$("#f_sport").value;q.game=$("#f_game").value;}else document.querySelectorAll("#panel input[data-k]").forEach(i=>{const k=i.dataset.k,o=(s.params||{})[k];q[k]=typeof o==="boolean"?i.value==="true":isNaN(+i.value)?i.value:+i.value;});run(id,q);};
+ const r=RUNS.find(x=>x.id===id);if(r)liveOut(id,r);}
+function closeSheet(){$("#sheet").classList.remove("on");}
+function hlChain(id,i){const ol=document.getElementById("chain_"+id);if(!ol)return;[...ol.children].forEach((li,k)=>li.classList.toggle("on",k===i));}
+function renderRun(r){return `${r.r&&r.r.mets?`<div class="met">${r.r.mets.map(m=>`<div>${esc(m[0])}<b>${esc(m[1])}</b>${esc(m[2]||"")}</div>`).join("")}</div>`:""}${r.r&&r.r.svg?`<div class="svgbox">${r.r.svg}</div>`:""}<pre>${esc(r.lines.join("\n"))}</pre>`;}
+function liveOut(id,r){const o=document.getElementById("sout");if(o&&$("#sheet").classList.contains("on")&&$("#panel h2")&&$("#panel h2").textContent===SYSM[id].name)o.innerHTML=renderRun(r);if($("#drawer").classList.contains("open"))drawerBody();}
+function drawer(r){$("#ddot").className="dot "+(r.status==="running"?"run":r.status==="done"?"done":"err");$("#dtitle").textContent=`${r.name} · ${r.status==="running"?"running…":r.status==="done"?(r.r&&r.r.sum)||"done":"error"}`;if($("#drawer").classList.contains("open"))drawerBody();}
+function drawerBody(){$("#dbody").innerHTML=RUNS.map(r=>`<div class="sec">${esc(r.name)} · ${new Date(r.ts).toLocaleTimeString()}${r.auto?" · autorun":""}</div>${renderRun(r)}`).join("")||'<p class="kv">No runs yet this session.</p>';}
+/* data browser */
+let DREPO="",DQ="",DSEL=null;
+const FLAGTXT={legal:"legal case · link only",personal:"personal · link only",patient:"patient-level · link only",pii:"contact details · link only"};
+function viewData(v){const repos=Object.keys(DATA).sort((a,b)=>a.localeCompare(b,undefined,{sensitivity:"base"}));
+ const rows=[];for(const r of (DREPO?[DREPO]:repos))for(const f of DATA[r]){if(DQ&&!(r+"/"+f[0]).toLowerCase().includes(DQ))continue;rows.push([r,...f]);}
+ const shown=rows.slice(0,200);
+ v.innerHTML=`<div class="row"><select id="drepo"><option value="">All ${repos.length} repos (${REG.counts.data_files} files)</option>${repos.map(r=>`<option${r===DREPO?" selected":""} value="${esc(r)}">${esc(r)} (${DATA[r].length})</option>`).join("")}</select></div>
+ <input id="dq" class="f" type="text" placeholder="filter file paths" value="${esc(DQ)}" style="width:100%;margin-top:8px">
+ <p class="kv">${rows.length} files${rows.length>200?" (first 200 shown; filter to narrow)":""}. Tap a file to preview it live from GitHub. Flagged files stay link only.</p>
+ <div id="dprev"></div><div class="list">${shown.map(([r,p,s,fl],i)=>`<div class="it" data-file="${i}"><div class="p">${esc(p)}<div class="m">${esc(r)} · ${fmtB(s)}</div></div>${fl?`<span class="flag">${FLAGTXT[fl]}</span>`:""}</div>`).join("")}</div>`;
+ v._rows=shown;$("#drepo").onchange=e=>{DREPO=e.target.value;paint();};$("#dq").oninput=e=>{DQ=e.target.value.toLowerCase();clearTimeout(v._t);v._t=setTimeout(()=>{paint();const q=$("#dq");q.focus();q.setSelectionRange(q.value.length,q.value.length);},250);};
+ v.querySelectorAll("[data-file]").forEach(el=>el.onclick=()=>preview(v._rows[+el.dataset.file]));}
+async function preview([repo,path,size,flag]){const box=$("#dprev");const blob=GH+repo+"/blob/main/"+enc(path),raw=RAW+repo+"/main/"+enc(path);
+ const links=`<div class="row"><a class="btn s" href="${blob}" target="_blank" rel="noopener">Open on GitHub</a><a class="btn s" href="${raw}" target="_blank" rel="noopener">Raw</a><button class="btn s" id="pclose">Close</button></div>`;
+ box.innerHTML=`<div class="foryou"><b>${esc(path)}</b><div class="kv">${esc(repo)} · ${fmtB(size)}</div>${links}<div id="pbody"></div></div>`;$("#pclose").onclick=()=>box.innerHTML="";box.scrollIntoView({behavior:"smooth"});
+ const pb=$("#pbody");if(flag){pb.innerHTML=`<div class="note warnnote">${FLAGTXT[flag]}: this file is not previewed inside the launcher. Open it on GitHub if you need it.</div>`;return;}
+ const ext=(path.split(".").pop()||"").toLowerCase();
+ if(/packed/.test(path)||["pdf","zip","xlsx","docx","mid","midi","gz","b64","edf"].includes(ext)||size>1.5e6){pb.innerHTML=`<p class="kv">Binary or large file; open it on GitHub.</p>`;return;}
+ pb.innerHTML='<p class="kv">loading from GitHub…</p>';
+ try{const r=await fetch(raw);if(!r.ok)throw new Error("HTTP "+r.status);
+  if(["png","jpg","jpeg","gif","webp","svg"].includes(ext)){const b=await r.blob();const u=URL.createObjectURL(new Blob([b],{type:ext==="svg"?"image/svg+xml":"image/"+ext}));pb.innerHTML=`<img src="${u}" style="width:100%;border-radius:10px;margin-top:8px;background:#fff">`;return;}
+  let t=await r.text();if(ext==="json"){try{t=JSON.stringify(JSON.parse(t),null,1);}catch(e){}}
+  let tbl="";if(ext==="csv"||ext==="tsv"){const sep=ext==="tsv"?"\t":",";const L=t.split(/\r?\n/).filter(Boolean).slice(0,40).map(l=>l.split(sep));tbl=`<div style="overflow:auto;margin-top:8px"><table style="border-collapse:collapse;font-size:11.5px">${L.map((r,i)=>`<tr>${r.slice(0,10).map(c=>`<${i?"td":"th"} style="border:1px solid #222c3b;padding:3px 5px;white-space:nowrap">${esc(c.slice(0,40))}</${i?"td":"th"}>`).join("")}</tr>`).join("")}</table></div>`;}
+  pb.innerHTML=`${tbl}<input id="pfind" class="f" type="text" placeholder="find in file" style="width:100%;margin-top:8px"><pre id="ptext"></pre><div class="kv" id="pcount"></div>`;
+  const show=q=>{const T=t.slice(0,200000);if(!q){$("#ptext").innerHTML=esc(T);$("#pcount").textContent=t.length>200000?"showing first 200 KB":"";return;}
+   const re=new RegExp(q.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"),"gi");let n=0;$("#ptext").innerHTML=esc(T).replace(re,m=>{n++;return "<mark>"+m+"</mark>";});$("#pcount").textContent=n+" matches";};
+  show("");$("#pfind").oninput=e=>show(e.target.value);}
+ catch(e){pb.innerHTML=`<p class="kv">Could not load (${esc(e.message)}). You may be offline; the GitHub links still work.</p>`;}}
+/* apps */
+function viewApps(){return `<p class="kv">Her own single-file apps. Tap one to load it from GitHub into a sandboxed frame here. Some bundle React and Tailwind (MIT) inside the file; one loads three.js from a CDN.</p><div class="list">`+REG.apps.map((a,i)=>`<div class="it" data-app="${i}"><div class="p">${badge("app")} ${esc(a.name)}<div class="m">${esc(a.repo)}/${esc(a.path)}</div></div><button class="btn s">Open</button></div>`).join("")+`</div>`;}
+async function openApp(i){const a=REG.apps[i];LS.taps["app:"+a.repo+"/"+a.path]=(LS.taps["app:"+a.repo+"/"+a.path]||0)+1;save();
+ $("#ftitle").textContent=a.name+" · loading…";$("#fgh").href=a.blob;$("#frame").classList.add("on");const ifr=$("#ifr");ifr.srcdoc="<p style='font:14px sans-serif;padding:20px'>Loading from GitHub…</p>";
+ try{let h=await (await fetch(RAW+a.repo+"/main/"+enc(a.path))).text();
+  for(const x of a.extra||[]){const t=await (await fetch(RAW+a.repo+"/main/"+enc(x))).text();const b=x.split("/").pop();
+   if(b.endsWith(".js"))h=h.replace(new RegExp(`<script[^>]*src=["'][^"']*${b.replace(".","\\.")}["'][^>]*>\\s*<\/script>`),"<script>"+t.replace(/<\/script/g,"<\\/script")+"<\/script>");
+   else h=h.replace(new RegExp(`<link[^>]*href=["'][^"']*${b.replace(".","\\.")}["'][^>]*>`),"<style>"+t+"</style>");}
+  ifr.srcdoc=h;$("#ftitle").textContent=a.name;}catch(e){ifr.srcdoc="<p style='font:14px sans-serif;padding:20px'>Could not load: "+esc(e.message)+"</p>";}}
+/* learned */
+function viewLearned(){const tot=Object.values(LS.runs).reduce((a,b)=>a+b,0);const fav=SYS.map(s=>[s,score(s.id),LS.runs[s.id]||0]).filter(x=>x[2]).sort((a,b)=>b[1]-a[1]).slice(0,6);
+ let seq=null,sv=0;for(const a in LS.trans)for(const b in LS.trans[a])if(LS.trans[a][b]>sv){sv=LS.trans[a][b];seq=[a,b];}
+ const hr=topKey(LS.hours),sp=topKey(LS.sports),gm=topKey(LS.games),sr=topKey(LS.searches);
+ return `<div class="note">On-device learning only. I count what you run and tap, keep it in this browser's storage${PERSIST?"":" (storage is blocked here, so it lasts until you close this page)"}, and use it to order your systems, star favourites, pick tomorrow's autorun and suggest a next run. No model is trained and nothing is sent anywhere.</div>
+ <div class="met"><div>Runs<b>${tot}</b></div><div>Opens<b>${LS.opens}</b></div><div>Usual hour<b>${hr!==null?hr+":00":"—"}</b></div><div>Next autorun<b>${esc(SYSM[autoPick()].name)}</b></div></div>
+ ${fav.length?`<div class="sec">Favourites (runs, decayed by a 7-day half-life)</div><div class="list">${fav.map(([s,sc,n])=>`<div class="it"><div class="p">${esc(s.name)}<div class="m">${n} runs · score ${sc.toFixed(2)}</div></div></div>`).join("")}</div>`:`<p class="kv">Nothing learned yet. Run a few systems and this fills in.</p>`}
+ ${seq?`<div class="sec">Habit</div><p>After <b>${esc(SYSM[seq[0]].name)}</b> you usually run <b>${esc(SYSM[seq[1]].name)}</b> (${sv}×).</p>`:""}
+ ${sp?`<div class="sec">Sports</div><p>Most-run sport ${esc(sp)}; most-run game ${esc(gm)}.</p>`:""}
+ ${sr?`<div class="sec">Searches</div><p>Most searched: “${esc(sr)}”.</p>`:""}
+ ${Object.keys(LS.params).length?`<div class="sec">Remembered settings</div><pre>${esc(Object.entries(LS.params).map(([k,v])=>k+": "+JSON.stringify(v)).join("\n"))}</pre>`:""}
+ <div class="row" style="margin-top:12px"><button class="btn" id="reset">Reset what I learned</button></div>`;}
+function viewAbout(){const c=REG.counts;const sens=REG.repos.filter(r=>r.sensitivity.some(x=>!x.startsWith("NOTE")));
+ return `<p>One screen for your systems. ${c.repos} repos audited (all public), ${c.systems} systems wired: ${c["live-verbatim"]+c["live-port"]} run live in this page, ${c["live-pyodide"]} run your Python in the browser, ${c["logic-chain"]} are logic chains (pseudo-code). Plus ${c.apps} of your apps and ${c.data_files} study files.</p>
+ <div class="sec">Whose code</div><p class="kv">Yours, verbatim: relay pipeline, ORB mind, particle engine, Oroboro OS runtime, track generator, and the Python files fetched for Pyodide. Mine: the faithful ports (sports engine, SignalField, NaCl mesh, State-Engine), this UI, the learning, the scenarios and the logic chains. Third-party: the Pyodide runtime, loaded only when you run a Python system.</p>
+ <div class="sec">Sensitive data (link only)</div><div class="list">${sens.map(r=>`<div class="it"><div class="p">${esc(r.name)}<div class="m">${esc(r.sensitivity.filter(x=>!x.startsWith("NOTE")).join(" "))}</div></div></div>`).join("")}</div>
+ <div class="sec">Files</div><p class="kv"><a href="${GH}oroboro-sports-launcher/blob/main/launcher_registry/PROVENANCE.md" target="_blank" rel="noopener">PROVENANCE.md</a> · <a href="${GH}oroboro-sports-launcher/blob/main/launcher_registry/registry.json" target="_blank" rel="noopener">registry.json</a> · <a href="v1.html">previous launcher (v1)</a></p>
+ <p class="kv">Speculative modeling only. Registry built ${esc(REG.generated)}.</p>`;}
+/* search across registry, apps and data */
+function search(q){const box=$("#sres");q=q.trim().toLowerCase();if(q.length<2){box.classList.remove("on");return;}
+ const sys=SYS.filter(s=>(s.name+" "+s.repo+" "+(s.what||"")).toLowerCase().includes(q)).slice(0,6);
+ const apps=REG.apps.map((a,i)=>[a,i]).filter(([a])=>(a.name+" "+a.repo).toLowerCase().includes(q)).slice(0,4);
+ const files=[];for(const r in DATA){for(const f of DATA[r]){if((r+"/"+f[0]).toLowerCase().includes(q)){files.push([r,...f]);if(files.length>=8)break;}}if(files.length>=8)break;}
+ clearTimeout(search._t);search._t=setTimeout(()=>{LS.searches[q]=(LS.searches[q]||0)+1;save();},1500);
+ box.innerHTML=(sys.map(s=>`<div class="it" data-open="${s.id}"><div class="p">${badge(s.mode)} ${esc(s.name)}<div class="m">${esc(s.repo)}</div></div></div>`).join("")+apps.map(([a,i])=>`<div class="it" data-app="${i}"><div class="p">${badge("app")} ${esc(a.name)}</div></div>`).join("")+files.map((f,i)=>`<div class="it" data-sfile="${i}"><div class="p">${esc(f[1])}<div class="m">${esc(f[0])}</div></div>${f[3]?`<span class="flag">${FLAGTXT[f[3]]}</span>`:""}</div>`).join(""))||'<p class="kv">No matches.</p>';
+ box.classList.add("list","on");box._files=files;}
+/* events */
+document.addEventListener("click",e=>{const t=e.target.closest("[data-tab],[data-filter],[data-open],[data-run],[data-app],[data-sfile],#reset,#dtog,#fclose");if(!t)return;
+ if(t.dataset.tab){TAB=t.dataset.tab;paint();}else if(t.dataset.filter){FILTER=t.dataset.filter;paint();}
+ else if(t.dataset.run){run(t.dataset.run);openSheet(t.dataset.run);}else if(t.dataset.open){openSheet(t.dataset.open);$("#sres").classList.remove("on");}
+ else if(t.dataset.app){openApp(+t.dataset.app);}else if(t.dataset.sfile!==undefined){const f=$("#sres")._files[+t.dataset.sfile];TAB="data";DREPO=f[0];DQ="";paint();preview(f);$("#sres").classList.remove("on");}
+ else if(t.id==="reset"){if(confirm("Forget everything the launcher learned on this device?")){LS=L0();save();paint();}}
+ else if(t.id==="dtog"){const d=$("#drawer");d.classList.toggle("open");$("#dtog").textContent=d.classList.contains("open")?"Results ▼":"Results ▲";drawerBody();}
+ else if(t.id==="fclose"){$("#frame").classList.remove("on");$("#ifr").srcdoc="";}});
+$("#sheet").addEventListener("click",e=>{if(e.target.id==="sheet")closeSheet();});
+$("#q").addEventListener("input",e=>search(e.target.value));
+/* boot: count the open, autorun the learned default (first time: NHL Avalanche 10/28) */
+(function boot(){LS.opens++;save();const h=decodeURIComponent(location.hash.slice(1));const id=SYSM[h]?h:autoPick();window.__AUTO=id;paint();
+ setTimeout(()=>run(id,null,true),250);
+ if("serviceWorker" in navigator&&location.protocol.startsWith("http"))navigator.serviceWorker.register("sw.js").catch(()=>{});})();
+</script>
+</body>
+</html>
