@@ -1,0 +1,719 @@
+{
+ "label": "FROZEN hindsight-v1 (no refit). Full-history variant has seen every game it is scored on => all its numbers are in-sample. Fit-through-Oct31 variant is genuinely unseen only on Nov 2026 + Dec 1. Replay accuracy is leaked, not skill. Speculative modeling only.",
+ "zones": {
+  "frozen_full_history": {
+   "nhl": {
+    "zero_miss_all_games": {
+     "t": 0.92,
+     "n_all": 26,
+     "miss_all": 0,
+     "n_unseen": 0,
+     "miss_unseen": 0
+    },
+    "rule3_all": 0.1154,
+    "zero_miss_unseen_only": null,
+    "rule3_unseen": null,
+    "table": [
+     {
+      "t": 0.7,
+      "n_all": 745,
+      "miss_all": 198,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.8,
+      "n_all": 286,
+      "miss_all": 46,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.9,
+      "n_all": 46,
+      "miss_all": 2,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.95,
+      "n_all": 12,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.98,
+      "n_all": 2,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.99,
+      "n_all": 1,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     }
+    ]
+   },
+   "nba": {
+    "zero_miss_all_games": {
+     "t": 0.97,
+     "n_all": 79,
+     "miss_all": 0,
+     "n_unseen": 0,
+     "miss_unseen": 0
+    },
+    "rule3_all": 0.038,
+    "zero_miss_unseen_only": null,
+    "rule3_unseen": null,
+    "table": [
+     {
+      "t": 0.7,
+      "n_all": 1301,
+      "miss_all": 238,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.8,
+      "n_all": 792,
+      "miss_all": 88,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.9,
+      "n_all": 370,
+      "miss_all": 22,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.95,
+      "n_all": 159,
+      "miss_all": 5,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.98,
+      "n_all": 36,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.99,
+      "n_all": 13,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     }
+    ]
+   },
+   "ncaam": {
+    "zero_miss_all_games": null,
+    "rule3_all": null,
+    "zero_miss_unseen_only": null,
+    "rule3_unseen": null,
+    "table": [
+     {
+      "t": 0.7,
+      "n_all": 9668,
+      "miss_all": 1190,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.8,
+      "n_all": 7599,
+      "miss_all": 563,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.9,
+      "n_all": 5628,
+      "miss_all": 194,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.95,
+      "n_all": 4400,
+      "miss_all": 79,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.98,
+      "n_all": 3279,
+      "miss_all": 24,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.99,
+      "n_all": 2664,
+      "miss_all": 10,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     }
+    ]
+   },
+   "all": {
+    "zero_miss_all_games": null,
+    "rule3_all": null,
+    "zero_miss_unseen_only": null,
+    "rule3_unseen": null,
+    "table": [
+     {
+      "t": 0.7,
+      "n_all": 11714,
+      "miss_all": 1626,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.8,
+      "n_all": 8677,
+      "miss_all": 697,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.9,
+      "n_all": 6044,
+      "miss_all": 218,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.95,
+      "n_all": 4571,
+      "miss_all": 84,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.98,
+      "n_all": 3317,
+      "miss_all": 24,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.99,
+      "n_all": 2678,
+      "miss_all": 10,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     }
+    ]
+   }
+  },
+  "frozen_fit_through_Oct31": {
+   "nhl": {
+    "zero_miss_all_games": {
+     "t": 0.96,
+     "n_all": 14,
+     "miss_all": 0,
+     "n_unseen": 2,
+     "miss_unseen": 0
+    },
+    "rule3_all": 0.2143,
+    "zero_miss_unseen_only": {
+     "t": 0.95,
+     "n_all": 24,
+     "miss_all": 1,
+     "n_unseen": 3,
+     "miss_unseen": 0
+    },
+    "rule3_unseen": 1.0,
+    "table": [
+     {
+      "t": 0.7,
+      "n_all": 861,
+      "miss_all": 223,
+      "n_unseen": 71,
+      "miss_unseen": 25
+     },
+     {
+      "t": 0.8,
+      "n_all": 367,
+      "miss_all": 66,
+      "n_unseen": 33,
+      "miss_unseen": 10
+     },
+     {
+      "t": 0.9,
+      "n_all": 104,
+      "miss_all": 9,
+      "n_unseen": 6,
+      "miss_unseen": 1
+     },
+     {
+      "t": 0.95,
+      "n_all": 24,
+      "miss_all": 1,
+      "n_unseen": 3,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.98,
+      "n_all": 3,
+      "miss_all": 0,
+      "n_unseen": 1,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.99,
+      "n_all": 0,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     }
+    ]
+   },
+   "nba": {
+    "zero_miss_all_games": {
+     "t": 0.998,
+     "n_all": 8,
+     "miss_all": 0,
+     "n_unseen": 3,
+     "miss_unseen": 0
+    },
+    "rule3_all": 0.375,
+    "zero_miss_unseen_only": {
+     "t": 0.998,
+     "n_all": 8,
+     "miss_all": 0,
+     "n_unseen": 3,
+     "miss_unseen": 0
+    },
+    "rule3_unseen": 1.0,
+    "table": [
+     {
+      "t": 0.7,
+      "n_all": 1440,
+      "miss_all": 270,
+      "n_unseen": 149,
+      "miss_unseen": 44
+     },
+     {
+      "t": 0.8,
+      "n_all": 973,
+      "miss_all": 132,
+      "n_unseen": 117,
+      "miss_unseen": 31
+     },
+     {
+      "t": 0.9,
+      "n_all": 549,
+      "miss_all": 40,
+      "n_unseen": 80,
+      "miss_unseen": 15
+     },
+     {
+      "t": 0.95,
+      "n_all": 315,
+      "miss_all": 15,
+      "n_unseen": 57,
+      "miss_unseen": 6
+     },
+     {
+      "t": 0.98,
+      "n_all": 132,
+      "miss_all": 6,
+      "n_unseen": 34,
+      "miss_unseen": 5
+     },
+     {
+      "t": 0.99,
+      "n_all": 71,
+      "miss_all": 2,
+      "n_unseen": 20,
+      "miss_unseen": 2
+     }
+    ]
+   },
+   "ncaam": {
+    "zero_miss_all_games": {
+     "t": 0.999,
+     "n_all": 942,
+     "miss_all": 0,
+     "n_unseen": 2,
+     "miss_unseen": 0
+    },
+    "rule3_all": 0.0032,
+    "zero_miss_unseen_only": {
+     "t": 0.98,
+     "n_all": 2393,
+     "miss_all": 11,
+     "n_unseen": 10,
+     "miss_unseen": 0
+    },
+    "rule3_unseen": 0.3,
+    "table": [
+     {
+      "t": 0.7,
+      "n_all": 8645,
+      "miss_all": 1057,
+      "n_unseen": 526,
+      "miss_unseen": 160
+     },
+     {
+      "t": 0.8,
+      "n_all": 6545,
+      "miss_all": 468,
+      "n_unseen": 246,
+      "miss_unseen": 58
+     },
+     {
+      "t": 0.9,
+      "n_all": 4581,
+      "miss_all": 142,
+      "n_unseen": 84,
+      "miss_unseen": 14
+     },
+     {
+      "t": 0.95,
+      "n_all": 3456,
+      "miss_all": 40,
+      "n_unseen": 33,
+      "miss_unseen": 3
+     },
+     {
+      "t": 0.98,
+      "n_all": 2393,
+      "miss_all": 11,
+      "n_unseen": 10,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.99,
+      "n_all": 1855,
+      "miss_all": 5,
+      "n_unseen": 7,
+      "miss_unseen": 0
+     }
+    ]
+   },
+   "all": {
+    "zero_miss_all_games": {
+     "t": 0.999,
+     "n_all": 946,
+     "miss_all": 0,
+     "n_unseen": 3,
+     "miss_unseen": 0
+    },
+    "rule3_all": 0.0032,
+    "zero_miss_unseen_only": {
+     "t": 0.998,
+     "n_all": 1152,
+     "miss_all": 1,
+     "n_unseen": 6,
+     "miss_unseen": 0
+    },
+    "rule3_unseen": 0.5,
+    "table": [
+     {
+      "t": 0.7,
+      "n_all": 10946,
+      "miss_all": 1550,
+      "n_unseen": 746,
+      "miss_unseen": 229
+     },
+     {
+      "t": 0.8,
+      "n_all": 7885,
+      "miss_all": 666,
+      "n_unseen": 396,
+      "miss_unseen": 99
+     },
+     {
+      "t": 0.9,
+      "n_all": 5234,
+      "miss_all": 191,
+      "n_unseen": 170,
+      "miss_unseen": 30
+     },
+     {
+      "t": 0.95,
+      "n_all": 3795,
+      "miss_all": 56,
+      "n_unseen": 93,
+      "miss_unseen": 9
+     },
+     {
+      "t": 0.98,
+      "n_all": 2528,
+      "miss_all": 17,
+      "n_unseen": 45,
+      "miss_unseen": 5
+     },
+     {
+      "t": 0.99,
+      "n_all": 1926,
+      "miss_all": 7,
+      "n_unseen": 27,
+      "miss_unseen": 2
+     }
+    ]
+   }
+  },
+  "honest_launcher": {
+   "nhl": {
+    "zero_miss_all_games": {
+     "t": 0.81,
+     "n_all": 2,
+     "miss_all": 0,
+     "n_unseen": 0,
+     "miss_unseen": 0
+    },
+    "rule3_all": 1.5,
+    "zero_miss_unseen_only": {
+     "t": 0.73,
+     "n_all": 56,
+     "miss_all": 21,
+     "n_unseen": 3,
+     "miss_unseen": 0
+    },
+    "rule3_unseen": 1.0,
+    "table": [
+     {
+      "t": 0.7,
+      "n_all": 137,
+      "miss_all": 45,
+      "n_unseen": 10,
+      "miss_unseen": 3
+     },
+     {
+      "t": 0.8,
+      "n_all": 7,
+      "miss_all": 2,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.9,
+      "n_all": 0,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.95,
+      "n_all": 0,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.98,
+      "n_all": 0,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.99,
+      "n_all": 0,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     }
+    ]
+   },
+   "nba": {
+    "zero_miss_all_games": {
+     "t": 0.93,
+     "n_all": 14,
+     "miss_all": 0,
+     "n_unseen": 1,
+     "miss_unseen": 0
+    },
+    "rule3_all": 0.2143,
+    "zero_miss_unseen_only": {
+     "t": 0.93,
+     "n_all": 14,
+     "miss_all": 0,
+     "n_unseen": 1,
+     "miss_unseen": 0
+    },
+    "rule3_unseen": 3.0,
+    "table": [
+     {
+      "t": 0.7,
+      "n_all": 1047,
+      "miss_all": 211,
+      "n_unseen": 101,
+      "miss_unseen": 27
+     },
+     {
+      "t": 0.8,
+      "n_all": 427,
+      "miss_all": 69,
+      "n_unseen": 50,
+      "miss_unseen": 9
+     },
+     {
+      "t": 0.9,
+      "n_all": 53,
+      "miss_all": 4,
+      "n_unseen": 7,
+      "miss_unseen": 1
+     },
+     {
+      "t": 0.95,
+      "n_all": 1,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.98,
+      "n_all": 0,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.99,
+      "n_all": 0,
+      "miss_all": 0,
+      "n_unseen": 0,
+      "miss_unseen": 0
+     }
+    ]
+   },
+   "ncaam": {
+    "zero_miss_all_games": {
+     "t": 0.98,
+     "n_all": 644,
+     "miss_all": 0,
+     "n_unseen": 174,
+     "miss_unseen": 0
+    },
+    "rule3_all": 0.0047,
+    "zero_miss_unseen_only": {
+     "t": 0.97,
+     "n_all": 914,
+     "miss_all": 7,
+     "n_unseen": 220,
+     "miss_unseen": 0
+    },
+    "rule3_unseen": 0.0136,
+    "table": [
+     {
+      "t": 0.7,
+      "n_all": 8763,
+      "miss_all": 1381,
+      "n_unseen": 1153,
+      "miss_unseen": 125
+     },
+     {
+      "t": 0.8,
+      "n_all": 5820,
+      "miss_all": 568,
+      "n_unseen": 876,
+      "miss_unseen": 54
+     },
+     {
+      "t": 0.9,
+      "n_all": 2975,
+      "miss_all": 110,
+      "n_unseen": 558,
+      "miss_unseen": 15
+     },
+     {
+      "t": 0.95,
+      "n_all": 1512,
+      "miss_all": 19,
+      "n_unseen": 328,
+      "miss_unseen": 2
+     },
+     {
+      "t": 0.98,
+      "n_all": 644,
+      "miss_all": 0,
+      "n_unseen": 174,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.99,
+      "n_all": 377,
+      "miss_all": 0,
+      "n_unseen": 103,
+      "miss_unseen": 0
+     }
+    ]
+   },
+   "all": {
+    "zero_miss_all_games": {
+     "t": 0.98,
+     "n_all": 644,
+     "miss_all": 0,
+     "n_unseen": 174,
+     "miss_unseen": 0
+    },
+    "rule3_all": 0.0047,
+    "zero_miss_unseen_only": {
+     "t": 0.97,
+     "n_all": 914,
+     "miss_all": 7,
+     "n_unseen": 220,
+     "miss_unseen": 0
+    },
+    "rule3_unseen": 0.0136,
+    "table": [
+     {
+      "t": 0.7,
+      "n_all": 9947,
+      "miss_all": 1637,
+      "n_unseen": 1264,
+      "miss_unseen": 155
+     },
+     {
+      "t": 0.8,
+      "n_all": 6254,
+      "miss_all": 639,
+      "n_unseen": 926,
+      "miss_unseen": 63
+     },
+     {
+      "t": 0.9,
+      "n_all": 3028,
+      "miss_all": 114,
+      "n_unseen": 565,
+      "miss_unseen": 16
+     },
+     {
+      "t": 0.95,
+      "n_all": 1513,
+      "miss_all": 19,
+      "n_unseen": 328,
+      "miss_unseen": 2
+     },
+     {
+      "t": 0.98,
+      "n_all": 644,
+      "miss_all": 0,
+      "n_unseen": 174,
+      "miss_unseen": 0
+     },
+     {
+      "t": 0.99,
+      "n_all": 377,
+      "miss_all": 0,
+      "n_unseen": 103,
+      "miss_unseen": 0
+     }
+    ]
+   }
+  }
+ }
+}

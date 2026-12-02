@@ -1,0 +1,206 @@
+{
+ "label": "FROZEN hindsight-v1 (no refit). Full-history variant has seen every game it is scored on => all its numbers are in-sample. Fit-through-Oct31 variant is genuinely unseen only on Nov 2026 + Dec 1. Replay accuracy is leaked, not skill. Speculative modeling only. Replay base = Oct-31 frozen variant (unseen first pass); online layer/jars/team-memory as in max-data replay.",
+ "first_pass_chain_head": "d64dd584757be62ca6dce2949858a49202d75a51679d7a204c5ec3cf4aed94e3",
+ "results": {
+  "all": {
+   "p_static": {
+    "n": 2151,
+    "acc": 0.6053,
+    "brier": 0.2383,
+    "logloss": 0.6787
+   },
+   "p_first": {
+    "n": 2151,
+    "acc": 0.7066,
+    "brier": 0.1912,
+    "logloss": 0.5675
+   },
+   "p_replay_disguised": {
+    "n": 2151,
+    "acc": 0.8633,
+    "brier": 0.1001,
+    "logloss": 0.3225,
+    "mean_shift_toward_actual": 0.1062,
+    "miss_to_hit": 344,
+    "hit_to_miss": 7
+   },
+   "p_replay_disguised_layer_only": {
+    "n": 2151,
+    "acc": 0.7541,
+    "brier": 0.165,
+    "logloss": 0.4943,
+    "mean_shift_toward_actual": 0.0294,
+    "miss_to_hit": 166,
+    "hit_to_miss": 64
+   },
+   "p_replay_identity": {
+    "n": 2151,
+    "acc": 0.9786,
+    "brier": 0.0392,
+    "logloss": 0.1684,
+    "mean_shift_toward_actual": 0.2006,
+    "miss_to_hit": 585,
+    "hit_to_miss": 0
+   },
+   "p_replay_identity_only": {
+    "n": 2151,
+    "acc": 0.974,
+    "brier": 0.0745,
+    "logloss": 0.2948,
+    "mean_shift_toward_actual": 0.0975,
+    "miss_to_hit": 586,
+    "hit_to_miss": 11
+   }
+  },
+  "nhl": {
+   "p_static": {
+    "n": 218,
+    "acc": 0.5275,
+    "brier": 0.2531,
+    "logloss": 0.7064
+   },
+   "p_first": {
+    "n": 218,
+    "acc": 0.5138,
+    "brier": 0.2603,
+    "logloss": 0.7201
+   },
+   "p_replay_disguised": {
+    "n": 218,
+    "acc": 0.9358,
+    "brier": 0.1047,
+    "logloss": 0.3719,
+    "mean_shift_toward_actual": 0.1737,
+    "miss_to_hit": 92,
+    "hit_to_miss": 0
+   },
+   "p_replay_disguised_layer_only": {
+    "n": 218,
+    "acc": 0.6284,
+    "brier": 0.2252,
+    "logloss": 0.6412,
+    "mean_shift_toward_actual": 0.0309,
+    "miss_to_hit": 29,
+    "hit_to_miss": 4
+   },
+   "p_replay_identity": {
+    "n": 218,
+    "acc": 1.0,
+    "brier": 0.0371,
+    "logloss": 0.1976,
+    "mean_shift_toward_actual": 0.2975,
+    "miss_to_hit": 106,
+    "hit_to_miss": 0
+   },
+   "p_replay_identity_only": {
+    "n": 218,
+    "acc": 0.945,
+    "brier": 0.091,
+    "logloss": 0.3357,
+    "mean_shift_toward_actual": 0.1996,
+    "miss_to_hit": 97,
+    "hit_to_miss": 3
+   }
+  },
+  "nba": {
+   "p_static": {
+    "n": 223,
+    "acc": 0.6457,
+    "brier": 0.2385,
+    "logloss": 0.7281
+   },
+   "p_first": {
+    "n": 223,
+    "acc": 0.6233,
+    "brier": 0.2495,
+    "logloss": 0.7556
+   },
+   "p_replay_disguised": {
+    "n": 223,
+    "acc": 0.8475,
+    "brier": 0.1037,
+    "logloss": 0.332,
+    "mean_shift_toward_actual": 0.1395,
+    "miss_to_hit": 50,
+    "hit_to_miss": 0
+   },
+   "p_replay_disguised_layer_only": {
+    "n": 223,
+    "acc": 0.6816,
+    "brier": 0.2214,
+    "logloss": 0.6754,
+    "mean_shift_toward_actual": 0.0244,
+    "miss_to_hit": 15,
+    "hit_to_miss": 2
+   },
+   "p_replay_identity": {
+    "n": 223,
+    "acc": 0.991,
+    "brier": 0.0409,
+    "logloss": 0.1825,
+    "mean_shift_toward_actual": 0.235,
+    "miss_to_hit": 82,
+    "hit_to_miss": 0
+   },
+   "p_replay_identity_only": {
+    "n": 223,
+    "acc": 0.8924,
+    "brier": 0.0876,
+    "logloss": 0.2959,
+    "mean_shift_toward_actual": 0.1604,
+    "miss_to_hit": 60,
+    "hit_to_miss": 0
+   }
+  },
+  "ncaam": {
+   "p_static": {
+    "n": 1710,
+    "acc": 0.6099,
+    "brier": 0.2364,
+    "logloss": 0.6688
+   },
+   "p_first": {
+    "n": 1710,
+    "acc": 0.7421,
+    "brier": 0.1747,
+    "logloss": 0.5235
+   },
+   "p_replay_disguised": {
+    "n": 1710,
+    "acc": 0.8561,
+    "brier": 0.099,
+    "logloss": 0.3149,
+    "mean_shift_toward_actual": 0.0932,
+    "miss_to_hit": 202,
+    "hit_to_miss": 7
+   },
+   "p_replay_disguised_layer_only": {
+    "n": 1710,
+    "acc": 0.7795,
+    "brier": 0.15,
+    "logloss": 0.452,
+    "mean_shift_toward_actual": 0.0299,
+    "miss_to_hit": 122,
+    "hit_to_miss": 58
+   },
+   "p_replay_identity": {
+    "n": 1710,
+    "acc": 0.9743,
+    "brier": 0.0392,
+    "logloss": 0.1628,
+    "mean_shift_toward_actual": 0.1838,
+    "miss_to_hit": 397,
+    "hit_to_miss": 0
+   },
+   "p_replay_identity_only": {
+    "n": 1710,
+    "acc": 0.9883,
+    "brier": 0.0708,
+    "logloss": 0.2894,
+    "mean_shift_toward_actual": 0.0763,
+    "miss_to_hit": 429,
+    "hit_to_miss": 8
+   }
+  }
+ }
+}
