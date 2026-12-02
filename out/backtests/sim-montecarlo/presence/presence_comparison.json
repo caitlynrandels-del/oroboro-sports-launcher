@@ -1,0 +1,300 @@
+{
+ "2026-10-28": {
+  "game": "NJ @ COL",
+  "gid": "401892598",
+  "final_actual": "COL 5-2",
+  "col_won": true,
+  "sim_honest": {
+   "lambda_home": 3.234,
+   "lambda_away": 2.866,
+   "p_col_win": 0.5699,
+   "p_ot": 0.0767,
+   "p_so": 0.0839,
+   "modal_score": "3-2 (COL-NJ)",
+   "modal_prob": 0.0768,
+   "top_scores": [
+    [
+     3,
+     2,
+     0.0768
+    ],
+    [
+     4,
+     3,
+     0.0688
+    ],
+    [
+     2,
+     3,
+     0.0654
+    ],
+    [
+     3,
+     4,
+     0.0554
+    ],
+    [
+     2,
+     1,
+     0.0434
+    ]
+   ],
+   "expected_total": 6.26
+  },
+  "other_models_p_col_win": {
+   "honest_launcher": 0.6873,
+   "max_data_combined": 0.6158,
+   "bookmark_full_INSAMPLE": 0.5029,
+   "elo_maxdata": 0.6247
+  },
+  "sim_goal_timeline": {
+   "goals_per_game_by_5min": [
+    0.4561,
+    0.4569,
+    0.4657,
+    0.4717,
+    0.5243,
+    0.5338,
+    0.5363,
+    0.5305,
+    0.5229,
+    0.5334,
+    0.535,
+    0.5414
+   ],
+   "salience_mass_per_game_by_5min": [
+    0.2887,
+    0.2813,
+    0.2775,
+    0.2765,
+    0.3033,
+    0.3091,
+    0.3076,
+    0.3022,
+    0.2974,
+    0.304,
+    0.3065,
+    0.2994
+   ],
+   "gate_share": {
+    "commit": 0.276,
+    "buffer": 0.724,
+    "recycle": 0.0
+   },
+   "mean_S": 0.582
+  },
+  "actual_goal_minutes": [
+   12.35,
+   30.97,
+   42.75,
+   43.78,
+   52.0,
+   52.5,
+   55.58
+  ],
+  "actual_goal_oasis_S": [
+   0.576,
+   0.49,
+   0.831,
+   0.575,
+   0.611,
+   0.592,
+   0.486
+  ],
+  "actual_mean_S": 0.594
+ },
+ "2026-11-28": {
+  "game": "SJ @ COL",
+  "gid": "401892820",
+  "final_actual": "COL 6-3",
+  "col_won": true,
+  "sim_honest": {
+   "lambda_home": 3.85,
+   "lambda_away": 2.308,
+   "p_col_win": 0.7344,
+   "p_ot": 0.0734,
+   "p_so": 0.0683,
+   "modal_score": "3-2 (COL-SJ)",
+   "modal_prob": 0.0759,
+   "top_scores": [
+    [
+     3,
+     2,
+     0.0759
+    ],
+    [
+     4,
+     3,
+     0.0621
+    ],
+    [
+     4,
+     2,
+     0.0516
+    ],
+    [
+     2,
+     3,
+     0.0501
+    ],
+    [
+     2,
+     1,
+     0.0475
+    ]
+   ],
+   "expected_total": 6.31
+  },
+  "other_models_p_col_win": {
+   "honest_launcher": 0.7151,
+   "max_data_combined": 0.7091,
+   "bookmark_full_INSAMPLE": 0.8341,
+   "elo_maxdata": 0.7349
+  },
+  "sim_goal_timeline": {
+   "goals_per_game_by_5min": [
+    0.4701,
+    0.46,
+    0.4613,
+    0.4591,
+    0.547,
+    0.5296,
+    0.5509,
+    0.5364,
+    0.5504,
+    0.5409,
+    0.544,
+    0.5338
+   ],
+   "salience_mass_per_game_by_5min": [
+    0.2974,
+    0.281,
+    0.2716,
+    0.2651,
+    0.3161,
+    0.3015,
+    0.3112,
+    0.3027,
+    0.3093,
+    0.3009,
+    0.3034,
+    0.2856
+   ],
+   "gate_share": {
+    "commit": 0.255,
+    "buffer": 0.745,
+    "recycle": 0.0
+   },
+   "mean_S": 0.573
+  },
+  "actual_goal_minutes": [
+   8.25,
+   11.8,
+   27.28,
+   36.07,
+   43.87,
+   47.28,
+   49.42,
+   54.55,
+   58.17
+  ],
+  "actual_goal_oasis_S": [
+   0.759,
+   0.541,
+   0.491,
+   0.62,
+   0.833,
+   0.645,
+   0.448,
+   0.586,
+   0.424
+  ],
+  "actual_mean_S": 0.594
+ },
+ "nov28_message_timeline": {
+  "note": "Messages are Caitlyn's own turns in the Pip Window chat (exact stamps, MT). Chat topics were mostly GitHub/launcher/redstone work, NOT the game; only timestamps used. Goal wall-clocks are interpolated estimates between official period start/end.",
+  "messages_total_that_day": 54,
+  "messages_during_game_window_7_09_to_9_46": 21,
+  "messages_while_play_live": 14,
+  "messages_in_intermissions": 7,
+  "share_of_window_that_is_live_play": 0.752,
+  "share_of_msgs_live": 0.667,
+  "mean_minutes_to_nearest_goal_observed": 6.78,
+  "mean_minutes_to_nearest_goal_uniform_null": 7.48,
+  "perm_p_closer_than_null": 0.318,
+  "msgs_within_5min_of_a_goal": 11,
+  "null_mean_within5": 10.0,
+  "perm_p_within5": 0.413,
+  "sharks_just_scored_message": {
+   "stamp": "9:23:12 PM MT",
+   "nearest_goal": "W. Smith (SJS) P3 9:25, est. wall-clock 9:23:46 PM MT",
+   "delta_minutes": -0.58,
+   "note": "message precedes the estimated goal time by about half a minute; the goal wall-clock is itself an estimate (\u00b11 min)"
+  },
+  "message_minutes_since_puck_drop": [
+   11.1,
+   48.9,
+   53.9,
+   59.2,
+   60.1,
+   71.0,
+   72.6,
+   74.5,
+   97.3,
+   98.1,
+   110.6,
+   111.8,
+   113.2,
+   115.4,
+   128.8,
+   129.5,
+   130.3,
+   134.2,
+   135.4,
+   137.8,
+   138.2
+  ]
+ },
+ "models_on_two_presence_games_vs_rest": {
+  "note": "n=2 \u2014 no statistical power. Presence cannot influence results; both games were COL home wins.",
+  "table": {
+   "honest_launcher": {
+    "on_two_games": "2/2",
+    "rest_of_league": "0.557 (n=3067)"
+   },
+   "max_data": {
+    "on_two_games": "2/2",
+    "rest_of_league": "0.565 (n=3067)"
+   },
+   "bookmark_full_INSAMPLE": {
+    "on_two_games": "2/2",
+    "rest_of_league": "0.597 (n=3067)"
+   },
+   "elo_maxdata": {
+    "on_two_games": "2/2",
+    "rest_of_league": "0.563 (n=3067)"
+   },
+   "sim_walkforward": {
+    "on_two_games": "2/2",
+    "rest_of_league": "0.570 (n=3067)"
+   }
+  }
+ },
+ "evidence_inventory": [
+  {
+   "game": "2026-10-28 NJD @ COL (COL 5-2), Ball Arena",
+   "evidence": "repo docs oroboro-os/docs/Avalanche_Devils_Seating_Nodes_Overlays.md record two seat nodes 'from two ticket orders' (Sec 140 row 12 seat 4; Sec 342 row 6 seat 7) and a Nov 17 'Avalanche 10/28 experience' entry; the Nov 23 chat shows highlights were reviewed. Docs say values are synthetic/derived. No message timestamps from that evening exist in the Pip Window chat.",
+   "strength": "tickets/seat records only \u2014 attendance not independently confirmed; no timing data"
+  },
+  {
+   "game": "2026-11-28 SJS @ COL (COL 6-3), Ball Arena",
+   "evidence": "Pip Window chat: 21 of her turns inside the 7:09-9:46 PM MT game window; 'Sharks just scored. Acknowledged' at 9:23:12 PM MT; she asked at 11:05 PM for the game times to be cross-referenced ('tonight's avalanche game at ball arena').",
+   "strength": "her activity during the game is documented; whether she was in the arena or watching on a screen is not stated in any file"
+  },
+  {
+   "game": "other",
+   "evidence": "Searched /workspace, oroboro-repos, chat-export (redacted chat), launcher-only-rerun etc. for ball arena/seat/ticket/watching phrases (case, medical and peterson repos excluded). No other games, venues or screen-watching evidence found.",
+   "strength": "none"
+  }
+ ]
+}

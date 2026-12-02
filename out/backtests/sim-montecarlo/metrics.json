@@ -1,0 +1,545 @@
+{
+ "label": "Monte Carlo NHL simulator, 10,000 sims/game \u2014 speculative modeling only. Bookmark presets use the hindsight-v1 win probability (full-history one has seen every game: in-sample).",
+ "metrics": {
+  "dec1_2026": {
+   "sim_walkforward(honest)": {
+    "n": 9,
+    "acc": 0.6667,
+    "brier": 0.2095,
+    "logloss": 0.6059
+   },
+   "sim_fit_through_Oct31 (honest, unseen only Nov+)": {
+    "n": 9,
+    "acc": 0.6667,
+    "brier": 0.2101,
+    "logloss": 0.6073
+   },
+   "sim_bookmark_preset (IN-SAMPLE)": {
+    "n": 9,
+    "acc": 1.0,
+    "brier": 0.0899,
+    "logloss": 0.3277
+   },
+   "sim_bookmark_Oct31 preset": {
+    "n": 9,
+    "acc": 0.5556,
+    "brier": 0.1979,
+    "logloss": 0.5573
+   },
+   "honest_launcher": {
+    "n": 9,
+    "acc": 0.6667,
+    "brier": 0.2229,
+    "logloss": 0.6375
+   },
+   "max_data_combined": {
+    "n": 9,
+    "acc": 0.7778,
+    "brier": 0.2098,
+    "logloss": 0.6085
+   },
+   "bookmark_full (IN-SAMPLE)": {
+    "n": 9,
+    "acc": 1.0,
+    "brier": 0.0911,
+    "logloss": 0.3303
+   },
+   "bookmark_Oct31": {
+    "n": 9,
+    "acc": 0.6667,
+    "brier": 0.1962,
+    "logloss": 0.554
+   },
+   "elo_maxdata": {
+    "n": 9,
+    "acc": 0.6667,
+    "brier": 0.204,
+    "logloss": 0.5968
+   },
+   "ceiling_estimate": {
+    "acc": 0.645,
+    "note": "Weissbock-Inkpen style luck/skill ceiling re-estimated on our NHL data (~64.5%); published ~62%"
+   }
+  },
+  "heldout_nov2026_dec1": {
+   "sim_walkforward(honest)": {
+    "n": 218,
+    "acc": 0.5734,
+    "brier": 0.241,
+    "logloss": 0.6745
+   },
+   "sim_fit_through_Oct31 (honest, unseen only Nov+)": {
+    "n": 218,
+    "acc": 0.5872,
+    "brier": 0.2417,
+    "logloss": 0.6759
+   },
+   "sim_bookmark_preset (IN-SAMPLE)": {
+    "n": 218,
+    "acc": 0.656,
+    "brier": 0.2123,
+    "logloss": 0.6097
+   },
+   "sim_bookmark_Oct31 preset": {
+    "n": 218,
+    "acc": 0.5183,
+    "brier": 0.253,
+    "logloss": 0.7058
+   },
+   "honest_launcher": {
+    "n": 218,
+    "acc": 0.555,
+    "brier": 0.2447,
+    "logloss": 0.6824
+   },
+   "max_data_combined": {
+    "n": 218,
+    "acc": 0.5229,
+    "brier": 0.2424,
+    "logloss": 0.6773
+   },
+   "bookmark_full (IN-SAMPLE)": {
+    "n": 218,
+    "acc": 0.6606,
+    "brier": 0.2126,
+    "logloss": 0.6103
+   },
+   "bookmark_Oct31": {
+    "n": 218,
+    "acc": 0.5275,
+    "brier": 0.2531,
+    "logloss": 0.7064
+   },
+   "elo_maxdata": {
+    "n": 218,
+    "acc": 0.5413,
+    "brier": 0.2452,
+    "logloss": 0.6831
+   },
+   "ceiling_estimate": {
+    "acc": 0.645,
+    "note": "Weissbock-Inkpen style luck/skill ceiling re-estimated on our NHL data (~64.5%); published ~62%"
+   }
+  },
+  "walkforward_nov2024_oct2026": {
+   "sim_walkforward(honest)": {
+    "n": 2851,
+    "acc": 0.5696,
+    "brier": 0.2394,
+    "logloss": 0.6713
+   },
+   "sim_fit_through_Oct31 (honest, unseen only Nov+)": {
+    "n": 0
+   },
+   "sim_bookmark_preset (IN-SAMPLE)": {
+    "n": 2851,
+    "acc": 0.5935,
+    "brier": 0.234,
+    "logloss": 0.6586
+   },
+   "sim_bookmark_Oct31 preset": {
+    "n": 0
+   },
+   "honest_launcher": {
+    "n": 2851,
+    "acc": 0.5577,
+    "brier": 0.2438,
+    "logloss": 0.6807
+   },
+   "max_data_combined": {
+    "n": 2851,
+    "acc": 0.5682,
+    "brier": 0.242,
+    "logloss": 0.6769
+   },
+   "bookmark_full (IN-SAMPLE)": {
+    "n": 2851,
+    "acc": 0.5928,
+    "brier": 0.2339,
+    "logloss": 0.6582
+   },
+   "bookmark_Oct31": {
+    "n": 2851,
+    "acc": 0.6019,
+    "brier": 0.2302,
+    "logloss": 0.6507
+   },
+   "elo_maxdata": {
+    "n": 2851,
+    "acc": 0.5647,
+    "brier": 0.2424,
+    "logloss": 0.6776
+   },
+   "ceiling_estimate": {
+    "acc": 0.645,
+    "note": "Weissbock-Inkpen style luck/skill ceiling re-estimated on our NHL data (~64.5%); published ~62%"
+   }
+  },
+  "all_nov2024_dec1_2026": {
+   "sim_walkforward(honest)": {
+    "n": 3069,
+    "acc": 0.5699,
+    "brier": 0.2396,
+    "logloss": 0.6715
+   },
+   "sim_fit_through_Oct31 (honest, unseen only Nov+)": {
+    "n": 218,
+    "acc": 0.5872,
+    "brier": 0.2417,
+    "logloss": 0.6759
+   },
+   "sim_bookmark_preset (IN-SAMPLE)": {
+    "n": 3069,
+    "acc": 0.5979,
+    "brier": 0.2325,
+    "logloss": 0.6551
+   },
+   "sim_bookmark_Oct31 preset": {
+    "n": 218,
+    "acc": 0.5183,
+    "brier": 0.253,
+    "logloss": 0.7058
+   },
+   "honest_launcher": {
+    "n": 3069,
+    "acc": 0.5575,
+    "brier": 0.2439,
+    "logloss": 0.6808
+   },
+   "max_data_combined": {
+    "n": 3069,
+    "acc": 0.565,
+    "brier": 0.2421,
+    "logloss": 0.6769
+   },
+   "bookmark_full (IN-SAMPLE)": {
+    "n": 3069,
+    "acc": 0.5976,
+    "brier": 0.2324,
+    "logloss": 0.6548
+   },
+   "bookmark_Oct31": {
+    "n": 3069,
+    "acc": 0.5966,
+    "brier": 0.2318,
+    "logloss": 0.6546
+   },
+   "elo_maxdata": {
+    "n": 3069,
+    "acc": 0.563,
+    "brier": 0.2426,
+    "logloss": 0.678
+   },
+   "ceiling_estimate": {
+    "acc": 0.645,
+    "note": "Weissbock-Inkpen style luck/skill ceiling re-estimated on our NHL data (~64.5%); published ~62%"
+   }
+  }
+ },
+ "exact_score": {
+  "dec1_2026": {
+   "walkforward": {
+    "n": 9,
+    "mode_exact_hit": 0.0,
+    "mean_modal_prob": 0.0796,
+    "winner_right_given_score": 0.5556,
+    "baseline_always_3_2_home": 0.1111,
+    "baseline_best_fixed_score": null
+   },
+   "best_fixed_score": {
+    "score": [
+     3,
+     6
+    ],
+    "hit": 0.2222
+   },
+   "mean_total_sim": 6.113,
+   "mean_total_actual": 6.556,
+   "ot_so_rate_sim": 0.161,
+   "ot_so_rate_actual": 0.333,
+   "heldout_fit_through_Oct31": {
+    "n": 9,
+    "mode_exact_hit": 0.1111,
+    "mean_modal_prob": 0.0789,
+    "winner_right_given_score": 0.7778,
+    "baseline_always_3_2_home": 0.1111,
+    "baseline_best_fixed_score": null
+   },
+   "bookmark_insample": {
+    "n": 9,
+    "mode_exact_hit": 0.1111,
+    "mean_modal_prob": 0.0768,
+    "winner_right_given_score": 1.0,
+    "baseline_always_3_2_home": 0.1111,
+    "baseline_best_fixed_score": null
+   }
+  },
+  "heldout_nov2026_dec1": {
+   "walkforward": {
+    "n": 218,
+    "mode_exact_hit": 0.0734,
+    "mean_modal_prob": 0.0794,
+    "winner_right_given_score": 0.5688,
+    "baseline_always_3_2_home": 0.0688,
+    "baseline_best_fixed_score": null
+   },
+   "best_fixed_score": {
+    "score": [
+     2,
+     3
+    ],
+    "hit": 0.0734
+   },
+   "mean_total_sim": 6.122,
+   "mean_total_actual": 6.307,
+   "ot_so_rate_sim": 0.162,
+   "ot_so_rate_actual": 0.202,
+   "heldout_fit_through_Oct31": {
+    "n": 218,
+    "mode_exact_hit": 0.0734,
+    "mean_modal_prob": 0.0793,
+    "winner_right_given_score": 0.5734,
+    "baseline_always_3_2_home": 0.0688,
+    "baseline_best_fixed_score": null
+   },
+   "bookmark_insample": {
+    "n": 218,
+    "mode_exact_hit": 0.0872,
+    "mean_modal_prob": 0.0787,
+    "winner_right_given_score": 0.6284,
+    "baseline_always_3_2_home": 0.0688,
+    "baseline_best_fixed_score": null
+   }
+  },
+  "walkforward_nov2024_oct2026": {
+   "walkforward": {
+    "n": 2851,
+    "mode_exact_hit": 0.0775,
+    "mean_modal_prob": 0.081,
+    "winner_right_given_score": 0.5654,
+    "baseline_always_3_2_home": 0.0726,
+    "baseline_best_fixed_score": null
+   },
+   "best_fixed_score": {
+    "score": [
+     3,
+     2
+    ],
+    "hit": 0.0726
+   },
+   "mean_total_sim": 6.049,
+   "mean_total_actual": 6.159,
+   "ot_so_rate_sim": 0.164,
+   "ot_so_rate_actual": 0.231,
+   "bookmark_insample": {
+    "n": 2851,
+    "mode_exact_hit": 0.0772,
+    "mean_modal_prob": 0.0805,
+    "winner_right_given_score": 0.5949,
+    "baseline_always_3_2_home": 0.0726,
+    "baseline_best_fixed_score": null
+   }
+  },
+  "all_nov2024_dec1_2026": {
+   "walkforward": {
+    "n": 3069,
+    "mode_exact_hit": 0.0772,
+    "mean_modal_prob": 0.0809,
+    "winner_right_given_score": 0.5657,
+    "baseline_always_3_2_home": 0.0723,
+    "baseline_best_fixed_score": null
+   },
+   "best_fixed_score": {
+    "score": [
+     3,
+     2
+    ],
+    "hit": 0.0723
+   },
+   "mean_total_sim": 6.054,
+   "mean_total_actual": 6.169,
+   "ot_so_rate_sim": 0.164,
+   "ot_so_rate_actual": 0.229,
+   "heldout_fit_through_Oct31": {
+    "n": 218,
+    "mode_exact_hit": 0.0734,
+    "mean_modal_prob": 0.0793,
+    "winner_right_given_score": 0.5734,
+    "baseline_always_3_2_home": 0.0688,
+    "baseline_best_fixed_score": null
+   },
+   "bookmark_insample": {
+    "n": 3069,
+    "mode_exact_hit": 0.0779,
+    "mean_modal_prob": 0.0804,
+    "winner_right_given_score": 0.5973,
+    "baseline_always_3_2_home": 0.0723,
+    "baseline_best_fixed_score": null
+   }
+  }
+ },
+ "zones": {
+  "sim_walkforward": {
+   "zero_miss": {
+    "t": 0.79,
+    "n": 3,
+    "miss": 0,
+    "n_unseen": 1,
+    "miss_unseen": 0
+   },
+   "table": [
+    {
+     "t": 0.6,
+     "n": 1019,
+     "miss": 332,
+     "n_unseen": 63,
+     "miss_unseen": 21
+    },
+    {
+     "t": 0.65,
+     "n": 410,
+     "miss": 101,
+     "n_unseen": 33,
+     "miss_unseen": 10
+    },
+    {
+     "t": 0.7,
+     "n": 131,
+     "miss": 25,
+     "n_unseen": 16,
+     "miss_unseen": 4
+    },
+    {
+     "t": 0.75,
+     "n": 35,
+     "miss": 4,
+     "n_unseen": 5,
+     "miss_unseen": 0
+    },
+    {
+     "t": 0.8,
+     "n": 1,
+     "miss": 0,
+     "n_unseen": 1,
+     "miss_unseen": 0
+    },
+    {
+     "t": 0.85,
+     "n": 0,
+     "miss": 0,
+     "n_unseen": 0,
+     "miss_unseen": 0
+    }
+   ],
+   "max_conf": 0.807
+  },
+  "sim_fit_through_Oct31": {
+   "zero_miss": {
+    "t": 0.75,
+    "n": 5,
+    "miss": 0,
+    "n_unseen": 5,
+    "miss_unseen": 0
+   },
+   "table": [
+    {
+     "t": 0.6,
+     "n": 63,
+     "miss": 21,
+     "n_unseen": 63,
+     "miss_unseen": 21
+    },
+    {
+     "t": 0.65,
+     "n": 31,
+     "miss": 10,
+     "n_unseen": 31,
+     "miss_unseen": 10
+    },
+    {
+     "t": 0.7,
+     "n": 15,
+     "miss": 4,
+     "n_unseen": 15,
+     "miss_unseen": 4
+    },
+    {
+     "t": 0.75,
+     "n": 5,
+     "miss": 0,
+     "n_unseen": 5,
+     "miss_unseen": 0
+    },
+    {
+     "t": 0.8,
+     "n": 0,
+     "miss": 0,
+     "n_unseen": 0,
+     "miss_unseen": 0
+    },
+    {
+     "t": 0.85,
+     "n": 0,
+     "miss": 0,
+     "n_unseen": 0,
+     "miss_unseen": 0
+    }
+   ],
+   "max_conf": 0.798
+  },
+  "sim_bookmark_IN_SAMPLE": {
+   "zero_miss": {
+    "t": 0.92,
+    "n": 27,
+    "miss": 0,
+    "n_unseen": 0,
+    "miss_unseen": 0
+   },
+   "table": [
+    {
+     "t": 0.6,
+     "n": 1630,
+     "miss": 544,
+     "n_unseen": 0,
+     "miss_unseen": 0
+    },
+    {
+     "t": 0.65,
+     "n": 1104,
+     "miss": 337,
+     "n_unseen": 0,
+     "miss_unseen": 0
+    },
+    {
+     "t": 0.7,
+     "n": 739,
+     "miss": 197,
+     "n_unseen": 0,
+     "miss_unseen": 0
+    },
+    {
+     "t": 0.75,
+     "n": 456,
+     "miss": 94,
+     "n_unseen": 0,
+     "miss_unseen": 0
+    },
+    {
+     "t": 0.8,
+     "n": 282,
+     "miss": 44,
+     "n_unseen": 0,
+     "miss_unseen": 0
+    },
+    {
+     "t": 0.85,
+     "n": 142,
+     "miss": 12,
+     "n_unseen": 0,
+     "miss_unseen": 0
+    }
+   ],
+   "max_conf": 0.993
+  }
+ }
+}
