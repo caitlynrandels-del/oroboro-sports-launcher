@@ -1,0 +1,71 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="theme-color" content="#0b1020"><title>Oroboro World Model</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent;touch-action:manipulation}body{margin:0;background:#0b1020;color:#e6ecff;font:14px -apple-system,system-ui,sans-serif;padding:env(safe-area-inset-top) 10px 40px;-webkit-user-select:none;user-select:none}
+h1{font-size:17px;margin:10px 0 2px}small,.mut{color:#8d9ac4}.card{background:#141b34;border-radius:12px;padding:10px;margin:8px 0}
+canvas{width:100%;display:block;border-radius:8px;background:#0e1530;touch-action:none}
+button{background:#25316a;color:#fff;border:0;border-radius:8px;padding:9px 11px;margin:3px 3px 0 0;font-size:13px}button.a{background:#0a7d6b}button.w{background:#7d4a0a}
+.n{display:flex;align-items:center;margin:5px 0;gap:8px}.n .l{width:112px;font-size:12px}.bar{flex:1;height:30px;background:#0e1530;border-radius:6px;position:relative;touch-action:none;overflow:hidden}.bar i{position:absolute;left:0;top:0;bottom:0;background:#2f6bff}.bar.pin i{background:#c0892b}.n .v{width:34px;text-align:right;font-size:12px}
+.row{display:flex;gap:6px;flex-wrap:wrap;align-items:center}.k{font-size:12px;line-height:1.5}pre{white-space:pre-wrap;font-size:11px;max-height:160px;overflow:auto;margin:4px 0 0}
+</style></head><body>
+<h1>Oroboro World Model</h1><small>Speculative modeling only. Not affiliated with any league. input: physical interaction → output: environmental response · observer: you · state: continuous · relationships: dynamic · memory: persistent</small>
+<div class="card"><canvas id="rink" height="190"></canvas>
+<div class="row k"><span id="score"></span><span id="wp"></span><span id="stage" class="mut"></span></div>
+<div class="row"><button id="tiltb">Enable tilt</button><button id="shk">Shake</button><button id="bm">Bookmark</button><button id="rc">Recall last</button></div>
+<small>Tilt the phone to slide the puck · drag in the rink to push it · shake (or tap Shake) adds luck · long-press a bar to pin it</small></div>
+<div class="card"><b>Nodes</b> <small>drag a bar; coupled nodes move too; dragging two together strengthens their link</small><div id="nodes"></div></div>
+<div class="card"><b>Projections</b><canvas id="ch" height="170"></canvas><small>Win odds as the game plays out (blue) · projected points over 82 games (green)</small></div>
+<div class="card"><b>Self-recognition & consolidation</b><div class="row"><button class="a" id="cons">Recognize + merge</button><button class="w" id="force">Force-merge same role</button><button id="undo">Undo</button><button id="exp">Export JSON</button><button id="imp">Import JSON</button><button id="rst">Reset</button></div>
+<div class="k" id="clog">No merges yet.</div><pre id="io" hidden></pre><input type="file" id="file" accept=".json" hidden></div>
+<div class="card"><b>Alignment to Caitlyn's repos</b><div class="k" id="al"></div></div>
+<script>/*WM*/</script>
+<script>
+(function(){'use strict';var W=new WorldModel.World(),store=new WorldModel.Store(),$=function(i){return document.getElementById(i)};
+var AL=/*AL*/null,CL=/*CL*/null;
+function renderNodes(){var h='';W.nodes.forEach(function(n){h+='<div class="n"><div class="l">'+n.label+(n.alias.length?' <small>+'+n.alias.length+'</small>':'')+'<br><small>'+n.src[0]+'</small></div><div class="bar'+(n.pin?' pin':'')+'" data-id="'+n.id+'"><i style="width:'+(n.v*100)+'%"></i></div><div class="v">'+n.v.toFixed(2)+'</div></div>'});$('nodes').innerHTML=h}
+var dirty=true,saveT=0;
+function bindBars(){var host=$('nodes'),act={},lp={};
+host.addEventListener('pointerdown',function(e){var b=e.target.closest('.bar');if(!b)return;b.setPointerCapture(e.pointerId);var id=b.dataset.id;act[e.pointerId]={id:id,x:e.clientX,w:b.clientWidth};
+  lp[e.pointerId]=setTimeout(function(){W.longpress(id);act[e.pointerId]=null;dirty=true},550);e.preventDefault()});
+host.addEventListener('pointermove',function(e){var a=act[e.pointerId];if(!a)return;var d=(e.clientX-a.x)/a.w;if(Math.abs(d)>.004){clearTimeout(lp[e.pointerId]);W.drag(a.id,d);a.x=e.clientX;dirty=true}});
+function up(e){clearTimeout(lp[e.pointerId]);act[e.pointerId]=null;queueSave()}host.addEventListener('pointerup',up);host.addEventListener('pointercancel',up)}
+var rink=$('rink'),rx=rink.getContext('2d'),ch=$('ch'),cx=ch.getContext('2d');
+function fit(c){var r=c.getBoundingClientRect(),d=window.devicePixelRatio||1;c.width=r.width*d;c.height=c.getAttribute('height')*d;c._d=d}
+function drawRink(){var w=rink.width,h=rink.height;rx.clearRect(0,0,w,h);rx.strokeStyle='#8fb4ff';rx.lineWidth=2*rink._d;rx.beginPath();var r=26*rink._d;rx.moveTo(r,2);rx.arcTo(w-2,2,w-2,h-2,r);rx.arcTo(w-2,h-2,2,h-2,r);rx.arcTo(2,h-2,2,2,r);rx.arcTo(2,2,w-2,2,r);rx.closePath();rx.stroke();
+ rx.strokeStyle='#cc3b3b';rx.beginPath();rx.moveTo(w/2,4);rx.lineTo(w/2,h-4);rx.stroke();rx.strokeStyle='#3b6bcc';[.33,.67].forEach(function(f){rx.beginPath();rx.moveTo(w*f,4);rx.lineTo(w*f,h-4);rx.stroke()});
+ W.sk.forEach(function(s){rx.fillStyle=s.team?'#ff7a7a':'#7ab0ff';rx.beginPath();rx.arc(s.x*w,s.y*h,4*rink._d,0,7);rx.fill()});
+ var o=W.out,e=Math.min(1,o.energy*2);rx.fillStyle='#fff';rx.shadowColor='#6af';rx.shadowBlur=(6+14*e)*rink._d;rx.beginPath();rx.arc(W.puck.x*w,W.puck.y*h,5*rink._d,0,7);rx.fill();rx.shadowBlur=0}
+function drawChart(){var w=ch.width,h=ch.height,o=W.out;cx.clearRect(0,0,w,h);cx.strokeStyle='#27336b';cx.lineWidth=1;cx.strokeRect(0,0,w,h);
+ function line(a,col,lo,hi){cx.strokeStyle=col;cx.lineWidth=2*ch._d;cx.beginPath();a.forEach(function(v,i){var x=i/(a.length-1)*w,y=h-(v-lo)/(hi-lo)*(h-8)-4;i?cx.lineTo(x,y):cx.moveTo(x,y)});cx.stroke()}
+ line(o.series,'#4f8bff',0,1);var mx=Math.max.apply(null,o.proj)||1;line(o.proj,'#2fd18f',0,Math.max(mx,164));cx.fillStyle='#8d9ac4';cx.font=10*ch._d+'px sans-serif';cx.fillText('50%',4,h/2-3)}
+var last=0;function frame(t){var dt=Math.min(.05,(t-last)/1000||1/60);last=t;W.tick(dt);drawRink();
+ if(dirty||(W.tick_n%6===0)){drawChart();$('wp').textContent='Home win '+(W.out.winP*100).toFixed(1)+'%  xG '+W.out.xh.toFixed(2)+'-'+W.out.xa.toFixed(2);$('score').textContent='Sim '+W.score.h+'-'+W.score.a;$('stage').textContent=W.STAGES?'':'';
+  if(dirty){renderNodes();dirty=false}}
+ requestAnimationFrame(frame)}
+function queueSave(){clearTimeout(saveT);saveT=setTimeout(function(){store.save(W.snapshot())},400)}
+function logUI(){var c=W.consolidations;$('clog').innerHTML=c.length?c.slice(-6).map(function(e){return e.kind+': <b>'+e.kept+'</b> ← '+([].concat(e.folded).join(','))+' <small>('+e.why+')</small>'}).join('<br>'):'No merges yet.'}
+function show(s){var p=$('io');p.hidden=false;p.textContent=s}
+W.onHaptic=function(h){if(navigator.vibrate)try{navigator.vibrate(Math.round(10+h*30))}catch(e){}};
+$('tiltb').onclick=function(){function on(){window.addEventListener('deviceorientation',function(e){W.setTilt(e.beta-40,e.gamma)});$('tiltb').textContent='Tilt on'}
+ if(window.DeviceOrientationEvent&&typeof DeviceOrientationEvent.requestPermission==='function')DeviceOrientationEvent.requestPermission().then(function(r){if(r==='granted')on();else $('tiltb').textContent='Tilt denied'}).catch(function(){$('tiltb').textContent='Tilt unavailable'});
+ else if(window.DeviceOrientationEvent)on();else $('tiltb').textContent='No tilt sensor'};
+var ax=0,ay=0,az=0,ls=0;window.addEventListener('devicemotion',function(e){var a=e.accelerationIncludingGravity;if(!a)return;var d=Math.abs(a.x-ax)+Math.abs(a.y-ay)+Math.abs(a.z-az);ax=a.x;ay=a.y;az=a.z;var n=Date.now();if(d>35&&n-ls>800){ls=n;W.shake(1);dirty=true;queueSave()}});
+$('shk').onclick=function(){W.shake(1);dirty=true;queueSave()};
+$('bm').onclick=function(){W.bookmark('manual');queueSave();show('Bookmarked ('+W.bookmarks.length+' saved)')};
+$('rc').onclick=function(){if(W.recall(W.bookmarks.length-1)){dirty=true;show('Recalled')}else show('No bookmarks yet')};
+var rp={};rink.addEventListener('pointerdown',function(e){rink.setPointerCapture(e.pointerId);rp[e.pointerId]=[e.clientX,e.clientY]});
+rink.addEventListener('pointermove',function(e){var p=rp[e.pointerId];if(!p)return;var r=rink.getBoundingClientRect();W.puck.vx+=(e.clientX-p[0])/r.width*3;W.puck.vy+=(e.clientY-p[1])/r.height*3;p[0]=e.clientX;p[1]=e.clientY;W.input({type:'push',d:.1})});
+rink.addEventListener('pointerup',function(e){delete rp[e.pointerId];if(navigator.vibrate)try{navigator.vibrate(8)}catch(x){}});
+$('cons').onclick=function(){var r=W.consolidate();logUI();dirty=true;queueSave();show(r.merged.length?JSON.stringify(r.merged,null,1):'Nothing equivalent found. Try Force-merge.')};
+$('force').onclick=function(){var r=W.consolidate({force:true});logUI();dirty=true;queueSave();show(r.merged.length?'Merged '+r.merged.length+' (Undo available)':'Nothing to merge')};
+$('undo').onclick=function(){show(W.undo()?'Undone':'Nothing to undo');logUI();dirty=true;queueSave()};
+$('exp').onclick=function(){var s=W.exportJSON();show(s);var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([s],{type:'application/json'}));a.download='world-model-state.json';a.click()};
+$('imp').onclick=function(){$('file').click()};$('file').onchange=function(){var f=this.files[0];if(!f)return;f.text().then(function(t){try{W.importJSON(t);dirty=true;logUI();queueSave();show('Imported')}catch(e){show('Import failed: '+e.message)}})};
+$('rst').onclick=function(){if(confirm('Reset world and memory?')){W.reset();dirty=true;logUI();queueSave()}};
+document.addEventListener('visibilitychange',function(){if(document.hidden)store.save(W.snapshot())});
+function alUI(){if(!AL)return;var f=['input','output','state','relationships','memory'],h='<b>'+AL.n+' repos</b> reviewed (strong or partial hits):<br>';f.forEach(function(k){h+=k+': '+AL.cov[k]+' · '});h+='<br>Link-only: '+AL.link.join(', ')+'<br>Build-time consolidation: '+CL.stats.clusters+' clusters merging '+CL.stats.functions_merged+' implementations. Top: '+CL.clusters.slice(0,5).map(function(c){return c.canonical_name+'('+c.n+')'}).join(', ');$('al').innerHTML=h}
+bindBars();fit(rink);fit(ch);window.addEventListener('resize',function(){fit(rink);fit(ch)});alUI();
+store.load().then(function(s){if(s){try{W.restore(s)}catch(e){}}logUI();dirty=true;requestAnimationFrame(frame)});
+window.__W=W;
+})();
+</script></body></html>
