@@ -1,0 +1,26 @@
+{
+ "nhl@20261201": {
+  "identical": true,
+  "n_games": 9
+ },
+ "nhl@20260115": {
+  "identical": true,
+  "n_games": 10
+ },
+ "nba@20261201": {
+  "identical": true,
+  "n_games": 8
+ },
+ "nba@20260115": {
+  "identical": true,
+  "n_games": 9
+ },
+ "ncaam@20261201": {
+  "identical": true,
+  "n_games": 65
+ },
+ "ncaam@20260115": {
+  "identical": true,
+  "n_games": 49
+ }
+}
