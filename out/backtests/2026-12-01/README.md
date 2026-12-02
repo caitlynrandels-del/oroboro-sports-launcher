@@ -49,3 +49,32 @@ Calibration (`calibration.csv`) is good for NBA/NCAAM; NHL slightly over-confide
 
 ## Files
 `dec1_2026_games.csv/json`, `metrics.json`, `by_period.csv`, `calibration.csv`, `scored_all_games.csv`, `sealed/sealed_predictions.part00-04.jsonl` (concatenate in order to rebuild `sealed_predictions.jsonl`, sha256 e8081d25…360d16e; GitHub transport limit forced the split), `commit_log.json`, `leak_test.json`, `code/`. Progress log: `../progress.md`.
+
+---
+# Jar-learning extension ("bins become jars") — SPECULATIVE MODELING ONLY
+Request: let the model create its own bins from data and promote the ones that keep carrying signal into persistent "jars".
+**Implementation (`code/jars.py`, `code/run_jars.py`)** — a strictly online layer on top of the sealed launcher probability (`p_launcher`), per sport:
+* **Bins are created from data, not hand-picked:** quantile intervals of 15 continuous context features (launcher prob, rating margin/σ, strength gap, predicted total, form, head-to-head, rest diff/home rest/away rest,
+  home/away split, days into season, games played by each team, each team's win/loss streak), every value of 6 categorical features (weekday, tip-off time bucket, neutral site, favourite-is-home, season/era, both-teams-known),
+  team-id bins (home team / away team), an ALL-games calibration bin, and **every 2-way conjunction** of 15 of those features (~2,500–5,800 live candidate bins per sport). Quantile edges come from past rows only and are refreshed on 2025-01-01, 2025-11-01, 2026-11-01.
+* **Evidence per bin:** decayed (half-life 250 d) residual `y − p_final` and variance `Σp(1−p)`, plus odd/even split-half sums.
+* **Promotion to jar:** n≥80, |z|≥3.5, same sign with |z|≥1.5 in both split halves, effect ≥0.05 logit; one promotion per sport per day, skipped if >80 % of its games overlap an existing jar (bitset Jaccard).
+* **Jar effect** = Bayesian posterior mean of the leave-one-out residual, `Σr/(Σv+30)` logit, clipped ±0.6; total adjustment clipped ±1 logit. **Retire (decay):** ≥100 games and |z|<1 or sign flip. **Merge:** adjacent same-feature interval jars with same-sign similar effects. Stale bins are pruned.
+* Parameters were fixed a priori (not tuned on any scored data). I did change the *mechanics* once after looking at the jar event log (added redundancy check/one-promotion-per-day, made iteration deterministic), before any accuracy was scored.
+* **Walk-forward + sealed:** each day's jar predictions are produced before that day's outcomes are touched (`sealed_jar_predictions.jsonl`, SHA-256 chain head `e95b89f9…feb4a`, `jar_commit_log.json`); leak test `jar_leak_test.json` (scrambled outcomes ≥ 2026-12-01 and ≥ 2026-01-15 → identical predictions on those days, all True). Scoring again under masked labels with a hash-committed key.
+* Logs: `jar_events.jsonl` (bin-edge creation, promoted / retired / merged / pruned), `jar_milestone_snapshots.json`, `jars_used_for_Dec1.csv`, `final_jars_after_Dec1.csv`, and `../progress.md` ([Jars] milestones).
+
+## Jar results (label `launcher_jars` vs `launcher` = no jars)
+| slice | n | launcher_jars acc / Brier / LL | launcher (no jars) | launcher_plain | Elo |
+|---|---|---|---|---|---|
+| Dec 1 2026, all | 82 | .707 / .1652 / .4772 | .683 / .1684 / .4863 | .732 / .1649 / .4746 | .671 / .2036 / .5920 |
+| Nov 2026, all | 2,069 | .755 / .1554 / .4615 | .752 / .1570 / .4664 | .757 / .1543 / .4567 | .731 / .1868 / .5570 |
+| Feb 2025–Nov 2026, all | 14,743 | .697 / .1887 / .5499 | .697 / .1884 / .5495 | .701 / .1868 / .5445 | .684 / .2032 / .5925 |
+Per sport (longitudinal): NHL .556/.2441 (no change), NBA .666/.2077 (marginally worse), NCAAM .738/.1713 (no change). Dec 1: the only changes were two NCAAM picks flipped to HIT (UNCG@VMI, MER@GAST, both coin-flips) — the jars never fired for NHL/NBA that day.
+**Honest read:** the jar layer is roughly neutral overall (slightly better in Nov 2026 for NCAAM, slightly worse over the long run). With thousands of candidate bins and a |z|≥3.5 bar, many promoted jars are probably noise (31 promoted/19 retired for NCAAM; only one jar each for NHL and NBA ever, both borderline). The jars that look real are interpretable "early-season / unknown-team" regimes in NCAAM (`gp_a<1`, `gp_h<2`, `known=False`: home teams do ~7–9 pp better than the base model expects when a team has played ≤1 games or is unseen) and a persistent `neutral=False` jar (home advantage slightly overstated, −3 pp). The plain (unweighted, no-jar-salience) model still scores best on Brier/log loss, so there is no evidence yet that the jar machinery adds value.
+
+## Jars active on Dec 1 (state through Nov 30; sport, definition, games since promotion, learned logit effect on home-win odds)
+NHL: `rest_h≥3 & hsplit≥0.592` (127, −0.14). NBA: `gap<0.181 & rest_a<2` (26, −0.06).
+NCAAM: `gp_a<1` (557, +0.37); `rest_d<−1 & rest_a≥6` (49, +0.34); `rest_d<−2 & sday<22` (14, +0.31); `gp_h<2` (719, +0.30); `known=False` (203, +0.29); `rest_d<−1 & sday<22` (54, +0.26); `sday<22 & strk_h∈[1,2)` (194, +0.24); `rest_a≥7 & sday<8` (297, +0.17); `gap∈[0.667,1.02) & strk_a∈[1,2)` (151, −0.15); `rest_d∈[0,1) & sday<8` (342, +0.14); `neutral=False` (10,132, −0.13); `rest_h≥7 & sday<8` (230, +0.11). (Full table incl. dates: `jars_used_for_Dec1.csv`.)
+
+`sealed_jar_predictions.jsonl` is published as `sealed_jar/sealed_jar_predictions.part00-01.jsonl` (concatenate to rebuild; sha256 ca036612…726774).
