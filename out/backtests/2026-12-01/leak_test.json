@@ -1,0 +1,38 @@
+{
+ "nhl@20261201": {
+  "true": true,
+  "false": true,
+  "features": true,
+  "gates_prior_equal": true
+ },
+ "nhl@20260115": {
+  "true": true,
+  "false": true,
+  "features": true,
+  "gates_prior_equal": true
+ },
+ "nba@20261201": {
+  "true": true,
+  "false": true,
+  "features": true,
+  "gates_prior_equal": true
+ },
+ "nba@20260115": {
+  "true": true,
+  "false": true,
+  "features": true,
+  "gates_prior_equal": true
+ },
+ "ncaam@20261201": {
+  "true": true,
+  "false": true,
+  "features": true,
+  "gates_prior_equal": true
+ },
+ "ncaam@20260115": {
+  "true": true,
+  "false": true,
+  "features": true,
+  "gates_prior_equal": true
+ }
+}
