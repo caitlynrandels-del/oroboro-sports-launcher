@@ -1,0 +1,2 @@
+(self, width=1000, height=1000) ['add_particle', 'get_state_snapshot', 'step']
+['evaluate', 'observe', 'set_position', 'set_velocity', 'update'] ['add_transition', 'update']

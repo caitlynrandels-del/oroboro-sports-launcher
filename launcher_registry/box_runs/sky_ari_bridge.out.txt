@@ -1,0 +1,4 @@
+Node: Node(identity='sky-core', state={'mode': 'observe', 'load': 0.34}, relationships=['sensor-net', 'planner'], dependencies=['memory-store', 'event-bus'], history=['booted', 'baseline-scan'])
+Event: Event(change='incoming workload spike', cause='new request burst', severity=0.72, uncertainty=0.15)
+Decision: Decision(options=['scale_workers', 'defer_low_priority'], predicted_outcomes={'scale_workers': 'stabilize latency quickly', 'defer_low_priority': 'reduce load with slower completion'}, selected_action='scale_workers')
+Memory: Memory(result='latency remained below threshold', lesson_learned='early scaling is safer during burst patterns')
