@@ -1,0 +1,148 @@
+{
+ "nhl": [
+  {
+   "jar": 1,
+   "definition": "rest_h\u2208[3,+inf) & hsplit\u2208[0.592,+inf)",
+   "born": 739552,
+   "games_since_promotion": 127,
+   "games_at_promotion": 85,
+   "effect_logit": -0.1422,
+   "effect_pp_at_50pct": -3.55,
+   "merged_from": []
+  }
+ ],
+ "nba": [
+  {
+   "jar": 1,
+   "definition": "gap\u2208[-inf,0.181) & rest_a\u2208[-inf,2)",
+   "born": 739680,
+   "games_since_promotion": 31,
+   "games_at_promotion": 87,
+   "effect_logit": -0.0483,
+   "effect_pp_at_50pct": -1.21,
+   "merged_from": []
+  }
+ ],
+ "ncaam": [
+  {
+   "jar": 23,
+   "definition": "gp_a\u2208[-inf,1)",
+   "born": 739575,
+   "games_since_promotion": 569,
+   "games_at_promotion": 352,
+   "effect_logit": 0.374,
+   "effect_pp_at_50pct": 9.24,
+   "merged_from": []
+  },
+  {
+   "jar": 31,
+   "definition": "rest_d\u2208[-inf,-1) & rest_a\u2208[6,+inf)",
+   "born": 739945,
+   "games_since_promotion": 87,
+   "games_at_promotion": 246,
+   "effect_logit": 0.309,
+   "effect_pp_at_50pct": 7.66,
+   "merged_from": []
+  },
+  {
+   "jar": 30,
+   "definition": "rest_d\u2208[-inf,-2) & sday\u2208[-inf,22)",
+   "born": 739940,
+   "games_since_promotion": 14,
+   "games_at_promotion": 177,
+   "effect_logit": 0.3088,
+   "effect_pp_at_50pct": 7.66,
+   "merged_from": []
+  },
+  {
+   "jar": 16,
+   "definition": "gp_h\u2208[-inf,2)",
+   "born": 739558,
+   "games_since_promotion": 719,
+   "games_at_promotion": 169,
+   "effect_logit": 0.3031,
+   "effect_pp_at_50pct": 7.52,
+   "merged_from": []
+  },
+  {
+   "jar": 29,
+   "definition": "rest_d\u2208[-inf,-1) & sday\u2208[-inf,22)",
+   "born": 739938,
+   "games_since_promotion": 54,
+   "games_at_promotion": 199,
+   "effect_logit": 0.2583,
+   "effect_pp_at_50pct": 6.42,
+   "merged_from": []
+  },
+  {
+   "jar": 28,
+   "definition": "sday\u2208[-inf,22) & strk_h\u2208[1,2)",
+   "born": 739926,
+   "games_since_promotion": 194,
+   "games_at_promotion": 101,
+   "effect_logit": 0.2411,
+   "effect_pp_at_50pct": 6.0,
+   "merged_from": []
+  },
+  {
+   "jar": 3,
+   "definition": "known=False",
+   "born": 739212,
+   "games_since_promotion": 276,
+   "games_at_promotion": 82,
+   "effect_logit": 0.1902,
+   "effect_pp_at_50pct": 4.74,
+   "merged_from": []
+  },
+  {
+   "jar": 19,
+   "definition": "rest_a\u2208[7,+inf) & sday\u2208[-inf,8)",
+   "born": 739562,
+   "games_since_promotion": 297,
+   "games_at_promotion": 264,
+   "effect_logit": 0.1697,
+   "effect_pp_at_50pct": 4.23,
+   "merged_from": []
+  },
+  {
+   "jar": 27,
+   "definition": "gap\u2208[0.667,1.02) & strk_a\u2208[1,2)",
+   "born": 739656,
+   "games_since_promotion": 153,
+   "games_at_promotion": 404,
+   "effect_logit": -0.1633,
+   "effect_pp_at_50pct": -4.07,
+   "merged_from": []
+  },
+  {
+   "jar": 20,
+   "definition": "rest_d\u2208[0,1) & sday\u2208[-inf,8)",
+   "born": 739563,
+   "games_since_promotion": 342,
+   "games_at_promotion": 306,
+   "effect_logit": 0.1399,
+   "effect_pp_at_50pct": 3.49,
+   "merged_from": []
+  },
+  {
+   "jar": 4,
+   "definition": "neutral=False",
+   "born": 739253,
+   "games_since_promotion": 10268,
+   "games_at_promotion": 2376,
+   "effect_logit": -0.1381,
+   "effect_pp_at_50pct": -3.45,
+   "merged_from": []
+  },
+  {
+   "jar": 18,
+   "definition": "rest_h\u2208[7,+inf) & sday\u2208[-inf,8)",
+   "born": 739561,
+   "games_since_promotion": 230,
+   "games_at_promotion": 221,
+   "effect_logit": 0.1114,
+   "effect_pp_at_50pct": 2.78,
+   "merged_from": []
+  }
+ ]
+}
