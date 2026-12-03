@@ -1,0 +1,392 @@
+{
+ "label": "SPECULATIVE MODELING ONLY. Dec 2, 2026 (America/Chicago; ESPN scoreboard date 20261202) scored as truly new, unseen games. Not betting or financial advice.",
+ "scored_at_America_Chicago": "2026-12-03T09:08:01.479839-06:00",
+ "espn_date": "20261202",
+ "timezone_note": "ESPN date 20261202 matches America/Chicago calendar date 2026-12-02 for this slate (latest tip 9:30 PM CT).",
+ "source": "https://site.api.espn.com/apis/site/v2/sports/{nhl,nba,mens-college-basketball}/scoreboard?dates=20261202 (NCAAM groups=50)",
+ "bookmark": {
+  "name": "hindsight-v1",
+  "frozen_at_America_Chicago": "2026-12-02T16:48:52.351728-06:00",
+  "source_run": "out/backtests/hindsight-fit (commit 75f4410711d35deebb1c8d72f5c480acd17763e6 on main)",
+  "hashes_verified": true,
+  "hash_ok": {
+   "out/bookmarks/hindsight-v1/code/build_page.py": true,
+   "out/bookmarks/hindsight-v1/code/hs_build_data.py": true,
+   "out/bookmarks/hindsight-v1/code/hs_fit.py": true,
+   "out/bookmarks/hindsight-v1/code/hs_model.py": true,
+   "out/bookmarks/hindsight-v1/code/hs_prep.py": true,
+   "out/bookmarks/hindsight-v1/code/node_graph.py": true,
+   "out/bookmarks/hindsight-v1/code/nodes_template.html": true,
+   "out/bookmarks/hindsight-v1/dec1_2026_hindsight.csv": true,
+   "out/bookmarks/hindsight-v1/fitted_params.json": true,
+   "out/bookmarks/hindsight-v1/metrics.json": true,
+   "out/bookmarks/hindsight-v1/node_graph.json": true
+  },
+  "note": "Weights/code were not refit. Team offsets and node weights come from fitted_params.json. Season ratings mh_all use each team's 2026-27 results through Dec 1 only (Dec 2 outcomes excluded). Oasis N for Dec 2 is the sport-mean N from the frozen training table, because the original in-sample N used the game's own result (the main leak behind the near-100% in-sample fit; oasis weight on N was 0.91). T/C/R are pre-game. Feature standardization uses frozen training mu/sd."
+ },
+ "n_scored": 85,
+ "by_sport": {
+  "nhl": 3,
+  "nba": 11,
+  "ncaam": 71
+ },
+ "n_skipped_on_dec2_slate": 0,
+ "dec3_scheduled_not_scored": 44,
+ "skipped": [],
+ "metrics": {
+  "all": {
+   "hindsight_v1_frozen": {
+    "n": 85,
+    "hits": 61,
+    "misses": 24,
+    "acc": 0.7176,
+    "brier": 0.2071,
+    "logloss": 0.6789
+   },
+   "hindsight_v1_oct31": {
+    "n": 85,
+    "hits": 46,
+    "misses": 39,
+    "acc": 0.5412,
+    "brier": 0.2723,
+    "logloss": 0.7607
+   },
+   "honest_launcher": {
+    "n": 85,
+    "hits": 65,
+    "misses": 20,
+    "acc": 0.7647,
+    "brier": 0.1661,
+    "logloss": 0.4885
+   },
+   "max_data_stack": {
+    "n": 85,
+    "hits": 62,
+    "misses": 23,
+    "acc": 0.7294,
+    "brier": 0.1645,
+    "logloss": 0.4818
+   },
+   "max_data_stack_oct31_style": {
+    "n": 85,
+    "hits": 63,
+    "misses": 22,
+    "acc": 0.7412,
+    "brier": 0.1645,
+    "logloss": 0.4829
+   },
+   "max_data_elo": {
+    "n": 85,
+    "hits": 63,
+    "misses": 22,
+    "acc": 0.7412,
+    "brier": 0.1728,
+    "logloss": 0.5172
+   },
+   "honest_plain": {
+    "n": 85,
+    "hits": 63,
+    "misses": 22,
+    "acc": 0.7412,
+    "brier": 0.1659,
+    "logloss": 0.4841
+   },
+   "elo_old": {
+    "n": 85,
+    "hits": 60,
+    "misses": 25,
+    "acc": 0.7059,
+    "brier": 0.1998,
+    "logloss": 0.5878
+   },
+   "market_moneyline_benchmark": {
+    "n": 74,
+    "hits": 51,
+    "misses": 23,
+    "acc": 0.6892,
+    "brier": 0.1909,
+    "logloss": 0.5507
+   }
+  },
+  "nhl": {
+   "hindsight_v1_frozen": {
+    "n": 3,
+    "hits": 1,
+    "misses": 2,
+    "acc": 0.3333,
+    "brier": 0.3633,
+    "logloss": 0.9412
+   },
+   "hindsight_v1_oct31": {
+    "n": 3,
+    "hits": 1,
+    "misses": 2,
+    "acc": 0.3333,
+    "brier": 0.3816,
+    "logloss": 0.989
+   },
+   "honest_launcher": {
+    "n": 3,
+    "hits": 2,
+    "misses": 1,
+    "acc": 0.6667,
+    "brier": 0.2328,
+    "logloss": 0.6579
+   },
+   "max_data_stack": {
+    "n": 3,
+    "hits": 2,
+    "misses": 1,
+    "acc": 0.6667,
+    "brier": 0.234,
+    "logloss": 0.6611
+   },
+   "max_data_stack_oct31_style": {
+    "n": 3,
+    "hits": 2,
+    "misses": 1,
+    "acc": 0.6667,
+    "brier": 0.245,
+    "logloss": 0.6832
+   },
+   "max_data_elo": {
+    "n": 3,
+    "hits": 1,
+    "misses": 2,
+    "acc": 0.3333,
+    "brier": 0.274,
+    "logloss": 0.7425
+   },
+   "honest_plain": {
+    "n": 3,
+    "hits": 2,
+    "misses": 1,
+    "acc": 0.6667,
+    "brier": 0.2443,
+    "logloss": 0.6817
+   },
+   "elo_old": {
+    "n": 3,
+    "hits": 1,
+    "misses": 2,
+    "acc": 0.3333,
+    "brier": 0.2873,
+    "logloss": 0.7698
+   },
+   "market_moneyline_benchmark": {
+    "n": 3,
+    "hits": 1,
+    "misses": 2,
+    "acc": 0.3333,
+    "brier": 0.2803,
+    "logloss": 0.754
+   }
+  },
+  "nba": {
+   "hindsight_v1_frozen": {
+    "n": 11,
+    "hits": 7,
+    "misses": 4,
+    "acc": 0.6364,
+    "brier": 0.2243,
+    "logloss": 0.6354
+   },
+   "hindsight_v1_oct31": {
+    "n": 11,
+    "hits": 6,
+    "misses": 5,
+    "acc": 0.5455,
+    "brier": 0.3484,
+    "logloss": 1.0469
+   },
+   "honest_launcher": {
+    "n": 11,
+    "hits": 7,
+    "misses": 4,
+    "acc": 0.6364,
+    "brier": 0.234,
+    "logloss": 0.664
+   },
+   "max_data_stack": {
+    "n": 11,
+    "hits": 7,
+    "misses": 4,
+    "acc": 0.6364,
+    "brier": 0.2436,
+    "logloss": 0.6891
+   },
+   "max_data_stack_oct31_style": {
+    "n": 11,
+    "hits": 7,
+    "misses": 4,
+    "acc": 0.6364,
+    "brier": 0.2423,
+    "logloss": 0.6839
+   },
+   "max_data_elo": {
+    "n": 11,
+    "hits": 7,
+    "misses": 4,
+    "acc": 0.6364,
+    "brier": 0.2482,
+    "logloss": 0.7092
+   },
+   "honest_plain": {
+    "n": 11,
+    "hits": 8,
+    "misses": 3,
+    "acc": 0.7273,
+    "brier": 0.2423,
+    "logloss": 0.6907
+   },
+   "elo_old": {
+    "n": 11,
+    "hits": 7,
+    "misses": 4,
+    "acc": 0.6364,
+    "brier": 0.2575,
+    "logloss": 0.7479
+   },
+   "market_moneyline_benchmark": {
+    "n": 11,
+    "hits": 6,
+    "misses": 5,
+    "acc": 0.5455,
+    "brier": 0.2546,
+    "logloss": 0.7047
+   }
+  },
+  "ncaam": {
+   "hindsight_v1_frozen": {
+    "n": 71,
+    "hits": 53,
+    "misses": 18,
+    "acc": 0.7465,
+    "brier": 0.1978,
+    "logloss": 0.6746
+   },
+   "hindsight_v1_oct31": {
+    "n": 71,
+    "hits": 39,
+    "misses": 32,
+    "acc": 0.5493,
+    "brier": 0.2558,
+    "logloss": 0.7067
+   },
+   "honest_launcher": {
+    "n": 71,
+    "hits": 56,
+    "misses": 15,
+    "acc": 0.7887,
+    "brier": 0.1527,
+    "logloss": 0.4542
+   },
+   "max_data_stack": {
+    "n": 71,
+    "hits": 53,
+    "misses": 18,
+    "acc": 0.7465,
+    "brier": 0.1493,
+    "logloss": 0.4421
+   },
+   "max_data_stack_oct31_style": {
+    "n": 71,
+    "hits": 54,
+    "misses": 17,
+    "acc": 0.7606,
+    "brier": 0.1491,
+    "logloss": 0.4433
+   },
+   "max_data_elo": {
+    "n": 71,
+    "hits": 55,
+    "misses": 16,
+    "acc": 0.7746,
+    "brier": 0.1569,
+    "logloss": 0.4779
+   },
+   "honest_plain": {
+    "n": 71,
+    "hits": 53,
+    "misses": 18,
+    "acc": 0.7465,
+    "brier": 0.1507,
+    "logloss": 0.4438
+   },
+   "elo_old": {
+    "n": 71,
+    "hits": 52,
+    "misses": 19,
+    "acc": 0.7324,
+    "brier": 0.1872,
+    "logloss": 0.5553
+   },
+   "market_moneyline_benchmark": {
+    "n": 60,
+    "hits": 44,
+    "misses": 16,
+    "acc": 0.7333,
+    "brier": 0.1747,
+    "logloss": 0.5124
+   }
+  }
+ },
+ "honest_method": "Walk-forward adapter: Stage 1 ridge (Oasis-weighted, hyperparameters frozen from the Dec 1 backtest validation window) fit on day < 20261202; Stage 2 logistic is the December model trained on 2024-11-01..2026-11-30 only, same monthly protocol as seal.py. Dec 1 outcomes are in Stage 1 training, not in Stage 2.",
+ "maxdata_method": "Stacked logistic over honest launcher, plain launcher, jars (applied from the frozen post-Dec 1 jar table, not updated with Dec 2 results), max-data Elo, and HistGradientBoosting. GBM and stack coefficients trained on day < 20261202 only. Hyperparameters frozen from out/backtests/max-data hp_*.json / commit_log. Headline p_maxdata = this walk-forward stack. p_maxdata_ho is the Oct-31-trained style model applied to Dec 2. NBA minutes features use ESPN boxes when the summary API returned them; otherwise NaN (HistGBM can handle that). NHL starting-goalie features: api.nhle.com returned 403 from this host, so Dec 2 goalie-known flags are 0 and save% priors are defaults unless already in the historical nhlapi tables (they are not, for this date).",
+ "stack_meta": {
+  "nhl": {
+   "stack_C": 0.1,
+   "stack_coef": {
+    "intercept": -0.011943711652601321,
+    "pL": 0.06360383120983586,
+    "pPlain": 0.174374776289004,
+    "pJar": 0.019227240575093257,
+    "p_elo_md": 0.19446096918357317,
+    "GBM": 0.4992114693502564
+   },
+   "n_train_stack": 3069,
+   "n_train_gbm": 14842,
+   "n_dec2": 3,
+   "n_boxknown": null,
+   "n_market": 3
+  },
+  "nba": {
+   "stack_C": 0.1,
+   "stack_coef": {
+    "intercept": -0.06485691647067479,
+    "pL": 0.26086209672265365,
+    "pPlain": 0.007302727569417838,
+    "pJar": 0.12117537479101492,
+    "p_elo_md": 0.17286254852195365,
+    "GBM": 0.5185387664925012
+   },
+   "n_train_stack": 2878,
+   "n_train_gbm": 14287,
+   "n_dec2": 11,
+   "n_boxknown": 11,
+   "n_market": 11
+  },
+  "ncaam": {
+   "stack_C": 0.1,
+   "stack_coef": {
+    "intercept": -0.05842577662032418,
+    "pL": -0.9382180127205804,
+    "pPlain": 1.4415299757636775,
+    "pJar": 0.04407455049700596,
+    "p_elo_md": -0.15836257155742836,
+    "GBM": 0.6361280485779884
+   },
+   "n_train_stack": 14302,
+   "n_train_gbm": 66752,
+   "n_dec2": 71,
+   "n_boxknown": null,
+   "n_market": 60
+  }
+ },
+ "notes": [],
+ "n_mean_used_for_pregame_N": {
+  "nba": 0.7544,
+  "ncaam": 0.769,
+  "nhl": 0.7797
+ }
+}
