@@ -114,3 +114,12 @@ Tap any image to open it full size. Speculative modeling only.
 - [packages/oroboro-loop/pyproject.toml](packages/oroboro-loop/pyproject.toml)
 - [packages/oroboro-loop/src/oroboro_loop/](packages/oroboro-loop/src/oroboro_loop/)
 - [packages/oroboro-loop/tests/test_oroboro_loop.py](packages/oroboro-loop/tests/test_oroboro_loop.py)
+
+
+## S&P 500 trend explorer (markets/)
+
+**Illustration only, not a forecast or financial advice.** Open [index.html](markets/sp500-trend-explorer/index.html) in a browser (live once Pages is on: <https://caitlynrandels-del.github.io/oroboro-sports-launcher/markets/sp500-trend-explorer/>).
+
+- [markets/sp500-trend-explorer/README.md](markets/sp500-trend-explorer/README.md)
+- [markets/sp500-trend-explorer/regression_demo.py](markets/sp500-trend-explorer/regression_demo.py)
+- [markets/sp500-trend-explorer/sp500_year_end.csv](markets/sp500-trend-explorer/sp500_year_end.csv)

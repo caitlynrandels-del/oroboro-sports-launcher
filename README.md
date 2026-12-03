@@ -56,6 +56,7 @@ To re-run the Python simulations you need a local clone of `oroboro-skeletal` (s
 | `build.py` / `run.sh` | Rebuild the page and serve it locally |
 | `world/` | WORLD_MODEL app (physical input → Oroboro pipeline tick → rink / charts) |
 | `packages/oroboro-loop/` | Pip-installable Oroboro Loop (`oroboro-loop`). Not on PyPI; see that folder's README and MATCH.md |
+| `markets/sp500-trend-explorer/` | S&P 500 trend explorer (zoomable linear and exponential fits, oscilloscope and kaleidoscope views, regression demo). Illustration only, not a forecast or financial advice |
 | `LICENSE` | MIT License, Copyright (c) 2026 Caitlyn Randels |
 
 `public_data/` (about 95 MB of raw downloads) is **not** included. See `.gitignore` and the fetch instructions below.
