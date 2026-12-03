@@ -1518,6 +1518,10 @@ def make_zip(C, dest="/workspace/exports/oroboro_sports_data.zip"):
 
 
 def predict_and_seal(C, day, events_by_sport, jar_table, N_MEAN, FP, learn_meta=None):
+    existing = os.path.join(C.day_dir(day), "sealed.json")
+    if os.path.exists(existing):
+        print("SEAL EXISTS, not overwriting", existing, flush=True)
+        return json.load(open(existing))
     t0 = time.time()
     sealed_at_dt = now()
     skipped, keep = [], {s: [] for s in SPORTS}
