@@ -1,0 +1,218 @@
+{
+ "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+ "date": "2026-12-02",
+ "pre_sealed": false,
+ "source": "out/backtests/2026-12-02/dec2_2026_games.csv",
+ "n": 85,
+ "metrics": {
+  "all": {
+   "honest_launcher": {
+    "n": 85,
+    "hits": 65,
+    "misses": 20,
+    "acc": 0.7647,
+    "brier": 0.1661,
+    "logloss": 0.4885,
+    "brier_sum": 14.11689909,
+    "ll_sum": 41.524005249701645
+   },
+   "max_data_stack": {
+    "n": 85,
+    "hits": 62,
+    "misses": 23,
+    "acc": 0.7294,
+    "brier": 0.1645,
+    "logloss": 0.4818,
+    "brier_sum": 13.982007759999998,
+    "ll_sum": 40.955555633800905
+   },
+   "hindsight_v1_frozen": {
+    "n": 85,
+    "hits": 61,
+    "misses": 24,
+    "acc": 0.7176,
+    "brier": 0.2071,
+    "logloss": 0.6789,
+    "brier_sum": 17.601054330001997,
+    "ll_sum": 57.71032397945314
+   },
+   "market_moneyline_benchmark": {
+    "n": 74,
+    "hits": 51,
+    "misses": 23,
+    "acc": 0.6892,
+    "brier": 0.1909,
+    "logloss": 0.5507,
+    "brier_sum": 14.12472721,
+    "ll_sum": 40.75468238739766
+   },
+   "home_team_baseline": {
+    "n": 85,
+    "hits": 56,
+    "misses": 29,
+    "acc": 0.6588,
+    "brier": 0.3412,
+    "logloss": 4.7135,
+    "brier_sum": 28.999942000084992,
+    "ll_sum": 400.649862180158
+   }
+  },
+  "nhl": {
+   "honest_launcher": {
+    "n": 3,
+    "hits": 2,
+    "misses": 1,
+    "acc": 0.6667,
+    "brier": 0.2328,
+    "logloss": 0.6578,
+    "brier_sum": 0.69825026,
+    "ll_sum": 1.9734700406316028
+   },
+   "max_data_stack": {
+    "n": 3,
+    "hits": 2,
+    "misses": 1,
+    "acc": 0.6667,
+    "brier": 0.234,
+    "logloss": 0.6611,
+    "brier_sum": 0.70204781,
+    "ll_sum": 1.98315351575926
+   },
+   "hindsight_v1_frozen": {
+    "n": 3,
+    "hits": 1,
+    "misses": 2,
+    "acc": 0.3333,
+    "brier": 0.3633,
+    "logloss": 0.9413,
+    "brier_sum": 1.08978989,
+    "ll_sum": 2.82375768623457
+   },
+   "market_moneyline_benchmark": {
+    "n": 3,
+    "hits": 1,
+    "misses": 2,
+    "acc": 0.3333,
+    "brier": 0.2803,
+    "logloss": 0.754,
+    "brier_sum": 0.8408264299999999,
+    "ll_sum": 2.2620451209743977
+   },
+   "home_team_baseline": {
+    "n": 3,
+    "hits": 1,
+    "misses": 2,
+    "acc": 0.3333,
+    "brier": 0.6667,
+    "logloss": 9.2103,
+    "brier_sum": 1.999996000003,
+    "ll_sum": 27.631022115871534
+   }
+  },
+  "nba": {
+   "honest_launcher": {
+    "n": 11,
+    "hits": 7,
+    "misses": 4,
+    "acc": 0.6364,
+    "brier": 0.234,
+    "logloss": 0.6639,
+    "brier_sum": 2.5743344699999997,
+    "ll_sum": 7.303152792493305
+   },
+   "max_data_stack": {
+    "n": 11,
+    "hits": 7,
+    "misses": 4,
+    "acc": 0.6364,
+    "brier": 0.2436,
+    "logloss": 0.6892,
+    "brier_sum": 2.68004793,
+    "ll_sum": 7.58082637660002
+   },
+   "hindsight_v1_frozen": {
+    "n": 11,
+    "hits": 7,
+    "misses": 4,
+    "acc": 0.6364,
+    "brier": 0.2243,
+    "logloss": 0.6355,
+    "brier_sum": 2.46741354,
+    "ll_sum": 6.990136064579288
+   },
+   "market_moneyline_benchmark": {
+    "n": 11,
+    "hits": 6,
+    "misses": 5,
+    "acc": 0.5455,
+    "brier": 0.2546,
+    "logloss": 0.7047,
+    "brier_sum": 2.8001936899999995,
+    "ll_sum": 7.751246392337261
+   },
+   "home_team_baseline": {
+    "n": 11,
+    "hits": 6,
+    "misses": 5,
+    "acc": 0.5455,
+    "brier": 0.4545,
+    "logloss": 6.2798,
+    "brier_sum": 4.999990000011,
+    "ll_sum": 69.0775587896806
+   }
+  },
+  "ncaam": {
+   "honest_launcher": {
+    "n": 71,
+    "hits": 56,
+    "misses": 15,
+    "acc": 0.7887,
+    "brier": 0.1527,
+    "logloss": 0.4542,
+    "brier_sum": 10.844314359999997,
+    "ll_sum": 32.24738241657674
+   },
+   "max_data_stack": {
+    "n": 71,
+    "hits": 53,
+    "misses": 18,
+    "acc": 0.7465,
+    "brier": 0.1493,
+    "logloss": 0.4421,
+    "brier_sum": 10.59991202,
+    "ll_sum": 31.391575741441628
+   },
+   "hindsight_v1_frozen": {
+    "n": 71,
+    "hits": 53,
+    "misses": 18,
+    "acc": 0.7465,
+    "brier": 0.1978,
+    "logloss": 0.6746,
+    "brier_sum": 14.043850900002,
+    "ll_sum": 47.89643022863929
+   },
+   "market_moneyline_benchmark": {
+    "n": 60,
+    "hits": 44,
+    "misses": 16,
+    "acc": 0.7333,
+    "brier": 0.1747,
+    "logloss": 0.5124,
+    "brier_sum": 10.48370709,
+    "ll_sum": 30.741390874086
+   },
+   "home_team_baseline": {
+    "n": 71,
+    "hits": 49,
+    "misses": 22,
+    "acc": 0.6901,
+    "brier": 0.3099,
+    "logloss": 4.2809,
+    "brier_sum": 21.999956000070988,
+    "ll_sum": 303.94128127460596
+   }
+  }
+ },
+ "note": "Not a pre-game seal. Tally day 0 only."
+}

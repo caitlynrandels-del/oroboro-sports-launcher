@@ -1,0 +1,15 @@
+{
+ "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+ "head": "42a096e491d2ec55136ba30360ce54035e1d863e54af1ecd1ca97f47f7f2da03",
+ "genesis_note": "prev of first daily seal = Dec 1 historical chain head",
+ "log": [
+  {
+   "day": "20261203",
+   "n": 44,
+   "sha256": "42a096e491d2ec55136ba30360ce54035e1d863e54af1ecd1ca97f47f7f2da03",
+   "prev_sha256": "04f822d3f25f335336475eddd8776f2baec484d843f3fa70838a79a1fa833cba",
+   "sealed_at_America_Chicago": "2026-12-03T09:44:59.282103-06:00"
+  }
+ ],
+ "updated_at_America_Chicago": "2026-12-03T09:45:35.499924-06:00"
+}
