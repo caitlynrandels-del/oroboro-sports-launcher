@@ -1,0 +1,32 @@
+{
+ "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+ "fitted_at_America_Chicago": "2026-12-03T09:46:09.929637-06:00",
+ "nhl": {
+  "method": "pbp_walkforward",
+  "sd": 1.2467,
+  "b_shots": 0.00995,
+  "b_pp": 0.26839,
+  "b_poss": 0.0,
+  "intercept_ignored": -0.2193,
+  "n_games": 121,
+  "n_snapshots": 1302,
+  "note": "Walk-forward in spirit: coefficients fit on PBP games dated before today. Intercept is recorded but not added at apply time so the sealed pre-game logit remains the intercept. SPECULATIVE MODELING ONLY."
+ },
+ "nba": {
+  "sd": 12.0,
+  "reg_seconds": 2880,
+  "b_shots": 0.0,
+  "b_pp": 0.0,
+  "b_poss": 0.08,
+  "method": "time_decay_logistic"
+ },
+ "ncaam": {
+  "sd": 11.0,
+  "reg_seconds": 2400,
+  "b_shots": 0.0,
+  "b_pp": 0.0,
+  "b_poss": 0.08,
+  "method": "time_decay_logistic"
+ },
+ "note": "NBA/NCAAM use the documented time-decay logistic. NHL uses a walk-forward PBP fit when the 121-game cache is present, otherwise the same documented default."
+}
