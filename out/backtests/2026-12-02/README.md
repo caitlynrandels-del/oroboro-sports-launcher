@@ -7,6 +7,12 @@ Source: ESPN scoreboard API, `dates=20261202` (US Eastern date; this slate is al
 
 **85 completed games scored:** 3 NHL, 11 NBA, 71 NCAAM. **0 skipped** on the Dec 2 slate (every listed game was `STATUS_FINAL` with a winner). Thursday Dec 3 scheduled games were not scored.
 
+## NHL rerun (starting goalies, later the same morning)
+
+The first run could not reach the official NHL API (HTTP 403). A rerun at about 9:16 AM America/Chicago, with a normal browser User-Agent, got HTTP 200 from `api-web.nhle.com` and `api.nhle.com/stats/rest`. All six starting goalies for the three Dec 2 games were obtained. Full write-up: [nhl_rerun.md](nhl_rerun.md).
+
+The frozen bookmark and the honest launcher do not use goalie features, so their NHL record is unchanged (bookmark 1-2, honest 2-1). Max-data with real goalie features also stayed **2-1**; no pick flipped (home probabilities moved by < 0.5 pp). A Poisson Monte Carlo simulator (10,000 sims/game, intensities trained on day < 2026-12-02) went 2-1 on the same three games, missing PIT @ STL like the other models. Thursday Dec 3's 12 NHL games were still scheduled (`FUT`) and were not scored.
+
 ## Models (no peeking at Dec 2 results while predicting)
 1. **Frozen bookmark `hindsight-v1`** — node-graph weights and team offsets from `out/bookmarks/hindsight-v1/fitted_params.json` (SHA-256 verified; not refit). Features for Dec 2 are causal, with one important exception called out: the original in-sample N (novelty) feature used the game's own result, and the fitted Oasis weight on N is 0.91, which is why the bookmark looked nearly perfect on history. For this truly-unseen run, Dec 2 N is the sport-mean N from the frozen training table. Season ratings `mh_all` use 2026-27 results **through Dec 1 only**.
 2. **Honest launcher** — walk-forward Oasis-weighted ridge + monthly logistic (the Dec 1 backtest adapter). Stage 1 fit on day < 2026-12-02; December Stage 2 trained on 2024-11-01 through 2026-11-30, same protocol as before.
