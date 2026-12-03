@@ -1,0 +1,77 @@
+{
+ "label": "SPECULATIVE MODELING ONLY. NHL Dec 2 2026 rerun with official starting-goalie features.",
+ "scored_at_America_Chicago": "2026-12-03T09:16:45.358324-06:00",
+ "nhl_api": {
+  "api_web_nhle_com": "HTTP 200 with a normal browser User-Agent (earlier urllib default UA got 403)",
+  "stats_rest": "HTTP 200 https://api.nhle.com/stats/rest/en/{goalie,team}/summary 20262027 game-level, 939 goalie rows / 894 team rows through 2026-12-02",
+  "statsapi_web_nhl_com": "TLS error, not used",
+  "dec3_finals": 0,
+  "dec3_note": "All 12 Dec 3 games were gameState=FUT as of this run (morning America/Chicago); not scored."
+ },
+ "pre_dec2_feature_cells_changed": 0,
+ "models": {
+  "hindsight_v1_frozen": {
+   "n": 3,
+   "hits": 1,
+   "misses": 2,
+   "acc": 0.3333,
+   "brier": 0.3633,
+   "logloss": 0.9413
+  },
+  "honest_launcher": {
+   "n": 3,
+   "hits": 2,
+   "misses": 1,
+   "acc": 0.6667,
+   "brier": 0.2328,
+   "logloss": 0.6578
+  },
+  "max_data_stack_before_no_goalie": {
+   "n": 3,
+   "hits": 2,
+   "misses": 1,
+   "acc": 0.6667,
+   "brier": 0.234,
+   "logloss": 0.6611
+  },
+  "max_data_stack_with_goalie": {
+   "n": 3,
+   "hits": 2,
+   "misses": 1,
+   "acc": 0.6667,
+   "brier": 0.2344,
+   "logloss": 0.6619
+  },
+  "poisson_mc_walkforward": {
+   "n": 3,
+   "hits": 2,
+   "misses": 1,
+   "acc": 0.6667,
+   "brier": 0.2393,
+   "logloss": 0.6716
+  },
+  "poisson_mc_oct31": {
+   "n": 3,
+   "hits": 2,
+   "misses": 1,
+   "acc": 0.6667,
+   "brier": 0.2366,
+   "logloss": 0.6659
+  },
+  "poisson_mc_bookmark_tilted": {
+   "n": 3,
+   "hits": 0,
+   "misses": 3,
+   "acc": 0.0,
+   "brier": 0.3608,
+   "logloss": 0.936
+  }
+ },
+ "sim": {
+  "n_sims": 10000,
+  "alpha": 1.0,
+  "otrate": 0.8,
+  "train": "Poisson intensities fit on day < 20261202; hyperparameters frozen from sim_hp.json"
+ },
+ "note": "Bookmark and honest launcher do not use starting-goalie features; their Dec 2 NHL picks are unchanged. Max-data and the Poisson simulator now use official starters known at puck drop, with save% and workload from games through Dec 1 only (Dec 2 results are not in the features)."
+}

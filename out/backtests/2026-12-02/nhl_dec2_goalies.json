@@ -1,0 +1,172 @@
+{
+ "label": "SPECULATIVE MODELING ONLY. Official NHL starting goalies and pre-game save features for Dec 2, 2026.",
+ "sources": [
+  "https://api-web.nhle.com/v1/schedule/2026-12-02",
+  "https://api-web.nhle.com/v1/gamecenter/{id}/boxscore",
+  "https://api.nhle.com/stats/rest/en/goalie/summary (seasonId=20262027, isGame=true, gameTypeId>=2)",
+  "https://api.nhle.com/stats/rest/en/team/summary (same)"
+ ],
+ "note": "starter, toi, shots, saves, and decision are from the official boxscore (post-game). gsv/gsv10/gshare/gb2b used in the model are pre-game: decaying career save history and last-10 starts through 2026-12-01 only; Dec 2 results are not in those features. season_to_dec1 is raw 2026-27 regular-season totals through Dec 1, shown for context (the model uses the shrunk decaying gsv, not this raw season rate).",
+ "games": [
+  {
+   "espn_id": "401892840",
+   "nhl_game_id": 2026020445,
+   "matchup": "TB @ MTL",
+   "score": "TB 2 - MTL 1",
+   "winner": "TB",
+   "away": {
+    "team": "TBL",
+    "espn_ab": "TB",
+    "starter": "Andrei Vasilevskiy",
+    "playerId": 8476883,
+    "sweater": 88,
+    "toi": "59:48",
+    "shotsAgainst": 23,
+    "saves": 22,
+    "goalsAgainst": 1,
+    "decision": "W",
+    "gsv_pregame": 0.9131,
+    "gsv10_pregame": 0.9127,
+    "gshare": 0.7,
+    "gb2b": 0,
+    "season_to_dec1": {
+     "starts": 19,
+     "saves": 417,
+     "shotsAgainst": 464,
+     "savePct": 0.8987,
+     "last": "2026-11-28"
+    }
+   },
+   "home": {
+    "team": "MTL",
+    "espn_ab": "MTL",
+    "starter": "Jacob Fowler",
+    "playerId": 8484170,
+    "sweater": 32,
+    "toi": "58:08",
+    "shotsAgainst": 19,
+    "saves": 17,
+    "goalsAgainst": 2,
+    "decision": "L",
+    "gsv_pregame": 0.908,
+    "gsv10_pregame": 0.8979,
+    "gshare": 0.6,
+    "gb2b": 0,
+    "season_to_dec1": {
+     "starts": 17,
+     "saves": 442,
+     "shotsAgainst": 484,
+     "savePct": 0.9132,
+     "last": "2026-11-30"
+    }
+   }
+  },
+  {
+   "espn_id": "401892841",
+   "nhl_game_id": 2026020446,
+   "matchup": "PIT @ STL",
+   "score": "PIT 3 - STL 2",
+   "winner": "PIT",
+   "away": {
+    "team": "PIT",
+    "espn_ab": "PIT",
+    "starter": "Arturs Silovs",
+    "playerId": 8481668,
+    "sweater": 37,
+    "toi": "60:00",
+    "shotsAgainst": 22,
+    "saves": 20,
+    "goalsAgainst": 2,
+    "decision": "W",
+    "gsv_pregame": 0.8899,
+    "gsv10_pregame": 0.8883,
+    "gshare": 0.5,
+    "gb2b": 0,
+    "season_to_dec1": {
+     "starts": 16,
+     "saves": 360,
+     "shotsAgainst": 412,
+     "savePct": 0.8738,
+     "last": "2026-11-28"
+    }
+   },
+   "home": {
+    "team": "STL",
+    "espn_ab": "STL",
+    "starter": "Joel Hofer",
+    "playerId": 8480981,
+    "sweater": 30,
+    "toi": "58:22",
+    "shotsAgainst": 28,
+    "saves": 25,
+    "goalsAgainst": 3,
+    "decision": "L",
+    "gsv_pregame": 0.9097,
+    "gsv10_pregame": 0.9116,
+    "gshare": 0.7,
+    "gb2b": 0,
+    "season_to_dec1": {
+     "starts": 19,
+     "saves": 508,
+     "shotsAgainst": 553,
+     "savePct": 0.9186,
+     "last": "2026-11-27"
+    }
+   }
+  },
+  {
+   "espn_id": "401892842",
+   "nhl_game_id": 2026020447,
+   "matchup": "WPG @ UTA",
+   "score": "WPG 5 - UTA 6 (Final/SO)",
+   "winner": "UTA",
+   "away": {
+    "team": "WPG",
+    "espn_ab": "WPG",
+    "starter": "Stuart Skinner",
+    "playerId": 8479973,
+    "sweater": 74,
+    "toi": "64:52",
+    "shotsAgainst": 38,
+    "saves": 33,
+    "goalsAgainst": 5,
+    "decision": "O",
+    "gsv_pregame": 0.8981,
+    "gsv10_pregame": 0.8966,
+    "gshare": 0.7,
+    "gb2b": 0,
+    "season_to_dec1": {
+     "starts": 20,
+     "saves": 465,
+     "shotsAgainst": 523,
+     "savePct": 0.8891,
+     "last": "2026-11-30"
+    }
+   },
+   "home": {
+    "team": "UTA",
+    "espn_ab": "UTA",
+    "starter": "Karel Vejmelka",
+    "playerId": 8478872,
+    "sweater": 70,
+    "toi": "64:32",
+    "shotsAgainst": 30,
+    "saves": 25,
+    "goalsAgainst": 5,
+    "decision": "W",
+    "gsv_pregame": 0.8975,
+    "gsv10_pregame": 0.8888,
+    "gshare": 0.6,
+    "gb2b": 0,
+    "season_to_dec1": {
+     "starts": 18,
+     "games": 19,
+     "saves": 391,
+     "shotsAgainst": 446,
+     "savePct": 0.8767,
+     "last": "2026-11-30"
+    }
+   }
+  }
+ ]
+}
