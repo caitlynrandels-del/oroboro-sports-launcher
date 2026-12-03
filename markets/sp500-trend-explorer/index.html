@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S&amp;P 500 Trend Explorer</title>
+<style>
+:root{--bg:#ffffff;--text:#1a1a1a;--muted:#666;--tile:#f3f3f1;--border:#d6d6d6;--accent:#257de0}
+@media (prefers-color-scheme: dark){:root{--bg:#191919;--text:#efefef;--muted:#9c9c9c;--tile:#262626;--border:#3a3a3a;--accent:#338ced}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.5}
+main{max-width:760px;margin:0 auto;padding:24px 16px 40px}
+h1{font-size:22px;font-weight:500;margin:0 0 4px}
+p.sub{color:var(--muted);margin:0 0 20px;font-size:14px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+button{font:inherit;font-size:14px;background:transparent;color:var(--text);border:1px solid var(--border);border-radius:8px;padding:6px 12px;cursor:pointer}
+button.on{border-color:var(--accent);color:var(--accent)}
+.row{display:flex;align-items:center;gap:10px;margin:0 0 10px}
+.row label{font-size:13px;color:var(--muted);min-width:96px}
+.row input{flex:1}
+.row span{font-size:13px;font-weight:500;min-width:42px;text-align:right}
+.legend{display:flex;flex-wrap:wrap;gap:14px;margin:8px 0;font-size:12px;color:var(--muted)}
+.legend span{display:flex;align-items:center;gap:6px}
+#wrap{position:relative;height:340px;border-radius:12px}
+#k{display:none;width:100%;max-width:420px;margin:14px auto 0;border-radius:50%}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.m{background:var(--tile);border-radius:8px;padding:12px 14px}
+.m div:first-child{font-size:12px;color:var(--muted)}
+.m div:last-child{font-size:20px;font-weight:500}
+.note{font-size:12px;color:var(--muted);margin-top:14px}
+</style>
+</head>
+<body>
+<main>
+<h1>S&amp;P 500 trend explorer</h1>
+<p class="sub">Year-end closes, 2000–2024. Zoom into a window and the linear and exponential fits are recomputed and projected forward.</p>
+
+<div class="tabs">
+  <button id="v0" onclick="setMode(0)">Chart</button>
+  <button id="v1" onclick="setMode(1)">Oscilloscope</button>
+  <button id="v2" onclick="setMode(2)">Kaleidoscope</button>
+</div>
+
+<div class="row"><label for="s">Zoom start</label><input type="range" id="s" min="2000" max="2020" step="1" value="2000"><span id="so"></span></div>
+<div class="row"><label for="e">Zoom end</label><input type="range" id="e" min="2004" max="2024" step="1" value="2024"><span id="eo"></span></div>
+<div class="row"><label for="a">Project ahead</label><input type="range" id="a" min="0" max="10" step="1" value="5"><span id="ao"></span></div>
+
+<div class="legend">
+  <span><span style="width:16px;border-top:2px solid #257de0"></span>Linear fit</span>
+  <span><span style="width:16px;border-top:2px dashed #f47230"></span>Exponential fit</span>
+  <span><span style="width:10px;height:10px;border-radius:2px;background:rgba(244,114,48,.2)"></span>Typical miss range (±1 SD)</span>
+</div>
+
+<div id="wrap"><canvas id="c" role="img" aria-label="S&P 500 closes with fitted and projected trend lines"></canvas></div>
+<canvas id="k" width="840" height="840" role="img" aria-label="Kaleidoscope mirror of the chart"></canvas>
+
+<div class="grid">
+  <div class="m"><div id="l1">Linear projection</div><div id="p1"></div></div>
+  <div class="m"><div id="l2">Exponential projection</div><div id="p2"></div></div>
+  <div class="m"><div>Linear fit R²</div><div id="r1"></div></div>
+  <div class="m"><div>Exponential growth rate</div><div id="g"></div></div>
+</div>
+
+<p class="note">Simple trend extrapolation for illustration only. Not a forecast or financial advice. Index levels are public year-end closes; verify against FRED (series SP500) or S&amp;P Dow Jones Indices before relying on them.</p>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script>
+const P=[1320.28,1148.08,879.82,1111.92,1211.92,1248.29,1418.30,1468.36,903.25,1115.10,1257.64,1257.60,1426.19,1848.36,2058.90,2043.94,2238.83,2673.61,2506.85,3230.78,3756.07,4766.18,3839.50,4769.83,5881.63];
+const Y=P.map((_,i)=>2000+i);
+const dark=matchMedia('(prefers-color-scheme: dark)').matches;
+const $=id=>document.getElementById(id);
+let mode=0,ch;
+
+function fit(xs,ys){
+  const n=xs.length,mx=xs.reduce((a,b)=>a+b)/n,my=ys.reduce((a,b)=>a+b)/n;
+  let sxx=0,sxy=0,syy=0;
+  for(let i=0;i<n;i++){const dx=xs[i]-mx,dy=ys[i]-my;sxx+=dx*dx;sxy+=dx*dy;syy+=dy*dy}
+  const b=sxy/sxx,a=my-b*mx;let ss=0;
+  for(let i=0;i<n;i++){const r=ys[i]-(a+b*xs[i]);ss+=r*r}
+  return{a,b,r2:sxy*sxy/(sxx*syy),sd:Math.sqrt(ss/Math.max(1,n-2))};
+}
+const fmt=v=>Math.round(v).toLocaleString();
+
+function draw(ev){
+  let s=+$('s').value,e=+$('e').value;
+  if(e-s<4){if(ev&&ev.target.id==='s'){e=s+4;$('e').value=e}else{s=e-4;$('s').value=s}}
+  const a=+$('a').value;
+  $('so').textContent=s;$('eo').textContent=e;$('ao').textContent=a+'y';
+
+  const xs=[],ys=[];
+  Y.forEach((y,i)=>{if(y>=s&&y<=e){xs.push(y);ys.push(P[i])}});
+  const L=fit(xs,ys),E=fit(xs,ys.map(Math.log));
+  const end=e+a,xr=[];for(let x=s;x<=end;x++)xr.push(x);
+  const lin=xr.map(x=>({x,y:L.a+L.b*x}));
+  const ex=xr.map(x=>({x,y:Math.exp(E.a+E.b*x)}));
+  const hi=xr.map(x=>({x,y:Math.exp(E.a+E.b*x+E.sd)}));
+  const lo=xr.map(x=>({x,y:Math.exp(E.a+E.b*x-E.sd)}));
+
+  const scope=mode===1;
+  const ink=scope?'#5fd98a':(dark?'#9c9c9c':'#666666');
+  const grid=scope?'#1d3b27':(dark?'#303030':'#e7e7e7');
+  const dot=scope?'#9dffbf':(dark?'#efefef':'#1a1a1a');
+  const pts=Y.map((y,i)=>({x:y,y:P[i]})).filter(p=>p.x>=s&&p.x<=end);
+
+  $('wrap').style.background=scope?'#08120b':'transparent';
+  $('wrap').style.padding=scope?'8px':'0';
+
+  const ds=[
+    {type:'line',data:lo,borderColor:'transparent',pointRadius:0,fill:false},
+    {type:'line',data:hi,borderColor:'transparent',backgroundColor:scope?'rgba(95,217,138,.12)':'rgba(244,114,48,.15)',pointRadius:0,fill:'-1'},
+    {type:'line',data:pts,borderColor:scope?'#39e07a':'transparent',borderWidth:scope?2:0,pointRadius:pts.map(p=>p.x>e?0:3),pointBackgroundColor:dot},
+    {type:'line',data:lin,borderColor:scope?'#b7ffd0':'#257de0',borderWidth:2,pointRadius:0},
+    {type:'line',data:ex,borderColor:scope?'#39e07a':'#f47230',borderWidth:2,borderDash:[6,4],pointRadius:0}
+  ];
+  if(ch)ch.destroy();
+  ch=new Chart($('c'),{data:{datasets:ds},options:{
+    responsive:true,maintainAspectRatio:false,animation:false,
+    plugins:{legend:{display:false},tooltip:{enabled:false}},
+    scales:{
+      x:{type:'linear',min:s,max:end,ticks:{color:ink,stepSize:end-s>12?4:2,callback:v=>String(v)},grid:{color:grid}},
+      y:{ticks:{color:ink,callback:v=>fmt(v)},grid:{color:grid}}
+    }}});
+
+  $('l1').textContent='Linear projection, '+end;
+  $('l2').textContent='Exponential projection, '+end;
+  $('p1').textContent=fmt(L.a+L.b*end);
+  $('p2').textContent=fmt(Math.exp(E.a+E.b*end));
+  $('r1').textContent=L.r2.toFixed(2);
+  $('g').textContent=((Math.exp(E.b)-1)*100).toFixed(1)+'%/yr';
+  if(mode===2)requestAnimationFrame(kal);
+}
+
+function kal(){
+  const src=$('c'),k=$('k'),x=k.getContext('2d'),R=k.width/2,N=12,w=2*Math.PI/N;
+  x.clearRect(0,0,k.width,k.height);
+  x.fillStyle=dark?'#191919':'#ffffff';x.beginPath();x.arc(R,R,R,0,2*Math.PI);x.fill();
+  const sc=R*1.6/src.width;
+  for(let i=0;i<N;i++){
+    x.save();x.translate(R,R);x.rotate(i*w);if(i%2)x.scale(1,-1);
+    x.beginPath();x.moveTo(0,0);x.arc(0,0,R,0,w);x.closePath();x.clip();
+    x.drawImage(src,-src.width*sc*0.15,-src.height*sc*0.35,src.width*sc,src.height*sc);
+    x.restore();
+  }
+}
+
+function setMode(m){
+  mode=m;$('k').style.display=m===2?'block':'none';
+  ['v0','v1','v2'].forEach((id,i)=>$(id).classList.toggle('on',i===m));
+  draw();
+}
+['s','e','a'].forEach(id=>$(id).addEventListener('input',draw));
+setMode(0);
+</script>
+</body>
+</html>
