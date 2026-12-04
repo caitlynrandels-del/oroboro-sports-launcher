@@ -1,0 +1,553 @@
+{
+ "type": "prediction",
+ "expectation": "COL very likely holds (99.7%); DET needs 4+ goals to tie. Expected final COL 5.3-0.8 DET.",
+ "adjusted_because": "new poll, state unchanged. COL win chance 99.7% -> 99.7%.",
+ "variables": [
+  {
+   "variable": "goals",
+   "team": "DET",
+   "current": 0,
+   "predicted_remaining": 0.85,
+   "predicted_final": 0.85,
+   "method": "Monte Carlo (score effects, goalie, team rates)"
+  },
+  {
+   "variable": "goals",
+   "team": "COL",
+   "current": 4,
+   "predicted_remaining": 1.29,
+   "predicted_final": 5.29,
+   "method": "Monte Carlo (score effects, goalie, team rates)"
+  },
+  {
+   "variable": "goals_P1",
+   "team": "DET",
+   "current": 0,
+   "predicted_remaining": 0.0,
+   "predicted_final": 0.0,
+   "method": "linescore + Monte Carlo remainder"
+  },
+  {
+   "variable": "goals_P2",
+   "team": "DET",
+   "current": 0,
+   "predicted_remaining": 0.0,
+   "predicted_final": 0.0,
+   "method": "linescore + Monte Carlo remainder"
+  },
+  {
+   "variable": "goals_P3",
+   "team": "DET",
+   "current": 0,
+   "predicted_remaining": 0.85,
+   "predicted_final": 0.85,
+   "method": "linescore + Monte Carlo remainder"
+  },
+  {
+   "variable": "goals_P1",
+   "team": "COL",
+   "current": 1,
+   "predicted_remaining": 0.0,
+   "predicted_final": 1.0,
+   "method": "linescore + Monte Carlo remainder"
+  },
+  {
+   "variable": "goals_P2",
+   "team": "COL",
+   "current": 3,
+   "predicted_remaining": 0.0,
+   "predicted_final": 3.0,
+   "method": "linescore + Monte Carlo remainder"
+  },
+  {
+   "variable": "goals_P3",
+   "team": "COL",
+   "current": 0,
+   "predicted_remaining": 1.29,
+   "predicted_final": 1.29,
+   "method": "linescore + Monte Carlo remainder"
+  },
+  {
+   "variable": "shots_on_goal",
+   "team": "DET",
+   "current": 16,
+   "predicted_remaining": 8.4,
+   "predicted_final": 24.4,
+   "method": "pace/season blend (w_pace=0.67); season from NHL stats API"
+  },
+  {
+   "variable": "shots_P1",
+   "team": "DET",
+   "current": 6,
+   "predicted_remaining": 0,
+   "predicted_final": 6,
+   "method": "final for period (ESPN plays: Shot+Goal)"
+  },
+  {
+   "variable": "shots_P2",
+   "team": "DET",
+   "current": 10,
+   "predicted_remaining": 0,
+   "predicted_final": 10,
+   "method": "final for period"
+  },
+  {
+   "variable": "shots_P3",
+   "team": "DET",
+   "current": 0,
+   "predicted_remaining": 8.4,
+   "predicted_final": 8.4,
+   "method": "future period: rate x 20 min"
+  },
+  {
+   "variable": "shots_on_goal",
+   "team": "COL",
+   "current": 19,
+   "predicted_remaining": 9.5,
+   "predicted_final": 28.5,
+   "method": "pace/season blend (w_pace=0.67); season from NHL stats API"
+  },
+  {
+   "variable": "shots_P1",
+   "team": "COL",
+   "current": 8,
+   "predicted_remaining": 0,
+   "predicted_final": 8,
+   "method": "final for period (ESPN plays: Shot+Goal)"
+  },
+  {
+   "variable": "shots_P2",
+   "team": "COL",
+   "current": 11,
+   "predicted_remaining": 0,
+   "predicted_final": 11,
+   "method": "final for period"
+  },
+  {
+   "variable": "shots_P3",
+   "team": "COL",
+   "current": 0,
+   "predicted_remaining": 9.5,
+   "predicted_final": 9.5,
+   "method": "future period: rate x 20 min"
+  },
+  {
+   "variable": "saves",
+   "team": "DET Daniil Tarasov",
+   "current": 15,
+   "predicted_remaining": 8.2,
+   "predicted_final": 23.2,
+   "method": "opp shots remaining - opp goals remaining (MC)"
+  },
+  {
+   "variable": "save_pct",
+   "team": "DET Daniil Tarasov",
+   "current": 0.789,
+   "predicted_remaining": null,
+   "predicted_final": 0.814,
+   "method": "derived"
+  },
+  {
+   "variable": "shutout_by_DET",
+   "team": "DET",
+   "current": false,
+   "predicted_remaining": null,
+   "predicted_final": 0.0,
+   "method": "Monte Carlo P(opp ends at 0)"
+  },
+  {
+   "variable": "saves",
+   "team": "COL Scott Wedgewood",
+   "current": 16,
+   "predicted_remaining": 7.5,
+   "predicted_final": 23.5,
+   "method": "opp shots remaining - opp goals remaining (MC)"
+  },
+  {
+   "variable": "save_pct",
+   "team": "COL Scott Wedgewood",
+   "current": 1.0,
+   "predicted_remaining": null,
+   "predicted_final": 0.965,
+   "method": "derived"
+  },
+  {
+   "variable": "shutout_by_COL",
+   "team": "COL",
+   "current": true,
+   "predicted_remaining": null,
+   "predicted_final": 0.4301,
+   "method": "Monte Carlo P(opp ends at 0)"
+  },
+  {
+   "variable": "hits",
+   "team": "DET",
+   "current": 18,
+   "predicted_remaining": 9.0,
+   "predicted_final": 27.0,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "hits",
+   "team": "COL",
+   "current": 8,
+   "predicted_remaining": 4.0,
+   "predicted_final": 12.0,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "blockedShots",
+   "team": "DET",
+   "current": 7,
+   "predicted_remaining": 3.5,
+   "predicted_final": 10.5,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "blockedShots",
+   "team": "COL",
+   "current": 5,
+   "predicted_remaining": 2.5,
+   "predicted_final": 7.5,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "takeaways",
+   "team": "DET",
+   "current": 1,
+   "predicted_remaining": 0.5,
+   "predicted_final": 1.5,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "takeaways",
+   "team": "COL",
+   "current": 2,
+   "predicted_remaining": 1.0,
+   "predicted_final": 3.0,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "giveaways",
+   "team": "DET",
+   "current": 14,
+   "predicted_remaining": 7.0,
+   "predicted_final": 21.0,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "giveaways",
+   "team": "COL",
+   "current": 11,
+   "predicted_remaining": 5.5,
+   "predicted_final": 16.5,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "faceoffsWon",
+   "team": "DET",
+   "current": 14,
+   "predicted_remaining": 7.0,
+   "predicted_final": 21.0,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "faceoffsWon",
+   "team": "COL",
+   "current": 15,
+   "predicted_remaining": 7.5,
+   "predicted_final": 22.5,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "penalties",
+   "team": "DET",
+   "current": 1,
+   "predicted_remaining": 0.5,
+   "predicted_final": 1.5,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "penalties",
+   "team": "COL",
+   "current": 1,
+   "predicted_remaining": 0.5,
+   "predicted_final": 1.5,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "penaltyMinutes",
+   "team": "DET",
+   "current": 2,
+   "predicted_remaining": 1.0,
+   "predicted_final": 3.0,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "penaltyMinutes",
+   "team": "COL",
+   "current": 2,
+   "predicted_remaining": 1.0,
+   "predicted_final": 3.0,
+   "method": "in-game pace only (no season source wired in)"
+  },
+  {
+   "variable": "power_play_opportunities",
+   "team": "DET",
+   "current": 1,
+   "predicted_remaining": 0.5,
+   "predicted_final": 1.5,
+   "method": "opponent penalty pace"
+  },
+  {
+   "variable": "power_play_goals",
+   "team": "DET",
+   "current": 0,
+   "predicted_remaining": 0.11,
+   "predicted_final": 0.11,
+   "method": "PP opps remaining x season PP% 0.217"
+  },
+  {
+   "variable": "power_play_opportunities",
+   "team": "COL",
+   "current": 1,
+   "predicted_remaining": 0.5,
+   "predicted_final": 1.5,
+   "method": "opponent penalty pace"
+  },
+  {
+   "variable": "power_play_goals",
+   "team": "COL",
+   "current": 1,
+   "predicted_remaining": 0.11,
+   "predicted_final": 1.11,
+   "method": "PP opps remaining x season PP% 0.228"
+  },
+  {
+   "variable": "pull_goalie_scenario",
+   "team": "either",
+   "current": null,
+   "predicted_remaining": null,
+   "predicted_final": 0.0726,
+   "method": "MC P(margin 1-2 with 3:00 left); EN goals themselves are inside the late-phase goal multipliers, not counted separately"
+  },
+  {
+   "variable": "empty_net_goals",
+   "team": "either",
+   "current": null,
+   "predicted_remaining": null,
+   "predicted_final": null,
+   "method": "not modeled separately (no EN-specific feed); see pull_goalie_scenario"
+  },
+  {
+   "variable": "overtime",
+   "team": "either",
+   "current": null,
+   "predicted_remaining": null,
+   "predicted_final": 0.004,
+   "method": "MC P(tied after regulation)"
+  }
+ ],
+ "likely_scorers": [
+  {
+   "team": "COL",
+   "player": "Artturi Lehkonen",
+   "season_goals": 19,
+   "goals_tonight": 1,
+   "p_scores_rest_of_game": 0.238
+  },
+  {
+   "team": "COL",
+   "player": "Brock Nelson",
+   "season_goals": 11,
+   "goals_tonight": 0,
+   "p_scores_rest_of_game": 0.146
+  },
+  {
+   "team": "COL",
+   "player": "Gabriel Landeskog",
+   "season_goals": 10,
+   "goals_tonight": 0,
+   "p_scores_rest_of_game": 0.133
+  },
+  {
+   "team": "COL",
+   "player": "Devon Toews",
+   "season_goals": 10,
+   "goals_tonight": 0,
+   "p_scores_rest_of_game": 0.133
+  },
+  {
+   "team": "DET",
+   "player": "Emmitt Finnie",
+   "season_goals": 11,
+   "goals_tonight": 0,
+   "p_scores_rest_of_game": 0.132
+  },
+  {
+   "team": "DET",
+   "player": "Lucas Raymond",
+   "season_goals": 11,
+   "goals_tonight": 0,
+   "p_scores_rest_of_game": 0.132
+  },
+  {
+   "team": "COL",
+   "player": "Jaden Schwartz",
+   "season_goals": 9,
+   "goals_tonight": 0,
+   "p_scores_rest_of_game": 0.121
+  },
+  {
+   "team": "DET",
+   "player": "Viktor Arvidsson",
+   "season_goals": 9,
+   "goals_tonight": 0,
+   "p_scores_rest_of_game": 0.109
+  }
+ ],
+ "oroboro_stages": {
+  "isolate": "ESPN live state + box score",
+  "reduce": "team/goalie/player rates",
+  "process": "score-effect Monte Carlo + pace/season blends",
+  "reconcile": "blend with p_live (w from walk-forward backtest)",
+  "recombine": "this sealed, hash-chained line"
+ },
+ "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+ "at_america_denver": "2026-12-03T18:41:48-07:00",
+ "event": "401892845",
+ "state": {
+  "fetched_utc": "2026-12-04T01:41:48+00:00",
+  "status": "STATUS_END_PERIOD",
+  "detail": "End of 2nd Period",
+  "completed": false,
+  "period": 2,
+  "clock": "0:00",
+  "rem": 1200,
+  "frac": 0.3333333333333333,
+  "home": "DET",
+  "away": "COL",
+  "home_name": "Detroit Red Wings",
+  "away_name": "Colorado Avalanche",
+  "hs": 0,
+  "as_": 4,
+  "h_shots": 16,
+  "a_shots": 19,
+  "shot_diff": -3,
+  "pp": 0,
+  "pp_note": "ESPN summary gives no live strength state; pp=0 between whistles is assumed"
+ },
+ "prediction": {
+  "focus_team": "COL",
+  "opponent": "DET",
+  "p_win": {
+   "ensemble": 0.9974,
+   "monte_carlo": 0.9974,
+   "p_live_baseline": 0.9977
+  },
+  "blend_weight_mc": 1.0,
+  "expected_final": {
+   "COL": 5.29,
+   "DET": 0.85
+  },
+  "margin_dist": {
+   "COL<=-4": 0.0,
+   "COL-3": 0.0,
+   "COL-2": 0.0001,
+   "COL-1": 0.0025,
+   "COL+1": 0.0164,
+   "COL+2": 0.0615,
+   "COL+3": 0.1638,
+   "COL+4": 0.2883,
+   "COL+5": 0.2526,
+   "COL+6": 0.1376,
+   "COL>=+7": 0.0772
+  },
+  "p_opp_scores_at_least_once": 0.5699,
+  "p_shutout_by_focus": 0.4301,
+  "p_overtime": 0.004,
+  "illustrative_totals": {
+   "over_5.5": 0.6287,
+   "over_6.5": 0.3584,
+   "over_7.5": 0.1698
+  },
+  "rates_per60": {
+   "DET": 2.738,
+   "COL": 2.997
+  },
+  "goalies": {
+   "DET": {
+    "goalie": "Daniil Tarasov",
+    "sv": 0.92733,
+    "sa": 289,
+    "lg_sv": 0.8917,
+    "shrunk_sv": 0.8997
+   },
+   "COL": {
+    "goalie": "Scott Wedgewood",
+    "sv": 0.88532,
+    "sa": 218,
+    "lg_sv": 0.8917,
+    "shrunk_sv": 0.8906
+   }
+  }
+ },
+ "model": {
+  "effects": {
+   "base_per60": 3.066115702479339,
+   "mult": [
+    [
+     0.9276,
+     0.9478
+    ],
+    [
+     0.9183,
+     1.1355
+    ],
+    [
+     0.9019,
+     0.6065
+    ],
+    [
+     0.9183,
+     2.86
+    ],
+    [
+     1.153,
+     2.1262
+    ]
+   ],
+   "home_adv": 1.055231497593544,
+   "ot_decided": 0.8823529411764706
+  },
+  "plive": {
+   "sd": 1.2467,
+   "b_shots": 0.00995,
+   "b_pp": 0.26839
+  },
+  "p_sealed_home": 0.340664,
+  "w": 1.0,
+  "backtest": {
+   "file": "backtest.json",
+   "overall": {
+    "pl": {
+     "n": 836,
+     "logloss": 0.4264,
+     "brier": 0.1374
+    },
+    "pm": {
+     "n": 836,
+     "logloss": 0.3933,
+     "brier": 0.1314
+    },
+    "pe": {
+     "n": 836,
+     "logloss": 0.4042,
+     "brier": 0.1336
+    }
+   }
+  }
+ },
+ "prev_sha256": "77d88df8df1f8f038587b9d1871972292273dc43ae4d88ed7ad70445424946ba",
+ "sha256": "69b680057e1634fb7395971165bacae181e55776804ebcd49b51803233c84a50"
+}
