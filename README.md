@@ -4,7 +4,7 @@
 
 An unofficial fan concept for exploring sports games through the [Oroboro](https://github.com/caitlynrandels-del/Oroboro-Unified-System) framework. It is **not affiliated with, endorsed by, or associated with EA Sports, the NHL, the NBA, the NFL, MLB, FIFA, or any related league, team, or game publisher.** There are no official logos or licensed assets.
 
-Live GitHub Pages site (once deployed): <https://caitlynrandels-del.github.io/oroboro-sports-launcher/>
+Live GitHub Pages site: <https://caitlynrandels-del.github.io/oroboro-sports-launcher/>
 
 **Oroboro Launcher widget (v2), one screen for all of her systems:** [launcher/](launcher/). Live once Pages is on: <https://caitlynrandels-del.github.io/oroboro-sports-launcher/launcher/>. Instant version (Page, opens in chat): [Oroboro Launcher widget](https://cursor.com/canvas/store-769d6fe5-af03-4d1f-9e5b-cad2b9a24cc0/1a5f0adb-1d06-4b31-8faa-3979f5c577e0). It has 34 systems from her repos (13 run live in the browser, 21 are labeled logic chains), 23 of her apps, a browser for 2,651 study files, and on-device learning. Provenance audit of all 42 repos: [launcher_registry/PROVENANCE.md](launcher_registry/PROVENANCE.md). Registry: [launcher_registry/registry.json](launcher_registry/registry.json).
 
