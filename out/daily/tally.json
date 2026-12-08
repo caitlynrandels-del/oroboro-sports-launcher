@@ -1,6 +1,6 @@
 {
  "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
- "updated_at_America_Chicago": "2026-12-03T09:44:09.698298-06:00",
+ "updated_at_America_Chicago": "2026-12-08T07:56:16.937944-06:00",
  "timezone": "America/Chicago",
  "chain_note": "Daily pre-game seal chain starts on 2026-12-03. prev_sha256 of the first daily seal is the Dec 1 historical walk-forward chain head. Dec 2 is day 0 of the tally only.",
  "hist_chain_head": "04f822d3f25f335336475eddd8776f2baec484d843f3fa70838a79a1fa833cba",
@@ -226,215 +226,1555 @@
     }
    },
    "pre_sealed": false
+  },
+  {
+   "date": "2026-12-03",
+   "n_scored": 44,
+   "n_skipped": 0,
+   "note": "Scored against the SHA-256 sealed pre-game file.",
+   "by_sport": {
+    "nhl": 12,
+    "nba": 3,
+    "ncaam": 29
+   },
+   "metrics": {
+    "all": {
+     "honest_launcher": {
+      "n": 44,
+      "hits": 31,
+      "misses": 13,
+      "acc": 0.7045,
+      "brier": 0.1941,
+      "logloss": 0.5518,
+      "brier_sum": 8.541017589115999,
+      "ll_sum": 24.279222157448984
+     },
+     "max_data_stack": {
+      "n": 44,
+      "hits": 29,
+      "misses": 15,
+      "acc": 0.6591,
+      "brier": 0.2011,
+      "logloss": 0.5669,
+      "brier_sum": 8.848618442564998,
+      "ll_sum": 24.944806438662457
+     },
+     "hindsight_v1_frozen": {
+      "n": 44,
+      "hits": 29,
+      "misses": 15,
+      "acc": 0.6591,
+      "brier": 0.2404,
+      "logloss": 0.6782,
+      "brier_sum": 10.576486971467999,
+      "ll_sum": 29.839186701023756
+     },
+     "market_moneyline_benchmark": {
+      "n": 37,
+      "hits": 21,
+      "misses": 16,
+      "acc": 0.5676,
+      "brier": 0.2374,
+      "logloss": 0.6735,
+      "brier_sum": 8.78438781704,
+      "ll_sum": 24.917852355682363
+     },
+     "home_team_baseline": {
+      "n": 44,
+      "hits": 26,
+      "misses": 18,
+      "acc": 0.5909,
+      "brier": 0.4091,
+      "logloss": 5.6518,
+      "brier_sum": 17.99996400004399,
+      "ll_sum": 248.67921604285232
+     }
+    },
+    "nhl": {
+     "honest_launcher": {
+      "n": 12,
+      "hits": 9,
+      "misses": 3,
+      "acc": 0.75,
+      "brier": 0.2242,
+      "logloss": 0.6421,
+      "brier_sum": 2.690850273323,
+      "ll_sum": 7.7054023275752215
+     },
+     "max_data_stack": {
+      "n": 12,
+      "hits": 8,
+      "misses": 4,
+      "acc": 0.6667,
+      "brier": 0.2306,
+      "logloss": 0.6568,
+      "brier_sum": 2.767637324719,
+      "ll_sum": 7.881238961818343
+     },
+     "hindsight_v1_frozen": {
+      "n": 12,
+      "hits": 9,
+      "misses": 3,
+      "acc": 0.75,
+      "brier": 0.239,
+      "logloss": 0.7013,
+      "brier_sum": 2.868553850767,
+      "ll_sum": 8.415938064000153
+     },
+     "market_moneyline_benchmark": {
+      "n": 12,
+      "hits": 8,
+      "misses": 4,
+      "acc": 0.6667,
+      "brier": 0.239,
+      "logloss": 0.6743,
+      "brier_sum": 2.867778933499,
+      "ll_sum": 8.091405570455771
+     },
+     "home_team_baseline": {
+      "n": 12,
+      "hits": 5,
+      "misses": 7,
+      "acc": 0.4167,
+      "brier": 0.5833,
+      "logloss": 8.059,
+      "brier_sum": 6.999986000011999,
+      "ll_sum": 96.70857890555112
+     }
+    },
+    "nba": {
+     "honest_launcher": {
+      "n": 3,
+      "hits": 3,
+      "misses": 0,
+      "acc": 1.0,
+      "brier": 0.1054,
+      "logloss": 0.3735,
+      "brier_sum": 0.316190465357,
+      "ll_sum": 1.1204540986778895
+     },
+     "max_data_stack": {
+      "n": 3,
+      "hits": 2,
+      "misses": 1,
+      "acc": 0.6667,
+      "brier": 0.1141,
+      "logloss": 0.3897,
+      "brier_sum": 0.3422134162089999,
+      "ll_sum": 1.1690700143907498
+     },
+     "hindsight_v1_frozen": {
+      "n": 3,
+      "hits": 2,
+      "misses": 1,
+      "acc": 0.6667,
+      "brier": 0.1715,
+      "logloss": 0.4932,
+      "brier_sum": 0.514562702077,
+      "ll_sum": 1.4797251956071455
+     },
+     "market_moneyline_benchmark": {
+      "n": 3,
+      "hits": 3,
+      "misses": 0,
+      "acc": 1.0,
+      "brier": 0.0871,
+      "logloss": 0.3386,
+      "brier_sum": 0.261242644772,
+      "ll_sum": 1.0158031640104541
+     },
+     "home_team_baseline": {
+      "n": 3,
+      "hits": 2,
+      "misses": 1,
+      "acc": 0.6667,
+      "brier": 0.3333,
+      "logloss": 4.6052,
+      "brier_sum": 0.9999980000029999,
+      "ll_sum": 13.815512557936518
+     }
+    },
+    "ncaam": {
+     "honest_launcher": {
+      "n": 29,
+      "hits": 19,
+      "misses": 10,
+      "acc": 0.6552,
+      "brier": 0.1908,
+      "logloss": 0.5329,
+      "brier_sum": 5.533976850436,
+      "ll_sum": 15.453365731195879
+     },
+     "max_data_stack": {
+      "n": 29,
+      "hits": 19,
+      "misses": 10,
+      "acc": 0.6552,
+      "brier": 0.1979,
+      "logloss": 0.5481,
+      "brier_sum": 5.738767701637001,
+      "ll_sum": 15.894497462453364
+     },
+     "hindsight_v1_frozen": {
+      "n": 29,
+      "hits": 18,
+      "misses": 11,
+      "acc": 0.6207,
+      "brier": 0.248,
+      "logloss": 0.6877,
+      "brier_sum": 7.193370418624,
+      "ll_sum": 19.943523441416456
+     },
+     "market_moneyline_benchmark": {
+      "n": 22,
+      "hits": 10,
+      "misses": 12,
+      "acc": 0.4545,
+      "brier": 0.2571,
+      "logloss": 0.7187,
+      "brier_sum": 5.655366238769,
+      "ll_sum": 15.810643621216137
+     },
+     "home_team_baseline": {
+      "n": 29,
+      "hits": 19,
+      "misses": 10,
+      "acc": 0.6552,
+      "brier": 0.3448,
+      "logloss": 4.764,
+      "brier_sum": 9.999980000029,
+      "ll_sum": 138.15512457936467
+     }
+    }
+   },
+   "pre_sealed": true,
+   "live_calibration": {
+    "n_in_progress_snapshots": 1288,
+    "by_bucket": {
+     "mid2": {
+      "n": 480,
+      "hits": 375,
+      "misses": 105,
+      "acc": 0.7812,
+      "brier": 0.158,
+      "logloss": 0.4662
+     },
+     "mid1": {
+      "n": 334,
+      "hits": 289,
+      "misses": 45,
+      "acc": 0.8653,
+      "brier": 0.1332,
+      "logloss": 0.4168
+     },
+     "early": {
+      "n": 74,
+      "hits": 66,
+      "misses": 8,
+      "acc": 0.8919,
+      "brier": 0.1377,
+      "logloss": 0.4434
+     },
+     "crunch": {
+      "n": 81,
+      "hits": 65,
+      "misses": 16,
+      "acc": 0.8025,
+      "brier": 0.1029,
+      "logloss": 0.2864
+     },
+     "late": {
+      "n": 319,
+      "hits": 273,
+      "misses": 46,
+      "acc": 0.8558,
+      "brier": 0.1212,
+      "logloss": 0.368
+     }
+    }
+   },
+   "seal_sha256": "42a096e491d2ec55136ba30360ce54035e1d863e54af1ecd1ca97f47f7f2da03"
+  },
+  {
+   "date": "2026-12-04",
+   "n_scored": 27,
+   "n_skipped": 0,
+   "note": "Scored against the SHA-256 sealed pre-game file.",
+   "by_sport": {
+    "nhl": 4,
+    "nba": 2,
+    "ncaam": 21
+   },
+   "metrics": {
+    "all": {
+     "honest_launcher": {
+      "n": 27,
+      "hits": 22,
+      "misses": 5,
+      "acc": 0.8148,
+      "brier": 0.155,
+      "logloss": 0.4706,
+      "brier_sum": 4.185440668114001,
+      "ll_sum": 12.705524458945922
+     },
+     "max_data_stack": {
+      "n": 27,
+      "hits": 22,
+      "misses": 5,
+      "acc": 0.8148,
+      "brier": 0.1571,
+      "logloss": 0.466,
+      "brier_sum": 4.241161236827,
+      "ll_sum": 12.58205012997127
+     },
+     "hindsight_v1_frozen": {
+      "n": 27,
+      "hits": 19,
+      "misses": 8,
+      "acc": 0.7037,
+      "brier": 0.2143,
+      "logloss": 0.6207,
+      "brier_sum": 5.7871297017189995,
+      "ll_sum": 16.757930915305614
+     },
+     "market_moneyline_benchmark": {
+      "n": 23,
+      "hits": 15,
+      "misses": 8,
+      "acc": 0.6522,
+      "brier": 0.1707,
+      "logloss": 0.5165,
+      "brier_sum": 3.9257970863420004,
+      "ll_sum": 11.878828326185513
+     },
+     "home_team_baseline": {
+      "n": 27,
+      "hits": 16,
+      "misses": 11,
+      "acc": 0.5926,
+      "brier": 0.3241,
+      "logloss": 4.1705,
+      "brier_sum": 8.749984000024,
+      "ll_sum": 112.60354200517196
+     }
+    },
+    "nhl": {
+     "honest_launcher": {
+      "n": 4,
+      "hits": 3,
+      "misses": 1,
+      "acc": 0.75,
+      "brier": 0.199,
+      "logloss": 0.5877,
+      "brier_sum": 0.7960551557,
+      "ll_sum": 2.3509829763122396
+     },
+     "max_data_stack": {
+      "n": 4,
+      "hits": 3,
+      "misses": 1,
+      "acc": 0.75,
+      "brier": 0.2041,
+      "logloss": 0.5995,
+      "brier_sum": 0.816324247986,
+      "ll_sum": 2.397963126040704
+     },
+     "hindsight_v1_frozen": {
+      "n": 4,
+      "hits": 3,
+      "misses": 1,
+      "acc": 0.75,
+      "brier": 0.2175,
+      "logloss": 0.628,
+      "brier_sum": 0.870040428007,
+      "ll_sum": 2.511990380487372
+     },
+     "market_moneyline_benchmark": {
+      "n": 4,
+      "hits": 3,
+      "misses": 1,
+      "acc": 0.75,
+      "brier": 0.1813,
+      "logloss": 0.5495,
+      "brier_sum": 0.72505752759,
+      "ll_sum": 2.197826217875638
+     },
+     "home_team_baseline": {
+      "n": 4,
+      "hits": 2,
+      "misses": 2,
+      "acc": 0.5,
+      "brier": 0.5,
+      "logloss": 6.9078,
+      "brier_sum": 1.9999960000039998,
+      "ll_sum": 27.631023115872036
+     }
+    },
+    "nba": {
+     "honest_launcher": {
+      "n": 2,
+      "hits": 2,
+      "misses": 0,
+      "acc": 1.0,
+      "brier": 0.1164,
+      "logloss": 0.4077,
+      "brier_sum": 0.232812086245,
+      "ll_sum": 0.8153510002329151
+     },
+     "max_data_stack": {
+      "n": 2,
+      "hits": 2,
+      "misses": 0,
+      "acc": 1.0,
+      "brier": 0.1434,
+      "logloss": 0.468,
+      "brier_sum": 0.286866892904,
+      "ll_sum": 0.935933396911979
+     },
+     "hindsight_v1_frozen": {
+      "n": 2,
+      "hits": 1,
+      "misses": 1,
+      "acc": 0.5,
+      "brier": 0.234,
+      "logloss": 0.6511,
+      "brier_sum": 0.46795138262799996,
+      "ll_sum": 1.3022562112914633
+     },
+     "market_moneyline_benchmark": {
+      "n": 2,
+      "hits": 1,
+      "misses": 1,
+      "acc": 0.5,
+      "brier": 0.1709,
+      "logloss": 0.5213,
+      "brier_sum": 0.3418876208450001,
+      "ll_sum": 1.0425537729133494
+     },
+     "home_team_baseline": {
+      "n": 2,
+      "hits": 1,
+      "misses": 1,
+      "acc": 0.5,
+      "brier": 0.5,
+      "logloss": 6.9078,
+      "brier_sum": 0.9999980000019999,
+      "ll_sum": 13.815511557936018
+     }
+    },
+    "ncaam": {
+     "honest_launcher": {
+      "n": 21,
+      "hits": 17,
+      "misses": 4,
+      "acc": 0.8095,
+      "brier": 0.1503,
+      "logloss": 0.4542,
+      "brier_sum": 3.1565734261690004,
+      "ll_sum": 9.539190482400768
+     },
+     "max_data_stack": {
+      "n": 21,
+      "hits": 17,
+      "misses": 4,
+      "acc": 0.8095,
+      "brier": 0.1494,
+      "logloss": 0.4404,
+      "brier_sum": 3.137970095937,
+      "ll_sum": 9.248153607018587
+     },
+     "hindsight_v1_frozen": {
+      "n": 21,
+      "hits": 15,
+      "misses": 6,
+      "acc": 0.7143,
+      "brier": 0.2119,
+      "logloss": 0.6164,
+      "brier_sum": 4.449137891084,
+      "ll_sum": 12.94368432352678
+     },
+     "market_moneyline_benchmark": {
+      "n": 17,
+      "hits": 11,
+      "misses": 6,
+      "acc": 0.6471,
+      "brier": 0.1682,
+      "logloss": 0.5081,
+      "brier_sum": 2.8588519379069997,
+      "ll_sum": 8.638448335396523
+     },
+     "home_team_baseline": {
+      "n": 21,
+      "hits": 13,
+      "misses": 8,
+      "acc": 0.619,
+      "brier": 0.2738,
+      "logloss": 3.3884,
+      "brier_sum": 5.749990000017999,
+      "ll_sum": 71.15700733136393
+     }
+    }
+   },
+   "pre_sealed": true,
+   "live_calibration": {
+    "n_in_progress_snapshots": 2647,
+    "by_bucket": {
+     "early": {
+      "n": 549,
+      "hits": 412,
+      "misses": 137,
+      "acc": 0.7505,
+      "brier": 0.1459,
+      "logloss": 0.4439
+     },
+     "mid1": {
+      "n": 546,
+      "hits": 422,
+      "misses": 124,
+      "acc": 0.7729,
+      "brier": 0.1354,
+      "logloss": 0.4082
+     },
+     "mid2": {
+      "n": 711,
+      "hits": 652,
+      "misses": 59,
+      "acc": 0.917,
+      "brier": 0.0719,
+      "logloss": 0.2489
+     },
+     "late": {
+      "n": 580,
+      "hits": 563,
+      "misses": 17,
+      "acc": 0.9707,
+      "brier": 0.0362,
+      "logloss": 0.1512
+     },
+     "crunch": {
+      "n": 261,
+      "hits": 256,
+      "misses": 5,
+      "acc": 0.9808,
+      "brier": 0.0165,
+      "logloss": 0.0784
+     }
+    }
+   },
+   "seal_sha256": "595b494c752120fda54a68d1ad41d275b4f503723cf02d15b030e0eb4dd34170"
+  },
+  {
+   "date": "2026-12-05",
+   "n_scored": 135,
+   "n_skipped": 0,
+   "note": "Scored against the SHA-256 sealed pre-game file.",
+   "by_sport": {
+    "nhl": 12,
+    "nba": 2,
+    "ncaam": 121
+   },
+   "metrics": {
+    "all": {
+     "honest_launcher": {
+      "n": 135,
+      "hits": 97,
+      "misses": 38,
+      "acc": 0.7185,
+      "brier": 0.1904,
+      "logloss": 0.5578,
+      "brier_sum": 25.708000000768003,
+      "ll_sum": 75.3063735527773
+     },
+     "max_data_stack": {
+      "n": 135,
+      "hits": 96,
+      "misses": 39,
+      "acc": 0.7111,
+      "brier": 0.1902,
+      "logloss": 0.5536,
+      "brier_sum": 25.672278043811005,
+      "ll_sum": 74.73559615839349
+     },
+     "hindsight_v1_frozen": {
+      "n": 135,
+      "hits": 93,
+      "misses": 42,
+      "acc": 0.6889,
+      "brier": 0.2289,
+      "logloss": 0.6998,
+      "brier_sum": 30.899737900553003,
+      "ll_sum": 94.47200570985638
+     },
+     "market_moneyline_benchmark": {
+      "n": 126,
+      "hits": 92,
+      "misses": 34,
+      "acc": 0.7302,
+      "brier": 0.1967,
+      "logloss": 0.5767,
+      "brier_sum": 24.785930624016007,
+      "ll_sum": 72.65929257255385
+     },
+     "home_team_baseline": {
+      "n": 135,
+      "hits": 87,
+      "misses": 48,
+      "acc": 0.6444,
+      "brier": 0.3278,
+      "logloss": 4.3444,
+      "brier_sum": 44.24991600012599,
+      "ll_sum": 586.4898520583733
+     }
+    },
+    "nhl": {
+     "honest_launcher": {
+      "n": 12,
+      "hits": 9,
+      "misses": 3,
+      "acc": 0.75,
+      "brier": 0.1915,
+      "logloss": 0.5709,
+      "brier_sum": 2.297809979786,
+      "ll_sum": 6.8510718295197295
+     },
+     "max_data_stack": {
+      "n": 12,
+      "hits": 9,
+      "misses": 3,
+      "acc": 0.75,
+      "brier": 0.1955,
+      "logloss": 0.5808,
+      "brier_sum": 2.346553442901,
+      "ll_sum": 6.969124056426989
+     },
+     "hindsight_v1_frozen": {
+      "n": 12,
+      "hits": 10,
+      "misses": 2,
+      "acc": 0.8333,
+      "brier": 0.1586,
+      "logloss": 0.4863,
+      "brier_sum": 1.9028247890680003,
+      "ll_sum": 5.835826114542292
+     },
+     "market_moneyline_benchmark": {
+      "n": 12,
+      "hits": 11,
+      "misses": 1,
+      "acc": 0.9167,
+      "brier": 0.1755,
+      "logloss": 0.5384,
+      "brier_sum": 2.1065703601959997,
+      "ll_sum": 6.4611894453793495
+     },
+     "home_team_baseline": {
+      "n": 12,
+      "hits": 7,
+      "misses": 5,
+      "acc": 0.5833,
+      "brier": 0.4167,
+      "logloss": 5.7565,
+      "brier_sum": 4.999990000012,
+      "ll_sum": 69.07755978968109
+     }
+    },
+    "nba": {
+     "honest_launcher": {
+      "n": 2,
+      "hits": 0,
+      "misses": 2,
+      "acc": 0.0,
+      "brier": 0.3342,
+      "logloss": 0.8641,
+      "brier_sum": 0.668323624293,
+      "ll_sum": 1.7281515951994462
+     },
+     "max_data_stack": {
+      "n": 2,
+      "hits": 0,
+      "misses": 2,
+      "acc": 0.0,
+      "brier": 0.325,
+      "logloss": 0.8445,
+      "brier_sum": 0.64994894941,
+      "ll_sum": 1.6889896274896592
+     },
+     "hindsight_v1_frozen": {
+      "n": 2,
+      "hits": 0,
+      "misses": 2,
+      "acc": 0.0,
+      "brier": 0.375,
+      "logloss": 0.9524,
+      "brier_sum": 0.7500648146079999,
+      "ll_sum": 1.9047392908561882
+     },
+     "market_moneyline_benchmark": {
+      "n": 2,
+      "hits": 1,
+      "misses": 1,
+      "acc": 0.5,
+      "brier": 0.2443,
+      "logloss": 0.6795,
+      "brier_sum": 0.488518989965,
+      "ll_sum": 1.3589906087270653
+     },
+     "home_team_baseline": {
+      "n": 2,
+      "hits": 0,
+      "misses": 2,
+      "acc": 0.0,
+      "brier": 1.0,
+      "logloss": 13.8155,
+      "brier_sum": 1.9999960000019998,
+      "ll_sum": 27.631021115871036
+     }
+    },
+    "ncaam": {
+     "honest_launcher": {
+      "n": 121,
+      "hits": 88,
+      "misses": 33,
+      "acc": 0.7273,
+      "brier": 0.1879,
+      "logloss": 0.5515,
+      "brier_sum": 22.741866396688998,
+      "ll_sum": 66.72715012805813
+     },
+     "max_data_stack": {
+      "n": 121,
+      "hits": 87,
+      "misses": 34,
+      "acc": 0.719,
+      "brier": 0.1874,
+      "logloss": 0.5461,
+      "brier_sum": 22.6757756515,
+      "ll_sum": 66.07748247447685
+     },
+     "hindsight_v1_frozen": {
+      "n": 121,
+      "hits": 83,
+      "misses": 38,
+      "acc": 0.686,
+      "brier": 0.2334,
+      "logloss": 0.7168,
+      "brier_sum": 28.246848296877,
+      "ll_sum": 86.7314403044579
+     },
+     "market_moneyline_benchmark": {
+      "n": 112,
+      "hits": 80,
+      "misses": 32,
+      "acc": 0.7143,
+      "brier": 0.1981,
+      "logloss": 0.5789,
+      "brier_sum": 22.190841273855,
+      "ll_sum": 64.83911251844745
+     },
+     "home_team_baseline": {
+      "n": 121,
+      "hits": 80,
+      "misses": 41,
+      "acc": 0.6612,
+      "brier": 0.3079,
+      "logloss": 4.0478,
+      "brier_sum": 37.249930000112,
+      "ll_sum": 489.78127115282115
+     }
+    }
+   },
+   "pre_sealed": true,
+   "live_calibration": {
+    "n_in_progress_snapshots": 9255,
+    "by_bucket": {
+     "mid1": {
+      "n": 2056,
+      "hits": 1654,
+      "misses": 402,
+      "acc": 0.8045,
+      "brier": 0.1314,
+      "logloss": 0.3988
+     },
+     "early": {
+      "n": 1684,
+      "hits": 1271,
+      "misses": 413,
+      "acc": 0.7548,
+      "brier": 0.162,
+      "logloss": 0.4835
+     },
+     "mid2": {
+      "n": 2389,
+      "hits": 1882,
+      "misses": 507,
+      "acc": 0.7878,
+      "brier": 0.1366,
+      "logloss": 0.4132
+     },
+     "late": {
+      "n": 2206,
+      "hits": 1891,
+      "misses": 315,
+      "acc": 0.8572,
+      "brier": 0.0965,
+      "logloss": 0.3001
+     },
+     "crunch": {
+      "n": 920,
+      "hits": 835,
+      "misses": 85,
+      "acc": 0.9076,
+      "brier": 0.0621,
+      "logloss": 0.2087
+     }
+    }
+   },
+   "seal_sha256": "e253f584563ea84774314bad85875ba335bb15d829d768a44125a5190e75b87f"
+  },
+  {
+   "date": "2026-12-06",
+   "n_scored": 54,
+   "n_skipped": 0,
+   "note": "Scored against the SHA-256 sealed pre-game file.",
+   "by_sport": {
+    "nhl": 6,
+    "nba": 7,
+    "ncaam": 41
+   },
+   "metrics": {
+    "all": {
+     "honest_launcher": {
+      "n": 54,
+      "hits": 38,
+      "misses": 16,
+      "acc": 0.7037,
+      "brier": 0.1877,
+      "logloss": 0.541,
+      "brier_sum": 10.136255091177,
+      "ll_sum": 29.21475529940459
+     },
+     "max_data_stack": {
+      "n": 54,
+      "hits": 37,
+      "misses": 17,
+      "acc": 0.6852,
+      "brier": 0.182,
+      "logloss": 0.5217,
+      "brier_sum": 9.829286795913,
+      "ll_sum": 28.17278549293181
+     },
+     "hindsight_v1_frozen": {
+      "n": 54,
+      "hits": 41,
+      "misses": 13,
+      "acc": 0.7593,
+      "brier": 0.1981,
+      "logloss": 0.63,
+      "brier_sum": 10.698264688073001,
+      "ll_sum": 34.019105804504804
+     },
+     "market_moneyline_benchmark": {
+      "n": 44,
+      "hits": 30,
+      "misses": 14,
+      "acc": 0.6818,
+      "brier": 0.1967,
+      "logloss": 0.5689,
+      "brier_sum": 8.653484656532001,
+      "ll_sum": 25.032987873798184
+     },
+     "home_team_baseline": {
+      "n": 54,
+      "hits": 37,
+      "misses": 17,
+      "acc": 0.6852,
+      "brier": 0.3194,
+      "logloss": 4.1577,
+      "brier_sum": 17.249968000048995,
+      "ll_sum": 224.51393782978454
+     }
+    },
+    "nhl": {
+     "honest_launcher": {
+      "n": 6,
+      "hits": 5,
+      "misses": 1,
+      "acc": 0.8333,
+      "brier": 0.195,
+      "logloss": 0.58,
+      "brier_sum": 1.1699804202279998,
+      "ll_sum": 3.479926623594867
+     },
+     "max_data_stack": {
+      "n": 6,
+      "hits": 4,
+      "misses": 2,
+      "acc": 0.6667,
+      "brier": 0.2028,
+      "logloss": 0.5971,
+      "brier_sum": 1.2166394321829999,
+      "ll_sum": 3.582869725937986
+     },
+     "hindsight_v1_frozen": {
+      "n": 6,
+      "hits": 4,
+      "misses": 2,
+      "acc": 0.6667,
+      "brier": 0.2315,
+      "logloss": 0.6551,
+      "brier_sum": 1.3890529372659999,
+      "ll_sum": 3.930862519587037
+     },
+     "market_moneyline_benchmark": {
+      "n": 6,
+      "hits": 4,
+      "misses": 2,
+      "acc": 0.6667,
+      "brier": 0.2198,
+      "logloss": 0.6313,
+      "brier_sum": 1.3185727521430002,
+      "ll_sum": 3.7878902889107304
+     },
+     "home_team_baseline": {
+      "n": 6,
+      "hits": 4,
+      "misses": 2,
+      "acc": 0.6667,
+      "brier": 0.3333,
+      "logloss": 4.6052,
+      "brier_sum": 1.999996000006,
+      "ll_sum": 27.631025115873033
+     }
+    },
+    "nba": {
+     "honest_launcher": {
+      "n": 7,
+      "hits": 5,
+      "misses": 2,
+      "acc": 0.7143,
+      "brier": 0.2179,
+      "logloss": 0.6319,
+      "brier_sum": 1.525223145932,
+      "ll_sum": 4.423248822468974
+     },
+     "max_data_stack": {
+      "n": 7,
+      "hits": 5,
+      "misses": 2,
+      "acc": 0.7143,
+      "brier": 0.2239,
+      "logloss": 0.6444,
+      "brier_sum": 1.5674638687910003,
+      "ll_sum": 4.510817176656651
+     },
+     "hindsight_v1_frozen": {
+      "n": 7,
+      "hits": 6,
+      "misses": 1,
+      "acc": 0.8571,
+      "brier": 0.146,
+      "logloss": 0.4428,
+      "brier_sum": 1.021833041972,
+      "ll_sum": 3.099469959321841
+     },
+     "market_moneyline_benchmark": {
+      "n": 7,
+      "hits": 5,
+      "misses": 2,
+      "acc": 0.7143,
+      "brier": 0.2052,
+      "logloss": 0.5984,
+      "brier_sum": 1.43654445519,
+      "ll_sum": 4.188936878669895
+     },
+     "home_team_baseline": {
+      "n": 7,
+      "hits": 4,
+      "misses": 3,
+      "acc": 0.5714,
+      "brier": 0.4286,
+      "logloss": 5.9209,
+      "brier_sum": 2.999994000007,
+      "ll_sum": 41.446535673808555
+     }
+    },
+    "ncaam": {
+     "honest_launcher": {
+      "n": 41,
+      "hits": 28,
+      "misses": 13,
+      "acc": 0.6829,
+      "brier": 0.1815,
+      "logloss": 0.5198,
+      "brier_sum": 7.4410515250169995,
+      "ll_sum": 21.311579853340753
+     },
+     "max_data_stack": {
+      "n": 41,
+      "hits": 28,
+      "misses": 13,
+      "acc": 0.6829,
+      "brier": 0.1718,
+      "logloss": 0.4897,
+      "brier_sum": 7.045183494939,
+      "ll_sum": 20.079098590337168
+     },
+     "hindsight_v1_frozen": {
+      "n": 41,
+      "hits": 31,
+      "misses": 10,
+      "acc": 0.7561,
+      "brier": 0.2021,
+      "logloss": 0.6583,
+      "brier_sum": 8.287378708835,
+      "ll_sum": 26.988773325595922
+     },
+     "market_moneyline_benchmark": {
+      "n": 31,
+      "hits": 21,
+      "misses": 10,
+      "acc": 0.6774,
+      "brier": 0.1903,
+      "logloss": 0.5502,
+      "brier_sum": 5.898367449199,
+      "ll_sum": 17.05616070621756
+     },
+     "home_team_baseline": {
+      "n": 41,
+      "hits": 29,
+      "misses": 12,
+      "acc": 0.7073,
+      "brier": 0.2988,
+      "logloss": 3.7911,
+      "brier_sum": 12.249978000035998,
+      "ll_sum": 155.4363770401029
+     }
+    }
+   },
+   "pre_sealed": true,
+   "live_calibration": {
+    "n_in_progress_snapshots": 3616,
+    "by_bucket": {
+     "early": {
+      "n": 846,
+      "hits": 614,
+      "misses": 232,
+      "acc": 0.7258,
+      "brier": 0.1652,
+      "logloss": 0.4867
+     },
+     "mid1": {
+      "n": 951,
+      "hits": 754,
+      "misses": 197,
+      "acc": 0.7928,
+      "brier": 0.1449,
+      "logloss": 0.4357
+     },
+     "mid2": {
+      "n": 917,
+      "hits": 754,
+      "misses": 163,
+      "acc": 0.8222,
+      "brier": 0.1327,
+      "logloss": 0.4032
+     },
+     "late": {
+      "n": 670,
+      "hits": 586,
+      "misses": 84,
+      "acc": 0.8746,
+      "brier": 0.0948,
+      "logloss": 0.2998
+     },
+     "crunch": {
+      "n": 232,
+      "hits": 190,
+      "misses": 42,
+      "acc": 0.819,
+      "brier": 0.134,
+      "logloss": 0.3902
+     }
+    }
+   },
+   "seal_sha256": "881ab1d85fc5ca749671c933c12033f9133b2410835ab6daec570a6a372405f4"
+  },
+  {
+   "date": "2026-12-07",
+   "n_scored": 28,
+   "n_skipped": 0,
+   "note": "Scored against the SHA-256 sealed pre-game file.",
+   "by_sport": {
+    "nhl": 4,
+    "nba": 4,
+    "ncaam": 20
+   },
+   "metrics": {
+    "all": {
+     "honest_launcher": {
+      "n": 28,
+      "hits": 23,
+      "misses": 5,
+      "acc": 0.8214,
+      "brier": 0.1191,
+      "logloss": 0.3592,
+      "brier_sum": 3.335369737340001,
+      "ll_sum": 10.057896349989482
+     },
+     "max_data_stack": {
+      "n": 28,
+      "hits": 23,
+      "misses": 5,
+      "acc": 0.8214,
+      "brier": 0.1161,
+      "logloss": 0.3478,
+      "brier_sum": 3.2502385995550003,
+      "ll_sum": 9.738969824847773
+     },
+     "hindsight_v1_frozen": {
+      "n": 28,
+      "hits": 22,
+      "misses": 6,
+      "acc": 0.7857,
+      "brier": 0.128,
+      "logloss": 0.3585,
+      "brier_sum": 3.584126967807,
+      "ll_sum": 10.038004432545248
+     },
+     "market_moneyline_benchmark": {
+      "n": 21,
+      "hits": 17,
+      "misses": 4,
+      "acc": 0.8095,
+      "brier": 0.1366,
+      "logloss": 0.4176,
+      "brier_sum": 2.868522342012,
+      "ll_sum": 8.769698058606869
+     },
+     "home_team_baseline": {
+      "n": 28,
+      "hits": 18,
+      "misses": 10,
+      "acc": 0.6429,
+      "brier": 0.3571,
+      "logloss": 4.9341,
+      "brier_sum": 9.999980000028,
+      "ll_sum": 138.15512357936424
+     }
+    },
+    "nhl": {
+     "honest_launcher": {
+      "n": 4,
+      "hits": 3,
+      "misses": 1,
+      "acc": 0.75,
+      "brier": 0.2052,
+      "logloss": 0.6013,
+      "brier_sum": 0.82097233811,
+      "ll_sum": 2.4051079182237527
+     },
+     "max_data_stack": {
+      "n": 4,
+      "hits": 3,
+      "misses": 1,
+      "acc": 0.75,
+      "brier": 0.2058,
+      "logloss": 0.6025,
+      "brier_sum": 0.8231074587509999,
+      "ll_sum": 2.4100146080268683
+     },
+     "hindsight_v1_frozen": {
+      "n": 4,
+      "hits": 3,
+      "misses": 1,
+      "acc": 0.75,
+      "brier": 0.1475,
+      "logloss": 0.4624,
+      "brier_sum": 0.5901367680030001,
+      "ll_sum": 1.8496791339215866
+     },
+     "market_moneyline_benchmark": {
+      "n": 4,
+      "hits": 3,
+      "misses": 1,
+      "acc": 0.75,
+      "brier": 0.1899,
+      "logloss": 0.5678,
+      "brier_sum": 0.759407007634,
+      "ll_sum": 2.27106524807396
+     },
+     "home_team_baseline": {
+      "n": 4,
+      "hits": 0,
+      "misses": 4,
+      "acc": 0.0,
+      "brier": 1.0,
+      "logloss": 13.8155,
+      "brier_sum": 3.9999920000039997,
+      "ll_sum": 55.26204223174207
+     }
+    },
+    "nba": {
+     "honest_launcher": {
+      "n": 4,
+      "hits": 2,
+      "misses": 2,
+      "acc": 0.5,
+      "brier": 0.3032,
+      "logloss": 0.8047,
+      "brier_sum": 1.21260580763,
+      "ll_sum": 3.2187837070570664
+     },
+     "max_data_stack": {
+      "n": 4,
+      "hits": 2,
+      "misses": 2,
+      "acc": 0.5,
+      "brier": 0.2728,
+      "logloss": 0.7394,
+      "brier_sum": 1.0912521167749998,
+      "ll_sum": 2.9575390847509504
+     },
+     "hindsight_v1_frozen": {
+      "n": 4,
+      "hits": 2,
+      "misses": 2,
+      "acc": 0.5,
+      "brier": 0.2963,
+      "logloss": 0.806,
+      "brier_sum": 1.185117416043,
+      "ll_sum": 3.224110838488615
+     },
+     "market_moneyline_benchmark": {
+      "n": 4,
+      "hits": 3,
+      "misses": 1,
+      "acc": 0.75,
+      "brier": 0.2148,
+      "logloss": 0.6201,
+      "brier_sum": 0.8590579658769999,
+      "ll_sum": 2.4803545136096434
+     },
+     "home_team_baseline": {
+      "n": 4,
+      "hits": 2,
+      "misses": 2,
+      "acc": 0.5,
+      "brier": 0.5,
+      "logloss": 6.9078,
+      "brier_sum": 1.9999960000039998,
+      "ll_sum": 27.631023115872036
+     }
+    },
+    "ncaam": {
+     "honest_launcher": {
+      "n": 20,
+      "hits": 18,
+      "misses": 2,
+      "acc": 0.9,
+      "brier": 0.0651,
+      "logloss": 0.2217,
+      "brier_sum": 1.3017915916,
+      "ll_sum": 4.434004724708663
+     },
+     "max_data_stack": {
+      "n": 20,
+      "hits": 18,
+      "misses": 2,
+      "acc": 0.9,
+      "brier": 0.0668,
+      "logloss": 0.2186,
+      "brier_sum": 1.3358790240289997,
+      "ll_sum": 4.371416132069952
+     },
+     "hindsight_v1_frozen": {
+      "n": 20,
+      "hits": 17,
+      "misses": 3,
+      "acc": 0.85,
+      "brier": 0.0904,
+      "logloss": 0.2482,
+      "brier_sum": 1.808872783761,
+      "ll_sum": 4.964214460135044
+     },
+     "market_moneyline_benchmark": {
+      "n": 13,
+      "hits": 11,
+      "misses": 2,
+      "acc": 0.8462,
+      "brier": 0.0962,
+      "logloss": 0.3091,
+      "brier_sum": 1.250057368501,
+      "ll_sum": 4.018278296923267
+     },
+     "home_team_baseline": {
+      "n": 20,
+      "hits": 16,
+      "misses": 4,
+      "acc": 0.8,
+      "brier": 0.2,
+      "logloss": 2.7631,
+      "brier_sum": 3.9999920000199998,
+      "ll_sum": 55.26205823175008
+     }
+    }
+   },
+   "pre_sealed": true,
+   "live_calibration": {
+    "n_in_progress_snapshots": 631,
+    "by_bucket": {
+     "mid2": {
+      "n": 84,
+      "hits": 84,
+      "misses": 0,
+      "acc": 1.0,
+      "brier": 0.0678,
+      "logloss": 0.2209
+     },
+     "late": {
+      "n": 141,
+      "hits": 135,
+      "misses": 6,
+      "acc": 0.9574,
+      "brier": 0.0678,
+      "logloss": 0.214
+     },
+     "early": {
+      "n": 122,
+      "hits": 111,
+      "misses": 11,
+      "acc": 0.9098,
+      "brier": 0.1221,
+      "logloss": 0.3815
+     },
+     "mid1": {
+      "n": 256,
+      "hits": 246,
+      "misses": 10,
+      "acc": 0.9609,
+      "brier": 0.0664,
+      "logloss": 0.2245
+     },
+     "crunch": {
+      "n": 28,
+      "hits": 27,
+      "misses": 1,
+      "acc": 0.9643,
+      "brier": 0.0842,
+      "logloss": 0.2711
+     }
+    }
+   },
+   "seal_sha256": "4f62fa83b273bd96c2b22fd2055a7293b8187472eb8427c68e4538c4f03d0b3a"
   }
  ],
  "cumulative": {
   "all": {
    "honest_launcher": {
-    "n": 85,
-    "hits": 65,
-    "misses": 20,
-    "acc": 0.7647,
-    "brier": 0.1661,
-    "logloss": 0.4885,
-    "brier_sum": 14.11689909,
-    "ll_sum": 41.524005249701645
+    "n": 373,
+    "hits": 276,
+    "misses": 97,
+    "acc": 0.7399,
+    "brier": 0.177,
+    "logloss": 0.5177,
+    "brier_sum": 66.022982176515,
+    "ll_sum": 193.0877770682679
    },
    "max_data_stack": {
-    "n": 85,
-    "hits": 62,
-    "misses": 23,
-    "acc": 0.7294,
-    "brier": 0.1645,
-    "logloss": 0.4818,
-    "brier_sum": 13.982007759999998,
-    "ll_sum": 40.955555633800905
+    "n": 373,
+    "hits": 269,
+    "misses": 104,
+    "acc": 0.7212,
+    "brier": 0.1765,
+    "logloss": 0.5124,
+    "brier_sum": 65.823590878671,
+    "ll_sum": 191.1297636786077
    },
    "hindsight_v1_frozen": {
-    "n": 85,
-    "hits": 61,
-    "misses": 24,
-    "acc": 0.7176,
-    "brier": 0.2071,
-    "logloss": 0.6789,
-    "brier_sum": 17.601054330001997,
-    "ll_sum": 57.71032397945314
+    "n": 373,
+    "hits": 265,
+    "misses": 108,
+    "acc": 0.7105,
+    "brier": 0.2122,
+    "logloss": 0.651,
+    "brier_sum": 79.146800559622,
+    "ll_sum": 242.83655754268895
    },
    "market_moneyline_benchmark": {
-    "n": 74,
-    "hits": 51,
-    "misses": 23,
-    "acc": 0.6892,
-    "brier": 0.1909,
-    "logloss": 0.5507,
-    "brier_sum": 14.12472721,
-    "ll_sum": 40.75468238739766
+    "n": 325,
+    "hits": 226,
+    "misses": 99,
+    "acc": 0.6954,
+    "brier": 0.1943,
+    "logloss": 0.5662,
+    "brier_sum": 63.14284973594201,
+    "ll_sum": 184.01334157422446
    },
    "home_team_baseline": {
-    "n": 85,
-    "hits": 56,
-    "misses": 29,
-    "acc": 0.6588,
+    "n": 373,
+    "hits": 240,
+    "misses": 133,
+    "acc": 0.6434,
     "brier": 0.3412,
-    "logloss": 4.7135,
-    "brier_sum": 28.999942000084992,
-    "ll_sum": 400.649862180158
+    "logloss": 4.5874,
+    "brier_sum": 127.24975400035598,
+    "ll_sum": 1711.0915336957044
    }
   },
   "nhl": {
    "honest_launcher": {
-    "n": 3,
-    "hits": 2,
-    "misses": 1,
-    "acc": 0.6667,
-    "brier": 0.2328,
-    "logloss": 0.6578,
-    "brier_sum": 0.69825026,
-    "ll_sum": 1.9734700406316028
+    "n": 41,
+    "hits": 31,
+    "misses": 10,
+    "acc": 0.7561,
+    "brier": 0.2067,
+    "logloss": 0.604,
+    "brier_sum": 8.473918427147,
+    "ll_sum": 24.765961715857415
    },
    "max_data_stack": {
-    "n": 3,
-    "hits": 2,
-    "misses": 1,
-    "acc": 0.6667,
-    "brier": 0.234,
-    "logloss": 0.6611,
-    "brier_sum": 0.70204781,
-    "ll_sum": 1.98315351575926
+    "n": 41,
+    "hits": 29,
+    "misses": 12,
+    "acc": 0.7073,
+    "brier": 0.2115,
+    "logloss": 0.6152,
+    "brier_sum": 8.67230971654,
+    "ll_sum": 25.224363994010147
    },
    "hindsight_v1_frozen": {
-    "n": 3,
-    "hits": 1,
-    "misses": 2,
-    "acc": 0.3333,
-    "brier": 0.3633,
-    "logloss": 0.9413,
-    "brier_sum": 1.08978989,
-    "ll_sum": 2.82375768623457
+    "n": 41,
+    "hits": 30,
+    "misses": 11,
+    "acc": 0.7317,
+    "brier": 0.2124,
+    "logloss": 0.6187,
+    "brier_sum": 8.710398663111,
+    "ll_sum": 25.368053898773013
    },
    "market_moneyline_benchmark": {
-    "n": 3,
-    "hits": 1,
-    "misses": 2,
-    "acc": 0.3333,
-    "brier": 0.2803,
-    "logloss": 0.754,
-    "brier_sum": 0.8408264299999999,
-    "ll_sum": 2.2620451209743977
+    "n": 41,
+    "hits": 30,
+    "misses": 11,
+    "acc": 0.7317,
+    "brier": 0.2102,
+    "logloss": 0.6115,
+    "brier_sum": 8.618213011062,
+    "ll_sum": 25.071421891669846
    },
    "home_team_baseline": {
-    "n": 3,
-    "hits": 1,
-    "misses": 2,
-    "acc": 0.3333,
-    "brier": 0.6667,
-    "logloss": 9.2103,
-    "brier_sum": 1.999996000003,
-    "ll_sum": 27.631022115871534
+    "n": 41,
+    "hits": 19,
+    "misses": 22,
+    "acc": 0.4634,
+    "brier": 0.5366,
+    "logloss": 7.4132,
+    "brier_sum": 21.999956000040996,
+    "ll_sum": 303.94125127459085
    }
   },
   "nba": {
    "honest_launcher": {
-    "n": 11,
-    "hits": 7,
-    "misses": 4,
-    "acc": 0.6364,
-    "brier": 0.234,
-    "logloss": 0.6639,
-    "brier_sum": 2.5743344699999997,
-    "ll_sum": 7.303152792493305
+    "n": 29,
+    "hits": 19,
+    "misses": 10,
+    "acc": 0.6552,
+    "brier": 0.2252,
+    "logloss": 0.6417,
+    "brier_sum": 6.529489599457,
+    "ll_sum": 18.609142016129596
    },
    "max_data_stack": {
-    "n": 11,
-    "hits": 7,
-    "misses": 4,
-    "acc": 0.6364,
-    "brier": 0.2436,
-    "logloss": 0.6892,
-    "brier_sum": 2.68004793,
-    "ll_sum": 7.58082637660002
+    "n": 29,
+    "hits": 18,
+    "misses": 11,
+    "acc": 0.6207,
+    "brier": 0.2282,
+    "logloss": 0.6498,
+    "brier_sum": 6.617793174089,
+    "ll_sum": 18.843175676800012
    },
    "hindsight_v1_frozen": {
-    "n": 11,
-    "hits": 7,
-    "misses": 4,
-    "acc": 0.6364,
-    "brier": 0.2243,
-    "logloss": 0.6355,
-    "brier_sum": 2.46741354,
-    "ll_sum": 6.990136064579288
+    "n": 29,
+    "hits": 18,
+    "misses": 11,
+    "acc": 0.6207,
+    "brier": 0.2209,
+    "logloss": 0.6207,
+    "brier_sum": 6.406942897327999,
+    "ll_sum": 18.00043756014454
    },
    "market_moneyline_benchmark": {
-    "n": 11,
-    "hits": 6,
-    "misses": 5,
-    "acc": 0.5455,
-    "brier": 0.2546,
-    "logloss": 0.7047,
-    "brier_sum": 2.8001936899999995,
-    "ll_sum": 7.751246392337261
+    "n": 29,
+    "hits": 19,
+    "misses": 10,
+    "acc": 0.6552,
+    "brier": 0.2134,
+    "logloss": 0.6151,
+    "brier_sum": 6.1874453666489995,
+    "ll_sum": 17.837885330267667
    },
    "home_team_baseline": {
-    "n": 11,
-    "hits": 6,
-    "misses": 5,
-    "acc": 0.5455,
-    "brier": 0.4545,
-    "logloss": 6.2798,
-    "brier_sum": 4.999990000011,
-    "ll_sum": 69.0775587896806
+    "n": 29,
+    "hits": 15,
+    "misses": 14,
+    "acc": 0.5172,
+    "brier": 0.4828,
+    "logloss": 6.6696,
+    "brier_sum": 13.999972000028999,
+    "ll_sum": 193.41716281110476
    }
   },
   "ncaam": {
    "honest_launcher": {
-    "n": 71,
-    "hits": 56,
-    "misses": 15,
-    "acc": 0.7887,
-    "brier": 0.1527,
-    "logloss": 0.4542,
-    "brier_sum": 10.844314359999997,
-    "ll_sum": 32.24738241657674
+    "n": 303,
+    "hits": 226,
+    "misses": 77,
+    "acc": 0.7459,
+    "brier": 0.1684,
+    "logloss": 0.4941,
+    "brier_sum": 51.019574149911,
+    "ll_sum": 149.71267333628094
    },
    "max_data_stack": {
-    "n": 71,
-    "hits": 53,
-    "misses": 18,
-    "acc": 0.7465,
-    "brier": 0.1493,
-    "logloss": 0.4421,
-    "brier_sum": 10.59991202,
-    "ll_sum": 31.391575741441628
+    "n": 303,
+    "hits": 222,
+    "misses": 81,
+    "acc": 0.7327,
+    "brier": 0.1668,
+    "logloss": 0.4854,
+    "brier_sum": 50.533487988042,
+    "ll_sum": 147.06222400779757
    },
    "hindsight_v1_frozen": {
-    "n": 71,
-    "hits": 53,
-    "misses": 18,
-    "acc": 0.7465,
-    "brier": 0.1978,
-    "logloss": 0.6746,
-    "brier_sum": 14.043850900002,
-    "ll_sum": 47.89643022863929
+    "n": 303,
+    "hits": 217,
+    "misses": 86,
+    "acc": 0.7162,
+    "brier": 0.2113,
+    "logloss": 0.6583,
+    "brier_sum": 64.029458999183,
+    "ll_sum": 199.46806608377142
    },
    "market_moneyline_benchmark": {
-    "n": 60,
-    "hits": 44,
-    "misses": 16,
-    "acc": 0.7333,
-    "brier": 0.1747,
-    "logloss": 0.5124,
-    "brier_sum": 10.48370709,
-    "ll_sum": 30.741390874086
+    "n": 255,
+    "hits": 177,
+    "misses": 78,
+    "acc": 0.6941,
+    "brier": 0.1896,
+    "logloss": 0.5533,
+    "brier_sum": 48.337191358230996,
+    "ll_sum": 141.10403435228693
    },
    "home_team_baseline": {
-    "n": 71,
-    "hits": 49,
-    "misses": 22,
-    "acc": 0.6901,
-    "brier": 0.3099,
-    "logloss": 4.2809,
-    "brier_sum": 21.999956000070988,
-    "ll_sum": 303.94128127460596
+    "n": 303,
+    "hits": 206,
+    "misses": 97,
+    "acc": 0.6799,
+    "brier": 0.3012,
+    "logloss": 4.0057,
+    "brier_sum": 91.24982600028598,
+    "ll_sum": 1213.7331196100088
    }
   }
  }

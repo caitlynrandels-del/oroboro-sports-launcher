@@ -13,3 +13,7 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+
+# Runtime files from the live poller (not outputs)
+out/daily/live.pid
+out/daily/live.health.json

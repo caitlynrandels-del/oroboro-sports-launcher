@@ -1,6 +1,6 @@
 {
  "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
- "head": "42a096e491d2ec55136ba30360ce54035e1d863e54af1ecd1ca97f47f7f2da03",
+ "head": "7f758f3be92fa160518917029c2115d99e4e35051c4aba0fc0433a0496f1d5b3",
  "genesis_note": "prev of first daily seal = Dec 1 historical chain head",
  "log": [
   {
@@ -9,7 +9,42 @@
    "sha256": "42a096e491d2ec55136ba30360ce54035e1d863e54af1ecd1ca97f47f7f2da03",
    "prev_sha256": "04f822d3f25f335336475eddd8776f2baec484d843f3fa70838a79a1fa833cba",
    "sealed_at_America_Chicago": "2026-12-03T09:44:59.282103-06:00"
+  },
+  {
+   "day": "20261204",
+   "n": 27,
+   "sha256": "595b494c752120fda54a68d1ad41d275b4f503723cf02d15b030e0eb4dd34170",
+   "prev_sha256": "42a096e491d2ec55136ba30360ce54035e1d863e54af1ecd1ca97f47f7f2da03",
+   "sealed_at_America_Chicago": "2026-12-04T07:57:57.834299-06:00"
+  },
+  {
+   "day": "20261205",
+   "n": 135,
+   "sha256": "e253f584563ea84774314bad85875ba335bb15d829d768a44125a5190e75b87f",
+   "prev_sha256": "595b494c752120fda54a68d1ad41d275b4f503723cf02d15b030e0eb4dd34170",
+   "sealed_at_America_Chicago": "2026-12-05T07:51:09.289860-06:00"
+  },
+  {
+   "day": "20261206",
+   "n": 54,
+   "sha256": "881ab1d85fc5ca749671c933c12033f9133b2410835ab6daec570a6a372405f4",
+   "prev_sha256": "e253f584563ea84774314bad85875ba335bb15d829d768a44125a5190e75b87f",
+   "sealed_at_America_Chicago": "2026-12-06T07:58:36.952457-06:00"
+  },
+  {
+   "day": "20261207",
+   "n": 28,
+   "sha256": "4f62fa83b273bd96c2b22fd2055a7293b8187472eb8427c68e4538c4f03d0b3a",
+   "prev_sha256": "881ab1d85fc5ca749671c933c12033f9133b2410835ab6daec570a6a372405f4",
+   "sealed_at_America_Chicago": "2026-12-07T07:55:19.503464-06:00"
+  },
+  {
+   "day": "20261208",
+   "n": 68,
+   "sha256": "7f758f3be92fa160518917029c2115d99e4e35051c4aba0fc0433a0496f1d5b3",
+   "prev_sha256": "4f62fa83b273bd96c2b22fd2055a7293b8187472eb8427c68e4538c4f03d0b3a",
+   "sealed_at_America_Chicago": "2026-12-08T07:57:18.434123-06:00"
   }
  ],
- "updated_at_America_Chicago": "2026-12-03T09:45:35.499924-06:00"
+ "updated_at_America_Chicago": "2026-12-08T07:58:33.172515-06:00"
 }
