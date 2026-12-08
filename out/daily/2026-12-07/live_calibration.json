@@ -1,0 +1,45 @@
+{
+ "n_in_progress_snapshots": 631,
+ "by_bucket": {
+  "mid2": {
+   "n": 84,
+   "hits": 84,
+   "misses": 0,
+   "acc": 1.0,
+   "brier": 0.0678,
+   "logloss": 0.2209
+  },
+  "late": {
+   "n": 141,
+   "hits": 135,
+   "misses": 6,
+   "acc": 0.9574,
+   "brier": 0.0678,
+   "logloss": 0.214
+  },
+  "early": {
+   "n": 122,
+   "hits": 111,
+   "misses": 11,
+   "acc": 0.9098,
+   "brier": 0.1221,
+   "logloss": 0.3815
+  },
+  "mid1": {
+   "n": 256,
+   "hits": 246,
+   "misses": 10,
+   "acc": 0.9609,
+   "brier": 0.0664,
+   "logloss": 0.2245
+  },
+  "crunch": {
+   "n": 28,
+   "hits": 27,
+   "misses": 1,
+   "acc": 0.9643,
+   "brier": 0.0842,
+   "logloss": 0.2711
+  }
+ }
+}
