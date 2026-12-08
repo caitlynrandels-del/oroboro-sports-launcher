@@ -120,8 +120,3 @@ python -c "from oroboro_loop import *; knowledge={}; exec('def Loop(input, knowl
 ## License
 
 This repository is released under the [MIT License](LICENSE), Copyright (c) 2026 Caitlyn Randels. The launcher embeds five of her JavaScript files verbatim; those copies keep the terms of their source repos (see `launcher_registry/PROVENANCE.md`). The named Oroboro framework repositories (`Oroboro-Unified-System`, `oroboro-os`, `oroboro-relay`) did not declare an OSI license at the time this repo was published, so MIT is used here. Public sports data remains under its original providers' terms.
-
-## Copyright / License
-Copyright (c) 2026 Caitlyn Connor Randels. All rights reserved.
-
-Viewing and interacting with the site at https://ccrandels.com/ is permitted. Copying, modifying, redistributing, or reusing the code, design, data, or concepts (including Oroboro, Orb logic, Unified System, and RMF) without written permission is prohibited.
