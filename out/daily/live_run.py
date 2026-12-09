@@ -46,6 +46,9 @@ from zoneinfo import ZoneInfo
 from urllib.request import Request, urlopen
 from urllib.error import HTTPError, URLError
 
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import live_stats as LS
+
 TZ = ZoneInfo("America/Chicago")
 SPORTS = ["nhl", "nba", "ncaam"]
 ESPN_PATH = {
@@ -124,6 +127,11 @@ def parse_clock(clock, period, sport, status_name):
         try:
             mm, ss = str(clock).split(":")[:2]
             secs_in = max(0, int(mm) * 60 + int(float(ss)))
+        except Exception:
+            secs_in = 0
+    elif clock:
+        try:
+            secs_in = max(0, int(float(clock)))   # under a minute, e.g. "34.5"
         except Exception:
             secs_in = 0
     if status_name in ("STATUS_HALFTIME",) or "HALFTIME" in (status_name or ""):
@@ -452,6 +460,21 @@ def main():
             pass
     print("live coeffs", {k: (coeffs.get(k) or {}).get("method") for k in SPORTS}, flush=True)
 
+    # Extended full-stat model (walk-forward, real history only). One file per sport, refit if the day changed.
+    ext_path = os.path.join(repo, "out", "daily", "state", "live_coeffs_ext.json")
+    ext = {}
+    try:
+        if os.path.exists(ext_path):
+            ext = json.load(open(ext_path))
+        if ext.get("trained_on_games_dated_before") != ymd(day):
+            ext = LS.build_ext_models(work, ymd(day))
+            os.makedirs(os.path.dirname(ext_path), exist_ok=True)
+            json.dump(ext, open(ext_path, "w"), indent=1, default=float)
+    except Exception as e:
+        print("ext model build failed", repr(e), flush=True)
+        ext = {}
+    print("ext models", {k: (v or {}).get("method") for k, v in (ext.get("models") or {}).items()}, flush=True)
+
     prev = last_chain_hash(log_path)
     n_snap = 0
     if os.path.exists(log_path):
@@ -482,7 +505,25 @@ def main():
                     rec = parse_scoreboard_event(e, s, day)
                     if rec:
                         events.append(rec)
+            adhoc_all = LS.load_adhoc(repo, day_hyphen(day))
             games_out, n_in, n_pre, n_fin, n_other = [], 0, 0, 0, 0
+            # fetch every live game's summary (boxscore + plays) in parallel
+            full_cache = {}
+            live_evs = [ev for ev in events if ev["gid"] in by_gid and (ev["status"] or "") not in FINAL
+                        and not ev["completed"] and (ev["status"] or "") not in PRE and ev["hs"] is not None]
+            def _one(ev):
+                try:
+                    return ev["gid"], LS.live_full_stats(ev["sport"], ev["gid"], adhoc_all.get(ev["gid"]),
+                                                         (ext.get("models") or {}).get(ev["sport"]), http_json, ev.get("poss")), None
+                except Exception as ex:
+                    return ev["gid"], None, str(ex)
+            if live_evs:
+                from concurrent.futures import ThreadPoolExecutor
+                with ThreadPoolExecutor(max_workers=8) as pool:
+                    for g_, r_, err_ in pool.map(_one, live_evs):
+                        full_cache[g_] = r_
+                        if err_:
+                            fetch_notes.append(f"summary {g_}: {err_}")
             for ev in events:
                 gid = ev["gid"]
                 if gid not in by_gid:
@@ -509,34 +550,62 @@ def main():
                 n_in += 1
                 margin = (ev["hs"] or 0) - (ev["as_"] or 0)
                 rem, frac, per = parse_clock(ev["clock"], ev["period"], ev["sport"], st)
-                rows = {}
-                methods = {}
+                # score-and-clock-only numbers (the old model) kept for comparison
+                old_rows = {}
                 for key, p0 in (("honest", seal["p_honest"]), ("maxdata", seal.get("p_maxdata")), ("bookmark", seal.get("p_bookmark"))):
                     if p0 is None:
                         continue
-                    p, method = live_prob(p0, ev["sport"], margin, frac,
-                                          shot_diff=ev.get("shot_diff"), pp=ev.get("pp") or 0,
-                                          poss=ev.get("poss") or 0, coeffs=coeffs)
-                    rows[key] = round(p, 6)
-                    methods[key] = method
+                    p_old, _m = live_prob(p0, ev["sport"], margin, frac, shot_diff=None, pp=0, poss=0, coeffs=coeffs)
+                    old_rows[key] = round(p_old, 6)
+                # full-stat pass: ESPN summary (boxscore + plays) + ad-hoc file
+                full = full_cache.get(gid)
+                rows, methods = {}, {}
+                used, unweighted, stats_blk = {}, {}, None
+                model = (ext.get("models") or {}).get(ev["sport"])
+                for key, p0 in (("honest", seal["p_honest"]), ("maxdata", seal.get("p_maxdata")), ("bookmark", seal.get("p_bookmark"))):
+                    if p0 is None:
+                        continue
+                    if model and full:
+                        p, used, unweighted = LS.apply_model(p0, margin, frac, full["features"], model)
+                        rows[key] = round(p, 6)
+                        methods[key] = model["method"]
+                    else:
+                        p, method = live_prob(p0, ev["sport"], margin, frac,
+                                              shot_diff=ev.get("shot_diff"), pp=ev.get("pp") or 0,
+                                              poss=ev.get("poss") or 0, coeffs=coeffs)
+                        rows[key] = round(p, 6)
+                        methods[key] = method
+                        if full:
+                            unweighted = {k: round(v, 4) for k, v in full["features"].items() if v is not None}
+                if full:
+                    stats_blk = dict(home=full["stats"]["home"], away=full["stats"]["away"], source=full["source"],
+                                     adhoc=full.get("adhoc"), goal_events=full.get("goal_events"),
+                                     pp_state=full.get("pp_state"), pp_note=full.get("pp_note"),
+                                     last_play=full.get("last_play"), n_plays=full.get("n_plays"))
+                fts = (full or {}).get("features") or {}
+                h_sh = ((full or {}).get("stats") or {}).get("home", {}).get("shotsTotal")
+                a_sh = ((full or {}).get("stats") or {}).get("away", {}).get("shotsTotal")
                 games_out.append(dict(
                     sport=ev["sport"], gid=gid, matchup=seal.get("matchup") or f"{ev['aa']} @ {ev['ha']}",
                     ha=ev["ha"], aa=ev["aa"], status=st, detail=ev["detail"],
                     period=per, clock=ev["clock"],
                     seconds_remaining=rem, time_remaining_frac=round(frac, 4),
                     hs=ev["hs"], as_=ev["as_"], margin=margin,
-                    shot_diff=ev.get("shot_diff"), h_shots=ev.get("h_shots"), a_shots=ev.get("a_shots"),
-                    pp=ev.get("pp"), possession=ev.get("poss"),
+                    shot_diff=fts.get("shot_diff", ev.get("shot_diff")),
+                    h_shots=h_sh if h_sh is not None else ev.get("h_shots"),
+                    a_shots=a_sh if a_sh is not None else ev.get("a_shots"),
+                    pp=fts.get("pp_state", ev.get("pp")), possession=fts.get("poss", ev.get("poss")),
                     p_sealed_honest=seal["p_honest"], p_sealed_maxdata=seal.get("p_maxdata"),
                     p_sealed_bookmark=seal.get("p_bookmark"),
                     p_live=rows.get("honest"),
                     p_live_honest=rows.get("honest"), p_live_maxdata=rows.get("maxdata"),
                     p_live_bookmark=rows.get("bookmark"),
+                    p_live_scoreclock_only=old_rows,
                     method=methods.get("honest"),
-                    features=["score_margin", "time_remaining_frac"]
-                             + (["shot_diff"] if ev.get("shot_diff") is not None else [])
-                             + (["power_play"] if ev.get("pp") else [])
-                             + (["possession"] if ev.get("poss") else []),
+                    features=["score_margin", "time_remaining_frac"] + list(used.keys()),
+                    features_used=used,
+                    features_observed_not_weighted=unweighted,
+                    stats=stats_blk,
                 ))
             rec = dict(type="snapshot", label=LABEL, at=iso(), day=ymd(day),
                        n_in_progress=n_in, n_final=n_fin, n_pre=n_pre,
