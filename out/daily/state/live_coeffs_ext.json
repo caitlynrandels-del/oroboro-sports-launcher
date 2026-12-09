@@ -1,0 +1,296 @@
+{
+ "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+ "trained_on_games_dated_before": "20261209",
+ "models": {
+  "nhl": {
+   "method": "pbp_walkforward_ext",
+   "sport": "nhl",
+   "b_margin": 0.6161203711396185,
+   "sd_equiv": 1.6231,
+   "intercept_ignored": 0.0581,
+   "ridge_C": 0.03,
+   "walkforward": {
+    "first_test_game_index": 887,
+    "n_games": 1775,
+    "logloss_margin_only": 0.50157,
+    "logloss_all_features": 0.49823,
+    "logloss_selected_features": 0.49744,
+    "logloss_by_C_all": {
+     "0.003": 0.50123,
+     "0.01": 0.49848,
+     "0.03": 0.49823,
+     "0.1": 0.49827,
+     "0.3": 0.49829,
+     "1.0": 0.4983
+    }
+   },
+   "weights": {
+    "shot_diff": 0.014581370744664606,
+    "missed_diff": 0.0297495262246619,
+    "takeaway_diff": 0.0397845591701182,
+    "pim_diff": 0.025589572231947123,
+    "pp_state": 0.04530187862343155
+   },
+   "feature_detail": {
+    "shot_diff": {
+     "status": "weighted",
+     "weight": 0.014581,
+     "boot90_lo": -0.001164,
+     "boot90_hi": 0.025958,
+     "walkforward_logloss_lift_if_kept": 0.000832,
+     "n_games_trained": 1775,
+     "n_snapshots": 62182
+    },
+    "missed_diff": {
+     "status": "weighted",
+     "weight": 0.02975,
+     "boot90_lo": 0.011258,
+     "boot90_hi": 0.048837,
+     "walkforward_logloss_lift_if_kept": 0.001222,
+     "n_games_trained": 1775,
+     "n_snapshots": 62182
+    },
+    "takeaway_diff": {
+     "status": "weighted",
+     "weight": 0.039785,
+     "boot90_lo": -0.002316,
+     "boot90_hi": 0.077159,
+     "walkforward_logloss_lift_if_kept": 0.000588,
+     "n_games_trained": 1775,
+     "n_snapshots": 62182
+    },
+    "pim_diff": {
+     "status": "weighted",
+     "weight": 0.02559,
+     "boot90_lo": 0.00227,
+     "boot90_hi": 0.053612,
+     "walkforward_logloss_lift_if_kept": 0.000844,
+     "n_games_trained": 1775,
+     "n_snapshots": 62182
+    },
+    "pp_state": {
+     "status": "weighted",
+     "weight": 0.045302,
+     "boot90_lo": 0.011204,
+     "boot90_hi": 0.078354,
+     "walkforward_logloss_lift_if_kept": 5.4e-05,
+     "n_games_trained": 1775,
+     "n_snapshots": 62182
+    },
+    "blocked_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -0.00018,
+     "would_be_weight_if_forced": -0.000202,
+     "n_games_trained": 1775,
+     "n_snapshots": 62182
+    },
+    "hit_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -0.00026,
+     "would_be_weight_if_forced": -0.005876,
+     "n_games_trained": 1775,
+     "n_snapshots": 62182
+    },
+    "giveaway_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -5.8e-05,
+     "would_be_weight_if_forced": 0.009891,
+     "n_games_trained": 1775,
+     "n_snapshots": 62182
+    },
+    "faceoff_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -0.000206,
+     "would_be_weight_if_forced": -0.006101,
+     "n_games_trained": 1775,
+     "n_snapshots": 62182
+    },
+    "ppg_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -0.000122,
+     "would_be_weight_if_forced": 0.058376,
+     "n_games_trained": 1775,
+     "n_snapshots": 62182
+    }
+   },
+   "n_games": 1775,
+   "n_snapshots": 62182,
+   "trained_on_games_dated_before": "20261209",
+   "note": "Standardized ridge-logistic; intercept not applied so the sealed pre-game logit stays the intercept. Weights learned from completed-game history only; stats with no out-of-sample lift are observed but unweighted. Selection uses the same walk-forward, so out-of-sample numbers are slightly optimistic. SPECULATIVE MODELING ONLY. Not betting or financial advice."
+  },
+  "nba": {
+   "method": "pbp_walkforward_ext",
+   "sport": "nba",
+   "b_margin": 0.07936998710745202,
+   "sd_equiv": 12.5992,
+   "intercept_ignored": 0.00579,
+   "ridge_C": 0.03,
+   "walkforward": {
+    "first_test_game_index": 163,
+    "n_games": 326,
+    "logloss_margin_only": 0.53684,
+    "logloss_all_features": 0.55391,
+    "logloss_selected_features": 0.53529,
+    "logloss_by_C_all": {
+     "0.003": 0.5678,
+     "0.01": 0.55961,
+     "0.03": 0.55523,
+     "0.1": 0.55391,
+     "0.3": 0.55414,
+     "1.0": 0.55443
+    }
+   },
+   "weights": {
+    "foul_diff": -0.03606680429966712
+   },
+   "feature_detail": {
+    "foul_diff": {
+     "status": "weighted",
+     "weight": -0.036067,
+     "boot90_lo": -0.06877,
+     "boot90_hi": 0.009937,
+     "walkforward_logloss_lift_if_kept": 0.001648,
+     "n_games_trained": 326,
+     "n_snapshots": 7498
+    },
+    "fg_pct_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -0.001953,
+     "would_be_weight_if_forced": -0.838484,
+     "n_games_trained": 326,
+     "n_snapshots": 7498
+    },
+    "three_pct_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -0.001556,
+     "would_be_weight_if_forced": 0.344422,
+     "n_games_trained": 326,
+     "n_snapshots": 7498
+    },
+    "ft_pct_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -0.002738,
+     "would_be_weight_if_forced": 0.080223,
+     "n_games_trained": 326,
+     "n_snapshots": 7498
+    },
+    "reb_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -0.001015,
+     "would_be_weight_if_forced": -0.016179,
+     "n_games_trained": 326,
+     "n_snapshots": 7498
+    },
+    "tov_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -0.008775,
+     "would_be_weight_if_forced": 0.015988,
+     "n_games_trained": 326,
+     "n_snapshots": 7498
+    }
+   },
+   "n_games": 326,
+   "n_snapshots": 7498,
+   "trained_on_games_dated_before": "20261209",
+   "note": "Standardized ridge-logistic; intercept not applied so the sealed pre-game logit stays the intercept. Weights learned from completed-game history only; stats with no out-of-sample lift are observed but unweighted. Selection uses the same walk-forward, so out-of-sample numbers are slightly optimistic. SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+   "history_source": "ESPN completed-game play-by-play rebuilt into running tallies (harvest_bb_history.py)"
+  },
+  "ncaam": {
+   "method": "pbp_walkforward_ext",
+   "sport": "ncaam",
+   "b_margin": 0.12479854186884563,
+   "sd_equiv": 8.0129,
+   "intercept_ignored": 0.58912,
+   "ridge_C": 0.3,
+   "walkforward": {
+    "first_test_game_index": 423,
+    "n_games": 846,
+    "logloss_margin_only": 0.39072,
+    "logloss_all_features": 0.38907,
+    "logloss_selected_features": 0.38768,
+    "logloss_by_C_all": {
+     "0.003": 0.41305,
+     "0.01": 0.3998,
+     "0.03": 0.39311,
+     "0.1": 0.38964,
+     "0.3": 0.38907,
+     "1.0": 0.38926
+    }
+   },
+   "weights": {
+    "ft_pct_diff": -0.9897233344319599,
+    "reb_diff": 0.030392935674402342,
+    "foul_diff": -0.07871995720019652
+   },
+   "feature_detail": {
+    "ft_pct_diff": {
+     "status": "weighted",
+     "weight": -0.989723,
+     "boot90_lo": -2.058868,
+     "boot90_hi": -0.202552,
+     "walkforward_logloss_lift_if_kept": 4.8e-05,
+     "n_games_trained": 846,
+     "n_snapshots": 16074
+    },
+    "reb_diff": {
+     "status": "weighted",
+     "weight": 0.030393,
+     "boot90_lo": 0.010539,
+     "boot90_hi": 0.045413,
+     "walkforward_logloss_lift_if_kept": 0.00109,
+     "n_games_trained": 846,
+     "n_snapshots": 16074
+    },
+    "foul_diff": {
+     "status": "weighted",
+     "weight": -0.07872,
+     "boot90_lo": -0.115168,
+     "boot90_hi": -0.025737,
+     "walkforward_logloss_lift_if_kept": 0.00094,
+     "n_games_trained": 846,
+     "n_snapshots": 16074
+    },
+    "fg_pct_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -0.000573,
+     "would_be_weight_if_forced": 0.478944,
+     "n_games_trained": 846,
+     "n_snapshots": 16074
+    },
+    "three_pct_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -0.000451,
+     "would_be_weight_if_forced": 0.449987,
+     "n_games_trained": 846,
+     "n_snapshots": 16074
+    },
+    "tov_diff": {
+     "status": "observed_not_yet_weighted",
+     "reason": "no out-of-sample lift over score+clock in walk-forward on this history",
+     "walkforward_logloss_lift_if_kept": -2.7e-05,
+     "would_be_weight_if_forced": -0.068545,
+     "n_games_trained": 846,
+     "n_snapshots": 16074
+    }
+   },
+   "n_games": 846,
+   "n_snapshots": 16074,
+   "trained_on_games_dated_before": "20261209",
+   "note": "Standardized ridge-logistic; intercept not applied so the sealed pre-game logit stays the intercept. Weights learned from completed-game history only; stats with no out-of-sample lift are observed but unweighted. Selection uses the same walk-forward, so out-of-sample numbers are slightly optimistic. SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+   "history_source": "ESPN completed-game play-by-play rebuilt into running tallies (harvest_bb_history.py)"
+  }
+ },
+ "notes": {}
+}

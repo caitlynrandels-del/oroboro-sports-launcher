@@ -17,3 +17,9 @@ venv/
 # Runtime files from the live poller (not outputs)
 out/daily/live.pid
 out/daily/live.health.json
+
+# PRIVATE ad-hoc stats pasted by the user (never publish) and anything derived from them
+out/daily/*/adhoc.json
+out/daily/*/adhoc*.json
+out/daily/*/adhoc_*
+out/daily/*/private/
