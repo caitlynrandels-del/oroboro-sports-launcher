@@ -1199,6 +1199,10 @@ def maxdata_predict(C, feat_by_sport, honest_df, target_day):
         y = feat["y"].values; day = feat["day"].values
         tr = (day < ymd(target_day)) & np.isfinite(y)
         te = day == ymd(target_day)
+        if not te.any():  # no games for this sport today (e.g. NBA off-day): nothing to predict, skip fit/predict_proba
+            stack_meta[k] = dict(n_today=0, skipped="no games today")
+            print(k, "maxdata skipped: no games today", flush=True)
+            continue
         mdl = md_gbm(hp["gbm_cfg"]).fit(X[tr], y[tr].astype(int))
         p_gbm = np.full(len(feat), np.nan)
         if te.any():
