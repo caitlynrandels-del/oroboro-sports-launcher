@@ -1,0 +1,90 @@
+{
+ "nhl": [],
+ "nba": [
+  {
+   "day": 739252,
+   "sport": "nba",
+   "event": "bins_created",
+   "date": "20250101",
+   "new_intervals": 69,
+   "total_intervals": 69
+  },
+  {
+   "day": 739556,
+   "sport": "nba",
+   "event": "bins_created",
+   "date": "20251101",
+   "new_intervals": 24,
+   "total_intervals": 93
+  },
+  {
+   "day": 739617,
+   "sport": "nba",
+   "event": "bins_pruned",
+   "date": "20260101",
+   "pruned": 1,
+   "remaining": 2755
+  },
+  {
+   "day": 739648,
+   "sport": "nba",
+   "event": "bins_pruned",
+   "date": "20260201",
+   "pruned": 1,
+   "remaining": 2830
+  },
+  {
+   "day": 739676,
+   "sport": "nba",
+   "event": "bins_pruned",
+   "date": "20260301",
+   "pruned": 11,
+   "remaining": 2895
+  },
+  {
+   "day": 739680,
+   "sport": "nba",
+   "event": "promoted",
+   "date": "20260305",
+   "jar": 1,
+   "definition": "gap\u2208[-inf,0.181) & rest_a\u2208[-inf,2)",
+   "n": 87,
+   "z": -3.54,
+   "effect_logit": -0.2962,
+   "skipped_redundant": 0
+  },
+  {
+   "day": 739707,
+   "sport": "nba",
+   "event": "bins_pruned",
+   "date": "20260401",
+   "pruned": 20,
+   "remaining": 2946
+  },
+  {
+   "day": 739737,
+   "sport": "nba",
+   "event": "bins_pruned",
+   "date": "20260501",
+   "pruned": 6,
+   "remaining": 2940
+  },
+  {
+   "day": 739921,
+   "sport": "nba",
+   "event": "bins_created",
+   "date": "20261101",
+   "new_intervals": 5,
+   "total_intervals": 98
+  },
+  {
+   "day": 739921,
+   "sport": "nba",
+   "event": "bins_pruned",
+   "date": "20261101",
+   "pruned": 14,
+   "remaining": 2927
+  }
+ ],
+ "ncaam": []
+}
