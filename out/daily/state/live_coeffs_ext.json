@@ -1,6 +1,6 @@
 {
  "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
- "trained_on_games_dated_before": "20261209",
+ "trained_on_games_dated_before": "20261210",
  "models": {
   "nhl": {
    "method": "pbp_walkforward_ext",
@@ -120,7 +120,7 @@
    },
    "n_games": 1775,
    "n_snapshots": 62182,
-   "trained_on_games_dated_before": "20261209",
+   "trained_on_games_dated_before": "20261210",
    "note": "Standardized ridge-logistic; intercept not applied so the sealed pre-game logit stays the intercept. Weights learned from completed-game history only; stats with no out-of-sample lift are observed but unweighted. Selection uses the same walk-forward, so out-of-sample numbers are slightly optimistic. SPECULATIVE MODELING ONLY. Not betting or financial advice."
   },
   "nba": {
@@ -201,7 +201,7 @@
    },
    "n_games": 326,
    "n_snapshots": 7498,
-   "trained_on_games_dated_before": "20261209",
+   "trained_on_games_dated_before": "20261210",
    "note": "Standardized ridge-logistic; intercept not applied so the sealed pre-game logit stays the intercept. Weights learned from completed-game history only; stats with no out-of-sample lift are observed but unweighted. Selection uses the same walk-forward, so out-of-sample numbers are slightly optimistic. SPECULATIVE MODELING ONLY. Not betting or financial advice.",
    "history_source": "ESPN completed-game play-by-play rebuilt into running tallies (harvest_bb_history.py)"
   },
@@ -287,7 +287,7 @@
    },
    "n_games": 846,
    "n_snapshots": 16074,
-   "trained_on_games_dated_before": "20261209",
+   "trained_on_games_dated_before": "20261210",
    "note": "Standardized ridge-logistic; intercept not applied so the sealed pre-game logit stays the intercept. Weights learned from completed-game history only; stats with no out-of-sample lift are observed but unweighted. Selection uses the same walk-forward, so out-of-sample numbers are slightly optimistic. SPECULATIVE MODELING ONLY. Not betting or financial advice.",
    "history_source": "ESPN completed-game play-by-play rebuilt into running tallies (harvest_bb_history.py)"
   }
