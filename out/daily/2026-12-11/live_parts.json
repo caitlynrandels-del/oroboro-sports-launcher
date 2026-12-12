@@ -1,0 +1,26 @@
+{
+  "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+  "source": "out/daily/2026-12-11/live.jsonl",
+  "note": "live.jsonl (5,041,043 bytes) exceeds the GitHub connector's upload limit, so it is published here as line-aligned parts.",
+  "split": "line-aligned parts, each about 2.6 MB",
+  "full_bytes": 5041043,
+  "full_lines": 336,
+  "full_sha256": "786d3a6b174c3cf0bcdb8b473e6224ec69b92d4b96582d3218228f78f2798560",
+  "parts": [
+    {
+      "part": 1,
+      "name": "live.part01.jsonl",
+      "bytes": 2582154,
+      "lines": 277,
+      "sha256": "5f3908ac13a12a95bee0abdfbf4d1ee5b88e617c64f8520307911fcc1b71e918"
+    },
+    {
+      "part": 2,
+      "name": "live.part02.jsonl",
+      "bytes": 2458889,
+      "lines": 59,
+      "sha256": "46912ffacab4730ef61c0da37e41c7a47bc5219446f76672863de28715eafa44"
+    }
+  ],
+  "reassembly": "cat live.part01.jsonl live.part02.jsonl reproduces live.jsonl exactly"
+}
