@@ -4,16 +4,16 @@ Not betting or financial advice. Cumulative hits / misses / accuracy / Brier for
 score-learn-seal loop. The frozen bookmark is a control and is never refit. Market moneylines
 are a benchmark only (ESPN pickcenter, vig-removed) and are not a model input.
 
-Updated 2026-12-11T07:55:28.705241-06:00.
+Updated 2026-12-12T07:50:58.031404-06:00.
 
 ## Cumulative
 
 | slice | n | honest launcher | max-data stack | frozen bookmark | market (benchmark) | home-team baseline |
 |---|---|---|---|---|---|---|
-| **All** | 540 | 404-136 (0.7481), Brier 0.1665 | 399-141 (0.7389), Brier 0.1643 | 392-148 (0.7259), Brier 0.1926 | 312-134 (0.6996), Brier 0.1905 | 361-179 (0.6685), Brier 0.3176 |
-| **nhl** | 65 | 46-19 (0.7077), Brier 0.2143 | 45-20 (0.6923), Brier 0.2154 | 43-22 (0.6615), Brier 0.215 | 47-18 (0.7231), Brier 0.2095 | 35-30 (0.5385), Brier 0.4615 |
-| **nba** | 44 | 26-18 (0.5909), Brier 0.2468 | 26-18 (0.5909), Brier 0.2493 | 26-18 (0.5909), Brier 0.2483 | 28-16 (0.6364), Brier 0.2315 | 21-23 (0.4773), Brier 0.5227 |
-| **ncaam** | 431 | 332-99 (0.7703), Brier 0.151 | 328-103 (0.761), Brier 0.1479 | 323-108 (0.7494), Brier 0.1835 | 237-100 (0.7033), Brier 0.1815 | 305-126 (0.7077), Brier 0.2749 |
+| **All** | 562 | 422-140 (0.7509), Brier 0.1648 | 417-145 (0.742), Brier 0.1629 | 409-153 (0.7278), Brier 0.1924 | 320-141 (0.6941), Brier 0.1904 | 377-185 (0.6708), Brier 0.3132 |
+| **nhl** | 69 | 49-20 (0.7101), Brier 0.212 | 48-21 (0.6957), Brier 0.214 | 46-23 (0.6667), Brier 0.216 | 49-20 (0.7101), Brier 0.2084 | 38-31 (0.5507), Brier 0.4493 |
+| **nba** | 45 | 26-19 (0.5778), Brier 0.2484 | 26-19 (0.5778), Brier 0.2512 | 26-19 (0.5778), Brier 0.2555 | 28-17 (0.6222), Brier 0.2329 | 21-24 (0.4667), Brier 0.5167 |
+| **ncaam** | 448 | 347-101 (0.7746), Brier 0.1491 | 343-105 (0.7656), Brier 0.1461 | 337-111 (0.7522), Brier 0.1825 | 243-104 (0.7003), Brier 0.1814 | 318-130 (0.7098), Brier 0.2718 |
 
 ## By day
 
@@ -104,6 +104,16 @@ n=43
 - Bookmark: 28-15 (0.6512), Brier 0.2101
 - Market: 23-14 (0.6216), Brier 0.2274
 - Home: 26-17 (0.6047), Brier 0.3953
+- Live calibration: see `live_calibration` in tally.json (Brier by game-clock bucket).
+
+### 2026-12-11 (Scored against the SHA-256 sealed pre-game file.)
+
+n=22
+- Honest: 18-4 (0.8182), Brier 0.1231
+- Max-data: 18-4 (0.8182), Brier 0.1281
+- Bookmark: 17-5 (0.7727), Brier 0.1895
+- Market: 8-7 (0.5333), Brier 0.1875
+- Home: 16-6 (0.7273), Brier 0.2045
 - Live calibration: see `live_calibration` in tally.json (Brier by game-clock bucket).
 
 Everything here is speculative modeling.
