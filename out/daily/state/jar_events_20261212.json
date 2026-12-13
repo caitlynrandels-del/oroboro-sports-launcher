@@ -1,0 +1,18 @@
+{
+ "nhl": [],
+ "nba": [],
+ "ncaam": [
+  {
+   "day": 739962,
+   "sport": "ncaam",
+   "event": "promoted",
+   "date": "20261212",
+   "jar": 32,
+   "definition": "msig\u2208[-inf,0.0821) & sday\u2208[22,54)",
+   "n": 193,
+   "z": 3.6,
+   "effect_logit": 0.3283,
+   "skipped_redundant": 0
+  }
+ ]
+}
