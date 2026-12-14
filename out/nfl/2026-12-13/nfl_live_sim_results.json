@@ -1,0 +1,446 @@
+{
+ "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+ "generated": "2026-12-14 01:47:57 (box local, America/Denver)",
+ "data_source": "live ESPN summary refetch",
+ "sims": 40000,
+ "seed": 13,
+ "game": {
+  "event": "401873122",
+  "matchup": "BUF @ GB",
+  "score": {
+   "BUF": 7,
+   "GB": 3
+  },
+  "period": 1,
+  "clock": "7:14",
+  "detail": "7:14 - 1st Quarter",
+  "seconds_remaining": 3134,
+  "mode": "drive",
+  "next_offense": "GB",
+  "opening_receiver": "BUF",
+  "last_play": " (Shotgun) J.Love pass incomplete deep right to C.Watson (C.Bishop).",
+  "drives_so_far": [
+   {
+    "team": "away",
+    "desc": "1 play, -8 yards, 0:11",
+    "result": "FUMBLE",
+    "score": false
+   },
+   {
+    "team": "home",
+    "desc": "5 plays, 24 yards, 1:58",
+    "result": "FG",
+    "score": true
+   },
+   {
+    "team": "away",
+    "desc": "5 plays, 42 yards, 2:34",
+    "result": "TD",
+    "score": true
+   },
+   {
+    "team": "home",
+    "desc": "5 plays, 20 yards, 2:51",
+    "result": null,
+    "score": false
+   }
+  ]
+ },
+ "market": {
+  "total": 51.5,
+  "details": "BUF -2.5",
+  "moneylines": {
+   "away": -148,
+   "home": 125
+  },
+  "away_moneyline_novig_prob": 0.5731,
+  "implied_pts": {
+   "BUF": 27.0,
+   "GB": 24.5
+  }
+ },
+ "season_prior": {
+  "blend_pts": {
+   "away": 26.677500000000002,
+   "home": 23.750375
+  },
+  "season_pts": {
+   "BUF": 25.71,
+   "GB": 21.5015
+  },
+  "team_season_stats": {
+   "BUF": {
+    "yardsPerGame": 385.5,
+    "totalPointsPerGame": 29.17,
+    "thirdDownConvPct": 43.919,
+    "redzoneScoringPct": 93.62,
+    "totalTakeaways": 15.0,
+    "totalGiveaways": 19.0,
+    "gamesPlayed": 12.0,
+    "fieldGoalPct": 96.429,
+    "opp_totalPointsPerGame": 20.333
+   },
+   "GB": {
+    "yardsPerGame": 349.833,
+    "totalPointsPerGame": 22.67,
+    "thirdDownConvPct": 35.135,
+    "redzoneScoringPct": 75.61,
+    "totalTakeaways": 24.0,
+    "totalGiveaways": 19.0,
+    "gamesPlayed": 12.0,
+    "fieldGoalPct": 77.778,
+    "opp_totalPointsPerGame": 22.25
+   }
+  }
+ },
+ "espn_live_home_win_prob": 0.2993,
+ "box_score_live": {
+  "away": {
+   "firstDowns": "3",
+   "firstDownsPassing": "2",
+   "firstDownsRushing": "1",
+   "firstDownsPenalty": "0",
+   "thirdDownEff": "0-0",
+   "fourthDownEff": "0-0",
+   "totalOffensivePlays": "6",
+   "totalYards": "39",
+   "yardsPerPlay": "6.5",
+   "totalDrives": "2",
+   "netPassingYards": "31",
+   "completionAttempts": "2/2",
+   "yardsPerPass": "15.5",
+   "interceptions": "0",
+   "sacksYardsLost": "0-0",
+   "rushingYards": "8",
+   "rushingAttempts": "4",
+   "yardsPerRushAttempt": "2.0",
+   "redZoneAttempts": "1-1",
+   "totalPenaltiesYards": "1-5",
+   "turnovers": "1",
+   "fumblesLost": "1",
+   "defensiveTouchdowns": "0",
+   "possessionTime": " 2:45"
+  },
+  "home": {
+   "firstDowns": "2",
+   "firstDownsPassing": "2",
+   "firstDownsRushing": "0",
+   "firstDownsPenalty": "0",
+   "thirdDownEff": "0-2",
+   "fourthDownEff": "0-0",
+   "totalOffensivePlays": "9",
+   "totalYards": "44",
+   "yardsPerPlay": "4.9",
+   "totalDrives": "2",
+   "netPassingYards": "33",
+   "completionAttempts": "4/6",
+   "yardsPerPass": "5.5",
+   "interceptions": "0",
+   "sacksYardsLost": "0-0",
+   "rushingYards": "11",
+   "rushingAttempts": "3",
+   "yardsPerRushAttempt": "3.7",
+   "redZoneAttempts": "0-1",
+   "totalPenaltiesYards": "0-0",
+   "turnovers": "0",
+   "fumblesLost": "0",
+   "defensiveTouchdowns": "0",
+   "possessionTime": " 4:54"
+  }
+ },
+ "live_model_inputs": {
+  "BUF": {
+   "qb": "Josh Allen",
+   "qb_season_rating": 88.5,
+   "ypp_prior": 6.119,
+   "ypp_live": 6.5,
+   "ypp_posterior": 6.137,
+   "plays": 6.0,
+   "ppd_multiplier_from_ypp": 1.0053,
+   "turnovers_live": 1.0,
+   "drives_live": 2.0,
+   "to_rate_prior": 0.1353,
+   "to_rate_posterior": 0.1527,
+   "fg_prob": 0.902,
+   "tilt_k": 0.1487,
+   "ppd_calibrated": 2.154,
+   "ppd_live": 2.165,
+   "season_giveaways_pg": 1.58,
+   "opp_season_takeaways_pg": 2.0
+  },
+  "GB": {
+   "qb": "Jordan Love",
+   "qb_season_rating": 96.1,
+   "ypp_prior": 5.553,
+   "ypp_live": 4.9,
+   "ypp_posterior": 5.507,
+   "plays": 9.0,
+   "ppd_multiplier_from_ypp": 0.9853,
+   "turnovers_live": 0,
+   "drives_live": 2.0,
+   "to_rate_prior": 0.1203,
+   "to_rate_posterior": 0.1146,
+   "fg_prob": 0.809,
+   "tilt_k": 0.0056,
+   "ppd_calibrated": 1.892,
+   "ppd_live": 1.864,
+   "season_giveaways_pg": 1.58,
+   "opp_season_takeaways_pg": 1.25
+  }
+ },
+ "calibration": {
+  "target_pts": {
+   "away": 26.677500000000002,
+   "home": 23.750375
+  },
+  "simulated_pts_last_iter": {
+   "away": 26.5426,
+   "home": 24.0746
+  },
+  "mean_total_drives_per_game": 24.0144,
+  "ppd_target_calibrated": {
+   "away": 2.153599518220254,
+   "home": 1.8916818673433375
+  }
+ },
+ "results": {
+  "win_prob": {
+   "BUF": 0.6318,
+   "GB": 0.3627,
+   "tie_after_OT": 0.0055
+  },
+  "win_prob_tie_split": {
+   "BUF": 0.6345500000000001,
+   "GB": 0.36545
+  },
+  "mean_final": {
+   "BUF": 29.3213,
+   "GB": 24.694075
+  },
+  "mean_total": 54.015375000000006,
+  "mean_halftime": {
+   "BUF": 15.61515,
+   "GB": 11.7265
+  },
+  "mean_after_q3": {
+   "BUF": 21.87675,
+   "GB": 18.081525
+  },
+  "most_likely_halftime": [
+   {
+    "score": "BUF 14 - GB 10",
+    "p": 0.0471
+   },
+   {
+    "score": "BUF 17 - GB 10",
+    "p": 0.0328
+   },
+   {
+    "score": "BUF 14 - GB 13",
+    "p": 0.0294
+   }
+  ],
+  "most_likely_after_q3": [
+   {
+    "score": "BUF 17 - GB 17",
+    "p": 0.012
+   },
+   {
+    "score": "BUF 17 - GB 20",
+    "p": 0.0119
+   },
+   {
+    "score": "BUF 24 - GB 13",
+    "p": 0.0117
+   }
+  ],
+  "most_likely_final_scores": [
+   {
+    "score": "BUF 31 - GB 24",
+    "p": 0.0075
+   },
+   {
+    "score": "BUF 27 - GB 20",
+    "p": 0.0072
+   },
+   {
+    "score": "BUF 24 - GB 27",
+    "p": 0.0066
+   },
+   {
+    "score": "BUF 27 - GB 24",
+    "p": 0.0059
+   },
+   {
+    "score": "BUF 34 - GB 27",
+    "p": 0.0059
+   },
+   {
+    "score": "BUF 24 - GB 31",
+    "p": 0.0059
+   },
+   {
+    "score": "BUF 31 - GB 20",
+    "p": 0.0058
+   },
+   {
+    "score": "BUF 20 - GB 27",
+    "p": 0.0051
+   }
+  ],
+  "next_score_type": {
+   "GB TD": 0.3996,
+   "BUF TD": 0.256,
+   "GB FG": 0.185,
+   "BUF FG": 0.1308,
+   "BUF DEF-TD": 0.0096,
+   "GB DEF-TD": 0.006,
+   "BUF SAFETY": 0.0043,
+   "BUF ST-TD": 0.0039,
+   "GB SAFETY": 0.0026,
+   "GB ST-TD": 0.0022
+  },
+  "next_score_team": {
+   "GB": 0.5954,
+   "BUF": 0.4045,
+   "none": 0.0001
+  },
+  "median_game_seconds_remaining_at_next_score": 2821.495194286104,
+  "p_lead_change_ge1": 0.670975,
+  "p_lead_change_ge2": 0.459175,
+  "mean_lead_changes": 1.6292,
+  "p_overtime": 0.0398,
+  "p_comeback_team_trailing_entering_Q4_wins": 0.1571,
+  "p_trailing_entering_Q4": 0.954,
+  "p_comeback_from_7plus_entering_Q4": 0.042675,
+  "p_defensive_td_any": 0.1199,
+  "p_special_teams_td_any": 0.0816,
+  "p_def_or_st_td_any": 0.191925,
+  "p_over_total": 0.556175,
+  "p_away_cover": 0.58485,
+  "p_home_cover": 0.41515,
+  "p_turnover_any": 0.929475,
+  "mean_turnovers": 2.62935,
+  "p_away_td_before_half": 0.73575,
+  "p_home_td_before_half": 0.73705,
+  "p_away_score_before_half": 0.894375,
+  "p_home_score_before_half": 0.883925,
+  "p_away_leads_half": 0.652675,
+  "p_home_leads_half": 0.291025,
+  "p_tied_half": 0.0563,
+  "p_one_score_game_final": 0.4545,
+  "p_final_margin_le3": 0.1775,
+  "p_final_margin_ge14": 0.351475,
+  "p_one_score_entering_Q4": 0.51965,
+  "p_away_30plus": 0.4907,
+  "p_home_30plus": 0.310575,
+  "p_both_20plus": 0.605875,
+  "key_moment_candidates": [
+   {
+    "text": "GB scores a touchdown before halftime",
+    "p": 0.737
+   },
+   {
+    "text": "BUF scores another touchdown before halftime",
+    "p": 0.7358
+   },
+   {
+    "text": "At least one lead change from here on",
+    "p": 0.671
+   },
+   {
+    "text": "BUF leads at halftime",
+    "p": 0.6527
+   },
+   {
+    "text": "BUF covers BUF -2.5",
+    "p": 0.5848
+   },
+   {
+    "text": "Combined score goes over 51.5",
+    "p": 0.5562
+   },
+   {
+    "text": "One-score game (<=8) entering the 4th quarter",
+    "p": 0.5196
+   },
+   {
+    "text": "At least two lead changes",
+    "p": 0.4592
+   },
+   {
+    "text": "Game decided by one score (<=8)",
+    "p": 0.4545
+   },
+   {
+    "text": "Next score of the game is a GB touchdown",
+    "p": 0.3996
+   },
+   {
+    "text": "GB leads at halftime",
+    "p": 0.291
+   },
+   {
+    "text": "Next score of the game is a BUF touchdown",
+    "p": 0.256
+   }
+  ],
+  "key_moments": [
+   "GB scores a touchdown before halftime (74%)",
+   "BUF scores another touchdown before halftime (74%)",
+   "At least one lead change from here on (67%)",
+   "BUF leads at halftime (65%)",
+   "BUF covers BUF -2.5 (58%)"
+  ]
+ },
+ "assumptions": {
+  "w_market": 0.75,
+  "w_season": 0.25,
+  "base_td": 0.22,
+  "base_fg_total": 0.135,
+  "base_to": 0.12,
+  "base_downs": 0.03,
+  "base_safety": 0.003,
+  "league_avg_giveaways_pg": 1.4,
+  "plays_per_game": 63.0,
+  "ypp_prior_weight_plays": 120.0,
+  "ypp_elasticity": 1.8,
+  "to_prior_weight_drives": 40.0,
+  "fg_prior": 0.84,
+  "fg_prior_weight": 20,
+  "fg_season_weight": 20,
+  "pat_success": 0.94,
+  "two_pt_success": 0.48,
+  "two_pt_base_rate": 0.05,
+  "def_td_share_of_to": 0.05,
+  "kr_td_per_kick": 0.004,
+  "pr_td_per_punt": 0.006,
+  "touchback_rate": 0.6,
+  "ref_start_yard": 31.0,
+  "field_pos_coef": 0.012,
+  "ot_seconds": 600,
+  "league_drives_per_team": 11.0
+ },
+ "stat_use": {
+  "weighted": [
+   "market total/spread",
+   "season PF/PA",
+   "season giveaways/takeaways",
+   "season FG%",
+   "season yards/game (prior yards per play)",
+   "live yards/play",
+   "live turnovers",
+   "live score/clock/possession/drive history",
+   "field position"
+  ],
+  "observed_not_weighted": [
+   "1st downs",
+   "3rd-down efficiency",
+   "time of possession",
+   "red-zone trips",
+   "penalties",
+   "QB season rating (already inside team PF; shown only)",
+   "ESPN win probability (comparison only)"
+  ]
+ }
+}
