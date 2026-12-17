@@ -1,0 +1,61 @@
+{
+  "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+  "source": "out/daily/2026-12-16/live.jsonl",
+  "note": "live.jsonl (17,537,138 bytes) exceeds the GitHub connector's upload limit, so it is published here as line-aligned parts.",
+  "split": "line-aligned parts, each about 2.6 MB",
+  "full_bytes": 17537138,
+  "full_lines": 372,
+  "full_sha256": "aafe77e1529b08a9417343b4b9b6dad25e3e466f1f5f68df5ea8e361bb728c41",
+  "parts": [
+    {
+      "part": 1,
+      "name": "live.part01.jsonl",
+      "bytes": 2443039,
+      "lines": 244,
+      "sha256": "3a896177905037c4b3a9a4ed91a9b04f05e2e67232a5f479701adfc766c30998"
+    },
+    {
+      "part": 2,
+      "name": "live.part02.jsonl",
+      "bytes": 2538902,
+      "lines": 13,
+      "sha256": "2a5bffa00884984a191fd4b76e0d3147b64743b02ab5b4d958d3db1435a348d7"
+    },
+    {
+      "part": 3,
+      "name": "live.part03.jsonl",
+      "bytes": 2593859,
+      "lines": 11,
+      "sha256": "298c0c41fca57c7ca5392a90a4fe85cc9fd7edbc67e5e848b6ca96214a663f54"
+    },
+    {
+      "part": 4,
+      "name": "live.part04.jsonl",
+      "bytes": 2446779,
+      "lines": 11,
+      "sha256": "53a6cc73a8159de92a9f90770df136ad62e591d97983f4129ffe2dfee4c1e1db"
+    },
+    {
+      "part": 5,
+      "name": "live.part05.jsonl",
+      "bytes": 2489773,
+      "lines": 16,
+      "sha256": "c4b34bf05e2df9fd6c95dd92ea4751e5fb1d30932fb28796c0c9bf4dbc3b4526"
+    },
+    {
+      "part": 6,
+      "name": "live.part06.jsonl",
+      "bytes": 2526864,
+      "lines": 22,
+      "sha256": "7a39caf507b6f05d70e5ebc8ac899e21aefd9aff8587d5254bc5e935558948da"
+    },
+    {
+      "part": 7,
+      "name": "live.part07.jsonl",
+      "bytes": 2497922,
+      "lines": 55,
+      "sha256": "e95fde087a92f53748ad0fbc052b56d5be7a525c3fe9b336d128c675247b358d"
+    }
+  ],
+  "reassembly": "cat live.part01.jsonl live.part02.jsonl live.part03.jsonl live.part04.jsonl live.part05.jsonl live.part06.jsonl live.part07.jsonl reproduces live.jsonl exactly"
+}
