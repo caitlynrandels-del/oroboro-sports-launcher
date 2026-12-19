@@ -1,0 +1,61 @@
+{
+  "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+  "source": "out/daily/2026-12-18/live.jsonl",
+  "note": "live.jsonl (16,294,448 bytes) exceeds the GitHub connector's upload limit, so it is published here as line-aligned parts.",
+  "split": "line-aligned parts, each about 2.6 MB",
+  "full_bytes": 16294448,
+  "full_lines": 359,
+  "full_sha256": "89c22c3c8f36548a0247ceebb03fd8a5f57eae18c90afdc1f498b1cf1f6a6f40",
+  "parts": [
+    {
+      "part": 1,
+      "name": "live.part01.jsonl",
+      "bytes": 2565971,
+      "lines": 223,
+      "sha256": "7e3308163dd407718567513fca7cd6f27c3df649c3db7638caa2b8d7904ec57e"
+    },
+    {
+      "part": 2,
+      "name": "live.part02.jsonl",
+      "bytes": 2581977,
+      "lines": 19,
+      "sha256": "c992d0d7b9cfd4141b13d46a3b01865f1f7542b287e527e8e8eee8004bbd0445"
+    },
+    {
+      "part": 3,
+      "name": "live.part03.jsonl",
+      "bytes": 2532008,
+      "lines": 14,
+      "sha256": "b75e58d1469ef98b108e65f424560d71d8c9076089ba11477c35048ad222ee34"
+    },
+    {
+      "part": 4,
+      "name": "live.part04.jsonl",
+      "bytes": 2587019,
+      "lines": 15,
+      "sha256": "17b841a18b63b4ca87f7dfb6ddf8f3d6e0984c238a12ce21ffee1420fa19eecb"
+    },
+    {
+      "part": 5,
+      "name": "live.part05.jsonl",
+      "bytes": 2549014,
+      "lines": 20,
+      "sha256": "36d4c066509dcad2e2ddd76bd6481320040de2d94e6c06d9052b8977b13aa674"
+    },
+    {
+      "part": 6,
+      "name": "live.part06.jsonl",
+      "bytes": 2579311,
+      "lines": 33,
+      "sha256": "682a83ac378c7781fff0b72b79f4fcd9de29490973393234807bd114382999b2"
+    },
+    {
+      "part": 7,
+      "name": "live.part07.jsonl",
+      "bytes": 899148,
+      "lines": 35,
+      "sha256": "3ace5664f0a34e0674f4a0559c7e2402a4c8bf209759947321d9c21529b6e354"
+    }
+  ],
+  "reassembly": "cat live.part01.jsonl live.part02.jsonl live.part03.jsonl live.part04.jsonl live.part05.jsonl live.part06.jsonl live.part07.jsonl reproduces live.jsonl exactly"
+}
