@@ -1,0 +1,89 @@
+{
+  "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+  "source": "out/daily/2026-12-19/live.jsonl",
+  "note": "live.jsonl (25,626,787 bytes) exceeds the GitHub connector's upload limit, so it is published here as line-aligned parts.",
+  "split": "line-aligned parts, each about 2.6 MB",
+  "full_bytes": 25626787,
+  "full_lines": 341,
+  "full_sha256": "b6f46da9cc7b46f9f5eb1b11938d027ce8c9c80b0296747752f5560633c9fcbc",
+  "parts": [
+    {
+      "part": 1,
+      "name": "live.part01.jsonl",
+      "bytes": 2592439,
+      "lines": 108,
+      "sha256": "b56511e0381fad3a9d27c61ccd9adea68d7a637ecf72ca518a27a948100835cc"
+    },
+    {
+      "part": 2,
+      "name": "live.part02.jsonl",
+      "bytes": 2587026,
+      "lines": 20,
+      "sha256": "4520bdbd16b61d0ff37aac819cc06b356b3e9687d2428eaf152d18fbb083d5e0"
+    },
+    {
+      "part": 3,
+      "name": "live.part03.jsonl",
+      "bytes": 2489295,
+      "lines": 19,
+      "sha256": "596dda9010eff5b65a7573b9f8b49256ec7fee9415e403ab4a7ab382c4c60dfb"
+    },
+    {
+      "part": 4,
+      "name": "live.part04.jsonl",
+      "bytes": 2595972,
+      "lines": 18,
+      "sha256": "b86214c7063ae7042b66f974f8149c2970472764d206e872a6d35943103dfba7"
+    },
+    {
+      "part": 5,
+      "name": "live.part05.jsonl",
+      "bytes": 2491328,
+      "lines": 17,
+      "sha256": "fddafca221257babd7a6418fb5b81bc6e1ee71381a56d61b17c3451c7f23b6e0"
+    },
+    {
+      "part": 6,
+      "name": "live.part06.jsonl",
+      "bytes": 2473066,
+      "lines": 17,
+      "sha256": "5c7fa7a992e4a285efd456d2237ddb1de95a5c596329c5882c49a660de56a6b4"
+    },
+    {
+      "part": 7,
+      "name": "live.part07.jsonl",
+      "bytes": 2533289,
+      "lines": 22,
+      "sha256": "b2d40e3c04bb050d3934593aa4005a8621a3fc1ad59640ab8f6f66edbd629e8e"
+    },
+    {
+      "part": 8,
+      "name": "live.part08.jsonl",
+      "bytes": 2549706,
+      "lines": 27,
+      "sha256": "ee395f18b83b3eb5919ad9ee844db5dee0008d37e7e8f12c83fe04583a52d033"
+    },
+    {
+      "part": 9,
+      "name": "live.part09.jsonl",
+      "bytes": 2570219,
+      "lines": 33,
+      "sha256": "945399cc3fa2d496859c1bcdeea44f765ca9ac7cd74cd6406bbf778d58b88282"
+    },
+    {
+      "part": 10,
+      "name": "live.part10.jsonl",
+      "bytes": 2595806,
+      "lines": 53,
+      "sha256": "7c8dde5e7e752eaf63e105b99751495f9be75465c760f5460a14e50132c4c488"
+    },
+    {
+      "part": 11,
+      "name": "live.part11.jsonl",
+      "bytes": 148641,
+      "lines": 7,
+      "sha256": "cfe0c34ce7ad5d2d75141dbd972c1fb44be0f17a7e32df88b15d9dfc0892a2b6"
+    }
+  ],
+  "reassembly": "cat live.part01.jsonl live.part02.jsonl live.part03.jsonl live.part04.jsonl live.part05.jsonl live.part06.jsonl live.part07.jsonl live.part08.jsonl live.part09.jsonl live.part10.jsonl live.part11.jsonl reproduces live.jsonl exactly"
+}
