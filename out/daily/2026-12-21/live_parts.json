@@ -1,0 +1,68 @@
+{
+  "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
+  "source": "out/daily/2026-12-21/live.jsonl",
+  "note": "live.jsonl (19,607,873 bytes) exceeds the GitHub connector's upload limit, so it is published here as line-aligned parts.",
+  "split": "line-aligned parts, each about 2.6 MB",
+  "full_bytes": 19607873,
+  "full_lines": 372,
+  "full_sha256": "74f0d42b8d7dd2a94cc3f9f6199fb6756fac031a949fce888765908fe23c98c2",
+  "parts": [
+    {
+      "part": 1,
+      "name": "live.part01.jsonl",
+      "bytes": 2546780,
+      "lines": 122,
+      "sha256": "e8bfebe837c4f937633d385135a0ad309f67578fd191442caf5318d44616bc8c"
+    },
+    {
+      "part": 2,
+      "name": "live.part02.jsonl",
+      "bytes": 2565677,
+      "lines": 61,
+      "sha256": "0714b2ad9f8c71bd0dc7490a4c6f5d1a240749120e36807ec11c1f953ab00c8b"
+    },
+    {
+      "part": 3,
+      "name": "live.part03.jsonl",
+      "bytes": 2500738,
+      "lines": 33,
+      "sha256": "2b47d94c23dc5046e1e308e48b038f343de3797b65291d2379cc6e6d791bbfdb"
+    },
+    {
+      "part": 4,
+      "name": "live.part04.jsonl",
+      "bytes": 2532076,
+      "lines": 14,
+      "sha256": "082e3819573b7715b035295a028c66a60d43419640d9f5a57af4c73fe5f29eb4"
+    },
+    {
+      "part": 5,
+      "name": "live.part05.jsonl",
+      "bytes": 2547866,
+      "lines": 12,
+      "sha256": "72c003f7e2a85cd0e2add2e018daac10de195ef385b5ffd7823e56b3fc6504dc"
+    },
+    {
+      "part": 6,
+      "name": "live.part06.jsonl",
+      "bytes": 2593216,
+      "lines": 16,
+      "sha256": "7dde85c7f6c987a11b3465f382785a566a0c1763b3b4a6c9172ef803bcb578e7"
+    },
+    {
+      "part": 7,
+      "name": "live.part07.jsonl",
+      "bytes": 2581730,
+      "lines": 36,
+      "sha256": "49eb9b873d026e72a836fd6b73e7ebaa8778541dc28c49744e2434d01f149955"
+    },
+    {
+      "part": 8,
+      "name": "live.part08.jsonl",
+      "bytes": 1739790,
+      "lines": 78,
+      "sha256": "b15e30b68e7166b70e43c08a9c2afd5e5c2f53fec3dd5e03ac4733499763031e"
+    }
+  ],
+  "reassembly": "cat live.part01.jsonl live.part02.jsonl live.part03.jsonl live.part04.jsonl live.part05.jsonl live.part06.jsonl live.part07.jsonl live.part08.jsonl reproduces live.jsonl exactly"
+}
