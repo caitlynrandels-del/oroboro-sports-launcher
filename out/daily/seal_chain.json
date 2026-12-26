@@ -1,6 +1,6 @@
 {
  "label": "SPECULATIVE MODELING ONLY. Not betting or financial advice.",
- "head": "95ff631335434ba9ea5c6b8803748650806ede3f3b8e9331bc698e01c80ff4d1",
+ "head": "11753d0c86b3d30be3930e0d383dfa5bb5db14a92868c43087866857061da76f",
  "genesis_note": "prev of first daily seal = Dec 1 historical chain head",
  "log": [
   {
@@ -156,7 +156,14 @@
    "sha256": "95ff631335434ba9ea5c6b8803748650806ede3f3b8e9331bc698e01c80ff4d1",
    "prev_sha256": "fd44b20248fe270d65a71dcc44aa2a812005783a2f721689c6a4d37b15100ec1",
    "sealed_at_America_Chicago": "2026-12-25T07:52:51.817382-06:00"
+  },
+  {
+   "day": "20261226",
+   "n": 19,
+   "sha256": "11753d0c86b3d30be3930e0d383dfa5bb5db14a92868c43087866857061da76f",
+   "prev_sha256": "95ff631335434ba9ea5c6b8803748650806ede3f3b8e9331bc698e01c80ff4d1",
+   "sealed_at_America_Chicago": "2026-12-26T07:57:09.538163-06:00"
   }
  ],
- "updated_at_America_Chicago": "2026-12-25T07:53:39.352031-06:00"
+ "updated_at_America_Chicago": "2026-12-26T07:57:43.113253-06:00"
 }
