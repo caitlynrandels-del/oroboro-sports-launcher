@@ -6,8 +6,8 @@
    "born": 739552,
    "games_since_promotion": 127,
    "games_at_promotion": 85,
-   "effect_logit": -0.1424,
-   "effect_pp_at_50pct": -3.55,
+   "effect_logit": -0.1364,
+   "effect_pp_at_50pct": -3.4,
    "merged_from": []
   }
  ],
@@ -18,7 +18,7 @@
    "born": 739680,
    "games_since_promotion": 26,
    "games_at_promotion": 87,
-   "effect_logit": -0.0532,
+   "effect_logit": -0.0531,
    "effect_pp_at_50pct": -1.33,
    "merged_from": []
   }
