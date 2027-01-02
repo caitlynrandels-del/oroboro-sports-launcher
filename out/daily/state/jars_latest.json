@@ -6,8 +6,8 @@
    "born": 739552,
    "games_since_promotion": 127,
    "games_at_promotion": 85,
-   "effect_logit": -0.1352,
-   "effect_pp_at_50pct": -3.38,
+   "effect_logit": -0.135,
+   "effect_pp_at_50pct": -3.37,
    "merged_from": []
   }
  ],
@@ -16,10 +16,10 @@
    "jar": 1,
    "definition": "gap\u2208[-inf,0.181) & rest_a\u2208[-inf,2)",
    "born": 739680,
-   "games_since_promotion": 27,
+   "games_since_promotion": 29,
    "games_at_promotion": 87,
-   "effect_logit": -0.0387,
-   "effect_pp_at_50pct": -0.97,
+   "effect_logit": -0.0425,
+   "effect_pp_at_50pct": -1.06,
    "merged_from": []
   }
  ],
@@ -28,20 +28,20 @@
    "jar": 23,
    "definition": "gp_a\u2208[-inf,1)",
    "born": 739575,
-   "games_since_promotion": 568,
+   "games_since_promotion": 563,
    "games_at_promotion": 352,
-   "effect_logit": 0.3627,
-   "effect_pp_at_50pct": 8.97,
+   "effect_logit": 0.3602,
+   "effect_pp_at_50pct": 8.91,
    "merged_from": []
   },
   {
    "jar": 31,
    "definition": "rest_d\u2208[-inf,-1) & rest_a\u2208[6,+inf)",
    "born": 739945,
-   "games_since_promotion": 82,
+   "games_since_promotion": 76,
    "games_at_promotion": 246,
-   "effect_logit": 0.3022,
-   "effect_pp_at_50pct": 7.5,
+   "effect_logit": 0.3364,
+   "effect_pp_at_50pct": 8.33,
    "merged_from": []
   },
   {
@@ -50,8 +50,8 @@
    "born": 739558,
    "games_since_promotion": 719,
    "games_at_promotion": 169,
-   "effect_logit": 0.2951,
-   "effect_pp_at_50pct": 7.33,
+   "effect_logit": 0.2949,
+   "effect_pp_at_50pct": 7.32,
    "merged_from": []
   },
   {
@@ -60,8 +60,18 @@
    "born": 739940,
    "games_since_promotion": 14,
    "games_at_promotion": 177,
-   "effect_logit": 0.2918,
-   "effect_pp_at_50pct": 7.24,
+   "effect_logit": 0.2912,
+   "effect_pp_at_50pct": 7.23,
+   "merged_from": []
+  },
+  {
+   "jar": 3,
+   "definition": "known=False",
+   "born": 739212,
+   "games_since_promotion": 218,
+   "games_at_promotion": 82,
+   "effect_logit": 0.2848,
+   "effect_pp_at_50pct": 7.07,
    "merged_from": []
   },
   {
@@ -70,8 +80,8 @@
    "born": 739938,
    "games_since_promotion": 54,
    "games_at_promotion": 199,
-   "effect_logit": 0.2462,
-   "effect_pp_at_50pct": 6.13,
+   "effect_logit": 0.2458,
+   "effect_pp_at_50pct": 6.12,
    "merged_from": []
   },
   {
@@ -80,7 +90,7 @@
    "born": 739926,
    "games_since_promotion": 194,
    "games_at_promotion": 101,
-   "effect_logit": 0.2324,
+   "effect_logit": 0.2321,
    "effect_pp_at_50pct": 5.78,
    "merged_from": []
   },
@@ -90,8 +100,8 @@
    "born": 739562,
    "games_since_promotion": 297,
    "games_at_promotion": 264,
-   "effect_logit": 0.1627,
-   "effect_pp_at_50pct": 4.06,
+   "effect_logit": 0.1625,
+   "effect_pp_at_50pct": 4.05,
    "merged_from": []
   },
   {
@@ -100,18 +110,8 @@
    "born": 739656,
    "games_since_promotion": 153,
    "games_at_promotion": 404,
-   "effect_logit": -0.1572,
+   "effect_logit": -0.157,
    "effect_pp_at_50pct": -3.92,
-   "merged_from": []
-  },
-  {
-   "jar": 4,
-   "definition": "neutral=False",
-   "born": 739253,
-   "games_since_promotion": 10244,
-   "games_at_promotion": 2376,
-   "effect_logit": -0.1441,
-   "effect_pp_at_50pct": -3.6,
    "merged_from": []
   },
   {
@@ -120,8 +120,18 @@
    "born": 739563,
    "games_since_promotion": 342,
    "games_at_promotion": 306,
-   "effect_logit": 0.1353,
-   "effect_pp_at_50pct": 3.38,
+   "effect_logit": 0.1352,
+   "effect_pp_at_50pct": 3.37,
+   "merged_from": []
+  },
+  {
+   "jar": 4,
+   "definition": "neutral=False",
+   "born": 739253,
+   "games_since_promotion": 10210,
+   "games_at_promotion": 2376,
+   "effect_logit": -0.1294,
+   "effect_pp_at_50pct": -3.23,
    "merged_from": []
   },
   {
@@ -130,18 +140,8 @@
    "born": 739561,
    "games_since_promotion": 230,
    "games_at_promotion": 221,
-   "effect_logit": 0.1066,
+   "effect_logit": 0.1064,
    "effect_pp_at_50pct": 2.66,
-   "merged_from": []
-  },
-  {
-   "jar": 3,
-   "definition": "known=False",
-   "born": 739212,
-   "games_since_promotion": 252,
-   "games_at_promotion": 82,
-   "effect_logit": 0.0935,
-   "effect_pp_at_50pct": 2.34,
    "merged_from": []
   }
  ]
